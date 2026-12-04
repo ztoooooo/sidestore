@@ -34,6 +34,77 @@
       "size": 18250626
     },
     {
+      "id": "IG-SL-Duplicate",
+      "developerName": "Fouad Raheb",
+      "sortId": 17,
+      "bundleIdentifier": "com.fouadraheb.regram",
+      "bundleID": "com.fouadraheb.regram",
+      "name": "Regram (Duplicate)",
+      "subtitle": "The all-in-one tweak for Instagram",
+      "localizedDescription": "This is a duplicated app, it can be installed alongside original Instagram (Bundle ID com.fouadraheb.regram).\n\nRegram is your all-in-one tweak for Instagram.\n\nCurrently available only to Patreon subscribers. Activate license by connecting your Patreon account from inside Regram Settings.\n\nAccess Regram settings by long-pressing on Home tab bar button or from Instagram settings.",
+      "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
+      "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
+      "screenshotURLs": [
+        "https://fouadraheb.com/images/landing/regram/01a-profile-analyzer-dashboard.webp",
+        "https://fouadraheb.com/images/landing/regram/02b-stories-archive-insights.webp",
+        "https://fouadraheb.com/images/landing/regram/03b-profile-tracking-changes.webp",
+        "https://fouadraheb.com/images/landing/regram/09e-media-vault-list.webp",
+        "https://fouadraheb.com/images/landing/regram/11a-downloads-list.webp",
+        "https://fouadraheb.com/images/landing/regram/07b-activity-history-timeline.webp",
+        "https://fouadraheb.com/images/landing/regram/05a-follow-requests-sent.webp",
+        "https://fouadraheb.com/images/landing/regram/16a-reels-limit-usage.webp"
+      ],
+      "screenshots": [
+        "https://fouadraheb.com/images/landing/regram/01a-profile-analyzer-dashboard.webp",
+        "https://fouadraheb.com/images/landing/regram/02b-stories-archive-insights.webp",
+        "https://fouadraheb.com/images/landing/regram/03b-profile-tracking-changes.webp",
+        "https://fouadraheb.com/images/landing/regram/09e-media-vault-list.webp",
+        "https://fouadraheb.com/images/landing/regram/11a-downloads-list.webp",
+        "https://fouadraheb.com/images/landing/regram/07b-activity-history-timeline.webp",
+        "https://fouadraheb.com/images/landing/regram/05a-follow-requests-sent.webp",
+        "https://fouadraheb.com/images/landing/regram/16a-reels-limit-usage.webp"
+      ],
+      "category": "social",
+      "tintColor": "#E1306C",
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Instagram uses your device's camera to do things like help you take photos, record videos and use effects.",
+          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Instagram.",
+          "NSContactsUsageDescription": "Instagram will use your contacts to suggest people and things you care about, and offer a better service. Your contacts will be periodically synced and securely stored on Instagram’s servers.",
+          "NSLocationUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSCalendarsUsageDescription": "This will let Instagram sync events to your calendar.",
+          "NSMicrophoneUsageDescription": "Instagram uses your device's microphone to do things like help you record videos and preview audio effects.",
+          "NSFocusStatusUsageDescription": "This allows Instagram to check to see if you’ve been missing notifications from friends. You can always change this later in settings.",
+          "NSPhotoLibraryUsageDescription": "Instagram uses access to your camera roll to do things like help you share photos and videos to Instagram, apply effects and suggest photos and videos to share.",
+          "NSUserTrackingUsageDescription": "This allows Instagram to provide you with a better ads experience.",
+          "NSBluetoothAlwaysUsageDescription": "This allows your phone to find and connect to the glasses using a Bluetooth connection.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
+          "NSLocationWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings."
+        }
+      },
+      "fullDate": "20261202211241",
+      "down": "https://fouadraheb.com/dl/storage/ipa/1796246348073-tromm/com.fouadraheb.regram_457.0.0_regram_7.3_sl.ipa",
+      "versions": [
+        {
+          "version": "457.0.0",
+          "marketingVersion": "7.3",
+          "date": "2026-12-02T21:12:41+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- New Themes section (Settings › Themes): one tap switches your whole look: light or dark, app background color, tab bar (tinted Liquid Glass), keyboard, chat theme, fonts and app icon. Import fonts or get them from Google Fonts, share themes as files, and auto-switch between a day and night theme. New built-in themes: Midnight and Blossom.\n- New Theme Library (Settings › Themes): browse themes made by others, install one with a tap, get updates, and submit your own.\n- Chat Themes, light/dark mode and Pure Black moved to Themes (your settings come along as \"My Theme\"). Each chat can follow the theme's chat theme or have its own. Appearance is now called Interface.\n- Upload Audio redone: pick audio or a video (Files, Photos, Media Vault), trim, fade, change speed, add a voice effect, hear it live, and send it as a voice message.\n- New Filters › Search: hide people from Explore, recent searches and suggested accounts. Add by username, from followers / following, or by holding them in search. Hold 🔍 to show them until you close search, with optional passcode / Face ID lock.\n- Stories: fixed Mark Seen, the Mentions button, the action button (\"Media not found\"), Remember Watched, Auto-Save's summary and Stories Archive viewers not working on some accounts.\n- Direct Update: fixed adding a certificate that has no password (the Add button stayed grayed out).\n- Direct Update: if Instagram was installed without a provisioning profile, Signing Pass now tells you and lets you add the profile that came with your certificate.\n- Media Vault: fixed a crash when deleting several items in grid view.\n- Privacy: removed Hide My Followers & Following and Hide Me From Others' Lists. Instagram turned these settings off on their side.\n\nBased on base app 457.0.0.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796246348073-tromm/com.fouadraheb.regram_457.0.0_regram_7.3_sl.ipa",
+          "size": 336635581
+        }
+      ],
+      "version": "457.0.0",
+      "versionDate": "2026-12-02T21:12:41+00:00",
+      "versionDescription": "This update contains the following changes:\n\n- New Themes section (Settings › Themes): one tap switches your whole look: light or dark, app background color, tab bar (tinted Liquid Glass), keyboard, chat theme, fonts and app icon. Import fonts or get them from Google Fonts, share themes as files, and auto-switch between a day and night theme. New built-in themes: Midnight and Blossom.\n- New Theme Library (Settings › Themes): browse themes made by others, install one with a tap, get updates, and submit your own.\n- Chat Themes, light/dark mode and Pure Black moved to Themes (your settings come along as \"My Theme\"). Each chat can follow the theme's chat theme or have its own. Appearance is now called Interface.\n- Upload Audio redone: pick audio or a video (Files, Photos, Media Vault), trim, fade, change speed, add a voice effect, hear it live, and send it as a voice message.\n- New Filters › Search: hide people from Explore, recent searches and suggested accounts. Add by username, from followers / following, or by holding them in search. Hold 🔍 to show them until you close search, with optional passcode / Face ID lock.\n- Stories: fixed Mark Seen, the Mentions button, the action button (\"Media not found\"), Remember Watched, Auto-Save's summary and Stories Archive viewers not working on some accounts.\n- Direct Update: fixed adding a certificate that has no password (the Add button stayed grayed out).\n- Direct Update: if Instagram was installed without a provisioning profile, Signing Pass now tells you and lets you add the profile that came with your certificate.\n- Media Vault: fixed a crash when deleting several items in grid view.\n- Privacy: removed Hide My Followers & Following and Hide Me From Others' Lists. Instagram turned these settings off on their side.\n\nBased on base app 457.0.0.",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796246348073-tromm/com.fouadraheb.regram_457.0.0_regram_7.3_sl.ipa",
+      "size": 336635581
+    },
+    {
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
