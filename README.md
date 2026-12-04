@@ -23,6 +23,7 @@
 | RubyReel | GitHub Releases（取最新正式版的 iOS IPA） | https://github.com/mengangs/RubyReel |
 | Coda | GitHub Releases（取最新正式版的 iOS IPA） | https://github.com/Wow-CaiCai/Coda |
 | Regram | 第三方源（只收录 Duplicate 版） | https://altstore.fouadraheb.com |
+| 红果独立版 | 仓库自带国内加速源（扁平格式，已转换） | https://github.com/OOIUa/hongguo-ios |
 
 ## 维护方式
 
