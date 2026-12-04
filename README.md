@@ -18,6 +18,8 @@
 | Erosion-CN | GitHub 仓库自带源 | https://github.com/Kianuni/Erosion-CN （apps.json） |
 | GuoDuo 官方源 | 第三方源（扁平格式，已转换） | https://dl.oneduo.app/guoduo/guoduo.json |
 | HGhubX | GitHub Releases（取最新正式版的 iOS IPA） | https://github.com/zxsos/HGhubX |
+| RubyReel | GitHub Releases（取最新正式版的 iOS IPA） | https://github.com/mengangs/RubyReel |
+| Coda | GitHub Releases（取最新正式版的 iOS IPA） | https://github.com/Wow-CaiCai/Coda |
 
 ## 维护方式
 
