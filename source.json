@@ -203,6 +203,30 @@
       "size": 9563095
     },
     {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.1.37/distribution/icon.png",
+      "tintColor": "#E8463F",
+      "versions": [
+        {
+          "version": "0.1.37",
+          "buildVersion": "38",
+          "date": "2026-12-03T11:37:40Z",
+          "localizedDescription": "横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n横屏播放时轻点画面，顶部可查看系统时间和电量。\n弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n调整沉浸暗场首页布局、底栏名称和预览进度显示。\n减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n修复搜索翻页失败时已获取的结果丢失的问题。\n未签名 IPA，需使用本人的证书签名后安装。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
+          "size": 2704780,
+          "sha256": "4c2cc88f9299c123a8100f10a5a230896ce49b41aa071906d24d9a63642ccddf",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.1.37",
+      "versionDate": "2026-12-03T11:37:40Z",
+      "versionDescription": "横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n横屏播放时轻点画面，顶部可查看系统时间和电量。\n弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n调整沉浸暗场首页布局、底栏名称和预览进度显示。\n减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n修复搜索翻页失败时已获取的结果丢失的问题。\n未签名 IPA，需使用本人的证书签名后安装。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
+      "size": 2704780
+    },
+    {
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "",
