@@ -1,6 +1,8 @@
 # Tony 的 SideStore 源
 
-每日自动同步的 SideStore / AltStore 软件源：聚合 Camlo（开幕）、Erosion-CN、GuoDuo 等来源，每个应用只保留最新版本，GitHub 下载链接经 ghfast.top 国内加速。
+一个聚合多种好用软件的 SideStore / AltStore 聚合源（identifier：`com.uuoooo.sidestore`）：汇集 Camlo（开幕）、Erosion-CN、GuoDuo、HGhubX、RubyReel、Coda、Regram 等来源的优质应用，每日自动检查更新，每个应用只保留最新版本，下载链接经 ghfast.top 国内加速。
+
+欢迎提交 Issue 或 PR，推荐你觉得好用的软件加入订阅列表，一起把这个源做丰富。
 
 ## 在 SideStore 里添加
 
