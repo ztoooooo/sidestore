@@ -1,7 +1,7 @@
 {
   "name": "Tony 的 SideStore 源",
   "subtitle": "多源聚合 · 每日自动更新 · 只留最新版",
-  "description": "一个聚合多种好用软件的 SideStore 聚合源：汇集 Camlo（开幕）、Erosion-CN、GuoDuo、HGhubX、RubyReel、Coda、Regram 等来源的优质应用，每日自动检查更新，每个应用只保留最新版本，下载链接经 ghfast.top 国内加速，装一次、常更新。欢迎到 GitHub 仓库提交 Issue 或 PR，推荐你觉得好用的软件加入订阅列表，一起把这个源做丰富。",
+  "description": "一个聚合多种好用软件的 SideStore 聚合源：汇集 Camlo（开幕）、Erosion-CN、GuoDuo、红果独立版、HGhubX、RubyReel、Coda、Regram 等来源的优质应用，每日自动检查更新，每个应用只保留最新版本，下载链接经 ghfast.top 国内加速，装一次、常更新。欢迎到 GitHub 仓库提交 Issue 或 PR，推荐你觉得好用的软件加入订阅列表，一起把这个源做丰富。",
   "identifier": "com.uuoooo.sidestore",
   "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icon.png",
   "website": "https://github.com/ztoooooo/sidestore",
