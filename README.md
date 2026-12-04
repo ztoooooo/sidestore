@@ -17,6 +17,7 @@
 | Camlo（开幕） | GitHub 仓库自带源 | https://github.com/Kianuni/Camlo （repo_cn.json） |
 | Erosion-CN | GitHub 仓库自带源 | https://github.com/Kianuni/Erosion-CN （apps.json） |
 | GuoDuo 官方源 | 第三方源（扁平格式，已转换） | https://dl.oneduo.app/guoduo/guoduo.json |
+| HGhubX | GitHub Releases（取最新正式版的 iOS IPA） | https://github.com/zxsos/HGhubX |
 
 ## 维护方式
 
