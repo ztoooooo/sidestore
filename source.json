@@ -83,7 +83,7 @@
       "name": "Aidoku",
       "bundleIdentifier": "app.aidoku.Aidoku",
       "developerName": "Aidoku",
-      "localizedDescription": "A free and open source manga reading application for iOS and iPadOS.",
+      "localizedDescription": "免费开源的 iOS 漫画阅读器，支持多种漫画源扩展、本地导入、下载缓存与阅读进度管理，界面简洁无广告。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/aidoku-aidoku.png",
       "versions": [
         {
@@ -155,7 +155,7 @@
       "name": "EhPanda",
       "bundleIdentifier": "app.ehpanda",
       "developerName": "EhPanda-Team",
-      "localizedDescription": "An unofficial E-Hentai App for iOS built with SwiftUI & TCA.",
+      "localizedDescription": "非官方 E-Hentai iOS 客户端，SwiftUI 构建，支持浏览、搜索、收藏与在线阅读画廊。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/ehpanda-team-ehpanda.png",
       "versions": [
         {
@@ -275,7 +275,7 @@
       "name": "SceneBox",
       "bundleIdentifier": "app.scenebox.SceneBox",
       "developerName": "donbytyqi",
-      "localizedDescription": "Torrent streaming client for iOS, iPadOS, tvOS and Mac (Catalyst), written in SwiftUI.",
+      "localizedDescription": "种子流媒体播放客户端，添加磁力链或种子文件即可边下边播，支持 iPhone、iPad 与 Mac。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/donbytyqi-scenebox.png",
       "versions": [
         {
@@ -395,7 +395,7 @@
       "name": "ManicEMU",
       "bundleIdentifier": "com.aoshuang.manicemu",
       "developerName": "Manic-EMU",
-      "localizedDescription": "All-in-one retro game emulator for iOS, with a clean interface and broad platform support.",
+      "localizedDescription": "一体化复古游戏模拟器，界面清爽，支持多个经典主机平台、手柄与存档管理。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/manic-emu-manicemu.png",
       "versions": [
         {
@@ -539,7 +539,7 @@
       "name": "Apollo Reborn",
       "bundleIdentifier": "com.christianselig.Apollo",
       "developerName": "Apollo-Reborn",
-      "localizedDescription": "A community-maintained iOS tweak that keeps Apollo for Reddit working after its June 2023 shutdown.",
+      "localizedDescription": "社区维护的 Apollo for Reddit 增强版，让这款经典第三方 Reddit 客户端在官方客户端关停后继续可用。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/apollo-reborn-apollo-reborn.png",
       "versions": [
         {
@@ -587,7 +587,7 @@
       "name": "Musly",
       "bundleIdentifier": "com.dddevid.musly",
       "developerName": "dddevid",
-      "localizedDescription": "Free Navidrome client & Subsonic music player with an Apple Music-inspired interface.",
+      "localizedDescription": "免费的 Navidrome / Subsonic 音乐客户端，界面仿 Apple Music，可串流播放自建音乐服务器里的歌曲。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/dddevid-musly.png",
       "versions": [
         {
@@ -736,7 +736,7 @@
       "bundleID": "com.fouadraheb.regram",
       "name": "Regram (Duplicate)",
       "subtitle": "The all-in-one tweak for Instagram",
-      "localizedDescription": "This is a duplicated app, it can be installed alongside original Instagram (Bundle ID com.fouadraheb.regram).\n\nRegram is your all-in-one tweak for Instagram.\n\nCurrently available only to Patreon subscribers. Activate license by connecting your Patreon account from inside Regram Settings.\n\nAccess Regram settings by long-pressing on Home tab bar button or from Instagram settings.",
+      "localizedDescription": "Instagram 全功能增强版（Duplicate 版，可与官方 IG 共存）：主题、字体、内容下载等丰富功能。注意：目前仅对 Patreon 订阅者开放，装后需在设置里连接 Patreon 账号激活许可证。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
       "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
       "screenshotURLs": [
@@ -851,7 +851,7 @@
       "name": "YouProEXTRA",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "mrdrvt99",
-      "localizedDescription": "YouTube mod for iOS packed with customizable tweaks — no ads, background playback, downloads, and more.",
+      "localizedDescription": "YouTube 增强版：去广告、后台播放、视频下载，以及大量可自定义的调整选项。",
       "versions": [
         {
           "version": "21.47.6",
@@ -1102,7 +1102,7 @@
       "name": "LiveContainer+SideStore",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer",
-      "localizedDescription": "An app launcher that runs iOS apps without actually installing them, with a built-in SideStore for refreshing your apps.",
+      "localizedDescription": "免安装运行 IPA 的应用容器：把其他应用装进 LiveContainer 里直接运行、无需逐个签名，内置 SideStore 方便刷新签名。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/livecontainer-livecontainer.png",
       "versions": [
         {
@@ -1329,7 +1329,7 @@
       "name": "DukeX",
       "bundleIdentifier": "com.mafty.dukex",
       "developerName": "MaftyManicEMU",
-      "localizedDescription": "Original Xbox emulation for iOS, built from xemu with a native Swift interface.",
+      "localizedDescription": "初代 Xbox 模拟器，基于 xemu 移植、原生 Swift 界面，在 iOS 上运行自备的 Xbox 游戏镜像。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/maftymanicemu-dukex.png",
       "versions": [
         {
@@ -1801,7 +1801,8 @@
       "versionDate": "2026-12-03T11:37:40Z",
       "versionDescription": "横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n横屏播放时轻点画面，顶部可查看系统时间和电量。\n弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n调整沉浸暗场首页布局、底栏名称和预览进度显示。\n减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n修复搜索翻页失败时已获取的结果丢失的问题。\n未签名 IPA，需使用本人的证书签名后安装。",
       "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
-      "size": 2704780
+      "size": 2704780,
+      "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。"
     },
     {
       "name": "iTransmission",
@@ -2068,7 +2069,7 @@
       "name": "Tsumiru",
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "developerName": "Suwayomi",
-      "localizedDescription": "A native manga & manhwa reader for Suwayomi-Server, built for long webtoon binges.",
+      "localizedDescription": "Suwayomi-Server 的原生漫画客户端，连接自建服务器同步书库，适合长时间条漫阅读。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/suwayomi-suwayomi-tsumiru.png",
       "versions": [
         {
@@ -2164,7 +2165,7 @@
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM-SE",
       "developerName": "utmapp",
-      "localizedDescription": "A full featured virtual machine host for iOS — run Windows, Android, and more on your iPhone and iPad.",
+      "localizedDescription": "全功能虚拟机 SE 版（免越狱、免 JIT）：在 iPhone / iPad 上运行 Windows、Linux、Android 等系统。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/utmapp-utm.png",
       "versions": [
         {
@@ -2308,7 +2309,7 @@
       "name": "iTorrent",
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
-      "localizedDescription": "Torrent client for iOS.",
+      "localizedDescription": "iOS 种子下载客户端，支持磁力链接与种子文件、后台下载与文件管理。",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/xitrix-itorrent.png",
       "versions": [
         {
