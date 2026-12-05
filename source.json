@@ -377,19 +377,19 @@
         {
           "version": "1.3.3",
           "buildVersion": "42",
-          "date": "2026-11-27T07:03:46Z",
+          "date": "2026-12-04T13:12:49Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-11-27/ios-v1.3.3-2026-11-27.ipa",
-          "size": 37758539,
-          "sha256": "5d70bc9efaf6df7040e0f024113216241de84dd4c952b939b903c0e291b6360c",
+          "downloadURL": "https://ghfast.top/https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
+          "size": 37758545,
+          "sha256": "bfc54727c56795ecc0a9bf4b4e1fb56ecda5a8e293dda76935744d0c29ffe210",
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.3.3",
-      "versionDate": "2026-11-27T07:03:46Z",
+      "versionDate": "2026-12-04T13:12:49Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-11-27/ios-v1.3.3-2026-11-27.ipa",
-      "size": 37758539
+      "downloadURL": "https://ghfast.top/https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
+      "size": 37758545
     },
     {
       "name": "ManicEMU",
@@ -543,21 +543,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/apollo-reborn-apollo-reborn.png",
       "versions": [
         {
-          "version": "4.1.0",
-          "buildVersion": "304",
-          "date": "2026-11-14T03:22:21Z",
+          "version": "4.2.0",
+          "buildVersion": "305",
+          "date": "2026-12-04T21:05:49Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS-NOEXTENSIONS.ipa",
-          "size": 119160349,
-          "sha256": "f48298f2b704aa555261699185c8bd9d5df446028454480977bbbacbae191ca0",
+          "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-NOEXTENSIONS.ipa",
+          "size": 124759278,
+          "sha256": "cffbbb9ff8fb041c3f644f69a0883c9325d2f94d8ef2cdf020084b151d7e6f05",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "4.1.0",
-      "versionDate": "2026-11-14T03:22:21Z",
+      "version": "4.2.0",
+      "versionDate": "2026-12-04T21:05:49Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS-NOEXTENSIONS.ipa",
-      "size": 119160349
+      "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-NOEXTENSIONS.ipa",
+      "size": 124759278
     },
     {
       "name": "CoolapkDesktop",
@@ -856,19 +856,19 @@
         {
           "version": "21.47.6",
           "buildVersion": "21.47.6",
-          "date": "2026-12-02T20:50:50Z",
+          "date": "2026-12-02T20:58:59Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
-          "size": 154843952,
-          "sha256": "9cf0623b01b61622ad14984039a94f0c4817ecbc58c886205188a9dabcb6e6d3",
+          "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.47.6_1.2.0.ipa",
+          "size": 138861124,
+          "sha256": "5e5ee1e4affaaec2cd64c1abcb691f247a496acced52afa442ace62e19b4acc6",
           "minOSVersion": "17.0"
         }
       ],
       "version": "21.47.6",
-      "versionDate": "2026-12-02T20:50:50Z",
+      "versionDate": "2026-12-02T20:58:59Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
-      "size": 154843952
+      "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.47.6_1.2.0.ipa",
+      "size": 138861124
     },
     {
       "name": "HGhubX",
@@ -880,21 +880,21 @@
       "tintColor": "#0E7490",
       "versions": [
         {
-          "version": "3.3.1",
-          "buildVersion": "3.3.1",
-          "date": "2026-12-02T02:53:45Z",
+          "version": "3.4.1",
+          "buildVersion": "3.4.1",
+          "date": "2026-12-04T23:11:15Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
-          "size": 5353722,
-          "sha256": "47bee6d11fdb6d1c3c15ede2f6edf9c0d45d10bd890f00395785fe7c90044b3a",
+          "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
+          "size": 5519883,
+          "sha256": "114db4d7159383781a3f68d653dd498fe6a1f066a5d24807537616db2c5f01cb",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.3.1",
-      "versionDate": "2026-12-02T02:53:45Z",
+      "version": "3.4.1",
+      "versionDate": "2026-12-04T23:11:15Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
-      "size": 5353722
+      "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
+      "size": 5519883
     },
     {
       "name": "GestaltX",
@@ -1082,21 +1082,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/kaic5504-bilifast.png",
       "versions": [
         {
-          "version": "1.5.0",
-          "buildVersion": "4",
-          "date": "2026-12-03T07:11:18Z",
+          "version": "1.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-04T20:04:16Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
-          "size": 19391555,
-          "sha256": "5d996d42986fa578e24894f04d57cece58836f2fe0239fd29d2520fcf5ab7e6d",
+          "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
+          "size": 19686151,
+          "sha256": "f6111b3c0dedd3f2e333684daeddca6df895acc2f48b1e090b1affba762db2c2",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.5.0",
-      "versionDate": "2026-12-03T07:11:18Z",
+      "version": "1.6.0",
+      "versionDate": "2026-12-04T20:04:16Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
-      "size": 19391555
+      "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
+      "size": 19686151
     },
     {
       "name": "LiveContainer+SideStore",
@@ -1238,21 +1238,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/liuliuya2333-lilite.png",
       "versions": [
         {
-          "version": "1.0.60",
-          "buildVersion": "85",
-          "date": "2026-12-04T01:13:54Z",
+          "version": "1.0.61",
+          "buildVersion": "86",
+          "date": "2026-12-04T18:25:32Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
-          "size": 35311561,
-          "sha256": "94f3906aff5ff996d3422706941a82c88c3e0bea261086e2ff4456c627e325f5",
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
+          "size": 35316205,
+          "sha256": "2be9744f29ebf8a5cbd6427c7ca9ec926bf4fafd30f5e594f24bdbf88ecf46e9",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.60",
-      "versionDate": "2026-12-04T01:13:54Z",
+      "version": "1.0.61",
+      "versionDate": "2026-12-04T18:25:32Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
-      "size": 35311561
+      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
+      "size": 35316205
     },
     {
       "name": "LSX4",
@@ -1286,21 +1286,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/my-name-is-alan-iduanju.png",
       "versions": [
         {
-          "version": "1.0.12",
-          "buildVersion": "13",
-          "date": "2026-12-03T13:24:50Z",
+          "version": "1.0.13",
+          "buildVersion": "14",
+          "date": "2026-12-04T12:05:11Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
-          "size": 60250677,
-          "sha256": "785dcdeb5eb4d4d6918a281b0e7d0cc25e6a3cc6e719b0d17b3337a6f85595c5",
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
+          "size": 60525586,
+          "sha256": "8455efb5b75de9210131bc15a159f3419d630127527e04a6009e0d7f9555eddb",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.12",
-      "versionDate": "2026-12-03T13:24:50Z",
+      "version": "1.0.13",
+      "versionDate": "2026-12-04T12:05:11Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
-      "size": 60250677
+      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
+      "size": 60525586
     },
     {
       "name": "KMusic",
@@ -1572,21 +1572,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/coflyn-mori.png",
       "versions": [
         {
-          "version": "4.7.0",
-          "buildVersion": "26",
-          "date": "2026-11-28T23:53:24Z",
+          "version": "4.8.0",
+          "buildVersion": "27",
+          "date": "2026-12-04T23:22:24Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
-          "size": 2257092,
-          "sha256": "cc01b50d5ad7f3486395d075fb883334f6e840c0d9808bc4d072f29a715bb6b0",
+          "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
+          "size": 2289238,
+          "sha256": "2571c30e130237d44148a74fc1bf55d5a9236ca890f5c016fb262fb326e3db65",
           "minOSVersion": "14.0"
         }
       ],
-      "version": "4.7.0",
-      "versionDate": "2026-11-28T23:53:24Z",
+      "version": "4.8.0",
+      "versionDate": "2026-12-04T23:22:24Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
-      "size": 2257092
+      "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
+      "size": 2289238
     },
     {
       "name": "MoviePilot",
@@ -1835,21 +1835,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/pxx917144686-app.png",
       "versions": [
         {
-          "version": "3.0.6",
+          "version": "3.0.7",
           "buildVersion": "1",
-          "date": "2026-12-02T12:15:50Z",
+          "date": "2026-12-04T17:19:11Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.6/APP_3.0.6.ipa",
-          "size": 73341804,
-          "sha256": "f42414999830b4708969532fe8830bfd17a0247853364457cc05178291b61b04",
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
+          "size": 73472086,
+          "sha256": "c04a1deb8aa6c260058f2b3d5f5908f5a1984717d4a42cd51dd3db418ea86841",
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.0.6",
-      "versionDate": "2026-12-02T12:15:50Z",
+      "version": "3.0.7",
+      "versionDate": "2026-12-04T17:19:11Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.6/APP_3.0.6.ipa",
-      "size": 73341804
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
+      "size": 73472086
     },
     {
       "name": "cilicili",
@@ -2480,21 +2480,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/kolbicz-wqfiles.png",
       "versions": [
         {
-          "version": "0.9.32",
-          "buildVersion": "117",
-          "date": "2026-11-30T11:23:15Z",
+          "version": "0.9.40",
+          "buildVersion": "122",
+          "date": "2026-12-04T19:39:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "size": 2368670,
-          "sha256": "00a1f4dbae9adcd63c358d1ed0d3db5b4b5150dcfbd8fd3481e0f85a2801e3a6",
+          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "size": 2411848,
+          "sha256": "c5619cf603edf8874ff43bcca2ce486e8e0609292265b7c7f7ff4a44df33a6f5",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.32",
-      "versionDate": "2026-11-30T11:23:15Z",
+      "version": "0.9.40",
+      "versionDate": "2026-12-04T19:39:34Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-      "size": 2368670
+      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+      "size": 2411848
     },
     {
       "name": "Sphere",
@@ -2671,21 +2671,21 @@
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.3.3",
-          "buildVersion": "27",
-          "date": "2026-12-04T08:18:34Z",
+          "version": "0.5.1",
+          "buildVersion": "30",
+          "date": "2026-12-04T23:59:28Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.3.3/PortQuarry-0.3.3-iOS-arm64-unsigned.ipa",
-          "size": 3853359,
-          "sha256": "15874cb53ea81be55f50923e0c880bda8389b3ee647df9c03e203e3aa17cdb99",
+          "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.5.1/PortQuarry-0.5.1-iOS-arm64-unsigned.ipa",
+          "size": 3897847,
+          "sha256": "262e83ca964acd5a7d07f39ea3d8f5938468fbb4207d3c59695c5dc71618aa77",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.3",
-      "versionDate": "2026-12-04T08:18:34Z",
+      "version": "0.5.1",
+      "versionDate": "2026-12-04T23:59:28Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.3.3/PortQuarry-0.3.3-iOS-arm64-unsigned.ipa",
-      "size": 3853359
+      "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.5.1/PortQuarry-0.5.1-iOS-arm64-unsigned.ipa",
+      "size": 3897847
     },
     {
       "name": "Dusklight",
