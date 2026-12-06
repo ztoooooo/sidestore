@@ -2732,6 +2732,7 @@
       "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
       "developerName": "999sian",
       "localizedDescription": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原版游戏光盘的转储才能游玩。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/999sian-melee-pc.png",
       "versions": [
         {
           "version": "0.4.2",
