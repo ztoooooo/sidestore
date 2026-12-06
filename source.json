@@ -1235,21 +1235,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
       "versions": [
         {
-          "version": "3.1.5",
-          "buildVersion": "30105",
-          "date": "2026-12-04T08:50:01Z",
+          "version": "3.1.6",
+          "buildVersion": "30106",
+          "date": "2026-12-05T11:38:27Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
-          "size": 21607361,
-          "sha256": "d0e2a4bcf1dc8b495a4a912ee7474bd7e82a2f6d25ab673078602f82100f5a7d",
+          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+          "size": 21472249,
+          "sha256": "25a12fc214754520642a38a3a22c2b520c4872738896131d41e662bd74d7c99c",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.5",
-      "versionDate": "2026-12-04T08:50:01Z",
+      "version": "3.1.6",
+      "versionDate": "2026-12-05T11:38:27Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
-      "size": 21607361,
+      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+      "size": 21472249,
       "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
@@ -1285,21 +1285,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
       "versions": [
         {
-          "version": "1.0.62",
-          "buildVersion": "87",
-          "date": "2026-12-05T09:50:25Z",
+          "version": "1.0.63",
+          "buildVersion": "88",
+          "date": "2026-12-05T11:58:51Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
-          "size": 35824375,
-          "sha256": "6e039f239e56378a2b1c74c640b7c0ef6537ef81ae05b3e4741b7f47d8a84d14",
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
+          "size": 35833118,
+          "sha256": "df42715377d10c19a65a1d6eaa43e5be297b509292c3f14715700b5c91958358",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.62",
-      "versionDate": "2026-12-05T09:50:25Z",
+      "version": "1.0.63",
+      "versionDate": "2026-12-05T11:58:51Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
-      "size": 35824375,
+      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
+      "size": 35833118,
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
@@ -1659,21 +1659,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
       "versions": [
         {
-          "version": "2.1.0",
-          "buildVersion": "46",
-          "date": "2026-12-02T23:36:18Z",
+          "version": "2.1.1",
+          "buildVersion": "47",
+          "date": "2026-12-05T23:12:45Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
-          "size": 53444096,
-          "sha256": "2551f03ba2b57650b6d103664a8091600b7c81594e2b7de83166b29a53e74b37",
+          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
+          "size": 53644288,
+          "sha256": "ab4e9a3fa03ccdc3a094614567f0c462614b1580070cb94c5876bfc29950c45a",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.1.0",
-      "versionDate": "2026-12-02T23:36:18Z",
+      "version": "2.1.1",
+      "versionDate": "2026-12-05T23:12:45Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
-      "size": 53444096,
+      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
+      "size": 53644288,
       "subtitle": "MoviePilot 的 iOS 原生客户端"
     },
     {
@@ -2510,21 +2510,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mornyeapp-mornye.png",
       "versions": [
         {
-          "version": "5.5.0",
-          "buildVersion": "181",
-          "date": "2026-12-01T09:08:10Z",
+          "version": "5.5.1",
+          "buildVersion": "182",
+          "date": "2026-12-05T19:55:03Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.5.0/Mornye-v5.5.0-ios-unsigned.ipa",
-          "size": 35990172,
-          "sha256": "6207c2942009df3e9942d8d3b5e1b511631439c2db215ccb63c6c06fb8ca9915",
+          "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
+          "size": 36222344,
+          "sha256": "88fa7b9e0444eaa576c76e1a86344890874ea62b937bb4742aa19a4830d4308b",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "5.5.0",
-      "versionDate": "2026-12-01T09:08:10Z",
+      "version": "5.5.1",
+      "versionDate": "2026-12-05T19:55:03Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.5.0/Mornye-v5.5.0-ios-unsigned.ipa",
-      "size": 35990172,
+      "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
+      "size": 36222344,
       "subtitle": "Flutter + Rust 音乐应用"
     },
     {
@@ -2732,7 +2732,6 @@
       "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
       "developerName": "999sian",
       "localizedDescription": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原版游戏光盘的转储才能游玩。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/999sian-melee-pc.png",
       "versions": [
         {
           "version": "0.4.2",
@@ -2750,7 +2749,8 @@
       "versionDescription": "",
       "downloadURL": "https://ghfast.top/https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-iOS-arm64.ipa",
       "size": 10181174,
-      "subtitle": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原"
+      "subtitle": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/999sian-melee-pc.png"
     },
     {
       "name": "Playport",
@@ -3010,21 +3010,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
       "versions": [
         {
-          "version": "2.0.8",
-          "buildVersion": "143",
-          "date": "2026-12-03T17:02:47Z",
+          "version": "2.1.0",
+          "buildVersion": "145",
+          "date": "2026-12-05T20:20:01Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-          "size": 22076053,
-          "sha256": "66abf40e7bd26e2b4bc0394332dbf69cabe696e2ea45c1aecc8cb9400c07ca7d",
+          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+          "size": 22087393,
+          "sha256": "a97cea0be14eeae27f72345997cb205fa59c911f00845afe05d951e499c40078",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.0.8",
-      "versionDate": "2026-12-03T17:02:47Z",
+      "version": "2.1.0",
+      "versionDate": "2026-12-05T20:20:01Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-      "size": 22076053,
+      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+      "size": 22087393,
       "subtitle": "开源第三方抖音客户端"
     },
     {
@@ -3037,18 +3037,18 @@
       "tintColor": "#EE3B45",
       "versions": [
         {
-          "version": "1.1.6",
-          "date": "2026-12-02T17:16:31+00:00",
-          "localizedDescription": "GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n半折叠（iPhone Duo / 折叠屏桌面模式）\n- 下半屏改成触控板：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n手势\n- 双指右滑 = 返回上一层：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- 沉浸式默认打开，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
-          "downloadURL": "https://dl.oneduo.app/guoduo/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
-          "size": 8225246
+          "version": "1.1.8",
+          "date": "2026-12-05T20:24:48+00:00",
+          "localizedDescription": "果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n更名\n- GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n- 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n图标\n- 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n播放\n- 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n- 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n详情与类别\n- 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n- 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+          "size": 10461903
         }
       ],
-      "version": "1.1.6",
-      "versionDate": "2026-12-02T17:16:31+00:00",
-      "versionDescription": "GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n半折叠（iPhone Duo / 折叠屏桌面模式）\n- 下半屏改成触控板：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n手势\n- 双指右滑 = 返回上一层：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- 沉浸式默认打开，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
-      "downloadURL": "https://dl.oneduo.app/guoduo/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
-      "size": 8225246
+      "version": "1.1.8",
+      "versionDate": "2026-12-05T20:24:48+00:00",
+      "versionDescription": "果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n更名\n- GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n- 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n图标\n- 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n播放\n- 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n- 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n详情与类别\n- 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n- 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
+      "downloadURL": "https://dl.oneduo.app/guoduo/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+      "size": 10461903
     },
     {
       "name": "MeloX",
@@ -3059,20 +3059,20 @@
       "versions": [
         {
           "version": "2.0",
-          "buildVersion": "9110500",
-          "date": "2026-11-28T15:34:29Z",
+          "buildVersion": "9110600",
+          "date": "2026-12-05T12:37:23Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
-          "size": 31272636,
-          "sha256": "e71a702b4a02c588c151b9e8564b389e4fa6308cd4df8d8f03e75593be25fe90",
+          "downloadURL": "https://ghfast.top/https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
+          "size": 29832862,
+          "sha256": "cb554b1d13b1c0b34eefb7db00e0ddea47e56a8e1e090224c16391dd92e296ac",
           "minOSVersion": "26.0"
         }
       ],
       "version": "2.0",
-      "versionDate": "2026-11-28T15:34:29Z",
+      "versionDate": "2026-12-05T12:37:23Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
-      "size": 31272636,
+      "downloadURL": "https://ghfast.top/https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
+      "size": 29832862,
       "subtitle": "原生 SwiftUI 第三方网易云音乐客户端"
     },
     {
@@ -3611,20 +3611,20 @@
       "versions": [
         {
           "version": "0.1.5",
-          "buildVersion": "202612041206",
-          "date": "2026-12-05T07:18:47Z",
+          "buildVersion": "13",
+          "date": "2026-12-05T12:31:45Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
-          "size": 10058702,
-          "sha256": "240af2aeff99508fc2ab82af81dec4b362e3dd975ce159857ade091380836fd0",
+          "downloadURL": "https://ghfast.top/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
+          "size": 10058226,
+          "sha256": "4b5124d35b6374ef772b64e22e80a56142cb2607882cf0ecd419241fa6eec6c6",
           "minOSVersion": "16.0"
         }
       ],
       "version": "0.1.5",
-      "versionDate": "2026-12-05T07:18:47Z",
+      "versionDate": "2026-12-05T12:31:45Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5-beta4.ipa",
-      "size": 10058702
+      "downloadURL": "https://ghfast.top/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
+      "size": 10058226
     }
   ],
   "news": []
