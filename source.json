@@ -140,21 +140,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/asrielxuwu-swift-c001apk.png",
       "versions": [
         {
-          "version": "2.2.7",
+          "version": "2.3.1",
           "buildVersion": "1",
-          "date": "2026-12-03T14:22:42Z",
+          "date": "2026-12-06T16:37:59Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
-          "size": 10354082,
-          "sha256": "2962c31c293d89836f921f2eac104812972e7657e954c7035dfc451a0f8eb88d",
+          "downloadURL": "https://ghfast.top/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
+          "size": 10563607,
+          "sha256": "81aaff5010cdc3f7f319112a9e77ea2a85889472406efdb695fce87661db326f",
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.2.7",
-      "versionDate": "2026-12-03T14:22:42Z",
+      "version": "2.3.1",
+      "versionDate": "2026-12-06T16:37:59Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
-      "size": 10354082,
+      "downloadURL": "https://ghfast.top/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
+      "size": 10563607,
       "subtitle": "原生 SwiftUI 第三方酷安客户端"
     },
     {
@@ -716,21 +716,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/predidit-kazumi.png",
       "versions": [
         {
-          "version": "2.4.7",
-          "buildVersion": "20407",
-          "date": "2026-11-26T05:31:42Z",
+          "version": "2.4.8",
+          "buildVersion": "20408",
+          "date": "2026-12-06T14:02:10Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-          "size": 30376353,
-          "sha256": "148fae14e0a90a853b4a1a60da6a75aaeaf30b729103528d53edd711c5786f36",
+          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508,
+          "sha256": "4a095c94fa002e13b182e5a8c8193daa6423355aa40b4a9002fbd7aa0f87441c",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.4.7",
-      "versionDate": "2026-11-26T05:31:42Z",
+      "version": "2.4.8",
+      "versionDate": "2026-12-06T14:02:10Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-      "size": 30376353,
+      "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+      "size": 30473508,
       "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
@@ -914,21 +914,21 @@
       "tintColor": "#0E7490",
       "versions": [
         {
-          "version": "3.4.1",
-          "buildVersion": "3.4.1",
-          "date": "2026-12-04T23:11:15Z",
+          "version": "3.5.7",
+          "buildVersion": "3.5.7",
+          "date": "2026-12-06T17:36:13Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
-          "size": 5519883,
-          "sha256": "114db4d7159383781a3f68d653dd498fe6a1f066a5d24807537616db2c5f01cb",
+          "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+          "size": 6253778,
+          "sha256": "47004e54277fcc612d0d379681c1d2c7628506f6800ee33101377a0bc57a7f3c",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.4.1",
-      "versionDate": "2026-12-04T23:11:15Z",
+      "version": "3.5.7",
+      "versionDate": "2026-12-06T17:36:13Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
-      "size": 5519883
+      "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+      "size": 6253778
     },
     {
       "name": "GestaltX",
@@ -1235,21 +1235,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
       "versions": [
         {
-          "version": "3.1.6",
-          "buildVersion": "30106",
-          "date": "2026-12-05T11:38:27Z",
+          "version": "3.1.7",
+          "buildVersion": "30107",
+          "date": "2026-12-06T14:49:48Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
-          "size": 21472249,
-          "sha256": "25a12fc214754520642a38a3a22c2b520c4872738896131d41e662bd74d7c99c",
+          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
+          "size": 21460605,
+          "sha256": "e3d476dd03118f27f569ef8b851909eb19344a5f5a995e7dd9bd0e79ee4297e2",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.6",
-      "versionDate": "2026-12-05T11:38:27Z",
+      "version": "3.1.7",
+      "versionDate": "2026-12-06T14:49:48Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
-      "size": 21472249,
+      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
+      "size": 21460605,
       "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
@@ -1285,21 +1285,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
       "versions": [
         {
-          "version": "1.0.63",
-          "buildVersion": "88",
-          "date": "2026-12-05T11:58:51Z",
+          "version": "1.0.66",
+          "buildVersion": "91",
+          "date": "2026-12-06T15:00:56Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
-          "size": 35833118,
-          "sha256": "df42715377d10c19a65a1d6eaa43e5be297b509292c3f14715700b5c91958358",
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+          "size": 35999434,
+          "sha256": "b9e8e6a7d23d0fc2fa4c51524f77bf4697d185ce13eb06fcf4e2ca76b6f99b12",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.63",
-      "versionDate": "2026-12-05T11:58:51Z",
+      "version": "1.0.66",
+      "versionDate": "2026-12-06T15:00:56Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
-      "size": 35833118,
+      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+      "size": 35999434,
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
@@ -1335,21 +1335,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
       "versions": [
         {
-          "version": "1.0.13",
-          "buildVersion": "14",
-          "date": "2026-12-04T12:05:11Z",
+          "version": "1.0.15",
+          "buildVersion": "16",
+          "date": "2026-12-06T08:59:51Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
-          "size": 60525586,
-          "sha256": "8455efb5b75de9210131bc15a159f3419d630127527e04a6009e0d7f9555eddb",
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+          "size": 60637483,
+          "sha256": "6e98ebe8af0693308144f82e44bbab836f9a7d5d211ffc298b20d180dae124d0",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.13",
-      "versionDate": "2026-12-04T12:05:11Z",
+      "version": "1.0.15",
+      "versionDate": "2026-12-06T08:59:51Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
-      "size": 60525586,
+      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+      "size": 60637483,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
@@ -1509,21 +1509,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/minh-ton-reynard-browser.png",
       "versions": [
         {
-          "version": "0.23.3",
-          "buildVersion": "337bc70",
-          "date": "2026-11-29T13:40:49Z",
+          "version": "0.24.3",
+          "buildVersion": "7c091b9",
+          "date": "2026-12-06T23:57:57Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
-          "size": 115523706,
-          "sha256": "159d74100b889a7b85682a7be20c37c31c2fbaac410edf96fe5ba7fde32e63a5",
+          "downloadURL": "https://ghfast.top/https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
+          "size": 115490665,
+          "sha256": "a395736047a77679f31dd80da678f720489c1fb7cd1f79d6dc2e200368cf61cb",
           "minOSVersion": "13.0"
         }
       ],
-      "version": "0.23.3",
-      "versionDate": "2026-11-29T13:40:49Z",
+      "version": "0.24.3",
+      "versionDate": "2026-12-06T23:57:57Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
-      "size": 115523706,
+      "downloadURL": "https://ghfast.top/https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
+      "size": 115490665,
       "subtitle": "实验性 Gecko 内核 iOS 浏览器"
     },
     {
@@ -1659,21 +1659,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
       "versions": [
         {
-          "version": "2.1.1",
-          "buildVersion": "47",
-          "date": "2026-12-05T23:12:45Z",
+          "version": "2.1.2",
+          "buildVersion": "48",
+          "date": "2026-12-06T09:23:56Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
-          "size": 53644288,
-          "sha256": "ab4e9a3fa03ccdc3a094614567f0c462614b1580070cb94c5876bfc29950c45a",
+          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
+          "size": 53718920,
+          "sha256": "6ae6f8a8f292cb8e6ddd0f0ec89d6eb7c8dd5fc99e6e5c159eecd3853f14cac8",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.1.1",
-      "versionDate": "2026-12-05T23:12:45Z",
+      "version": "2.1.2",
+      "versionDate": "2026-12-06T09:23:56Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
-      "size": 53644288,
+      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
+      "size": 53718920,
       "subtitle": "MoviePilot 的 iOS 原生客户端"
     },
     {
@@ -1855,25 +1855,25 @@
       "name": "红果独立版",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.1.37/distribution/icon.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.0/distribution/icon.png",
       "tintColor": "#E8463F",
       "versions": [
         {
-          "version": "0.1.37",
-          "buildVersion": "38",
-          "date": "2026-12-03T11:37:40Z",
-          "localizedDescription": "横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n横屏播放时轻点画面，顶部可查看系统时间和电量。\n弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n调整沉浸暗场首页布局、底栏名称和预览进度显示。\n减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n修复搜索翻页失败时已获取的结果丢失的问题。\n未签名 IPA，需使用本人的证书签名后安装。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
-          "size": 2704780,
-          "sha256": "4c2cc88f9299c123a8100f10a5a230896ce49b41aa071906d24d9a63642ccddf",
-          "minOSVersion": "17.0"
+          "version": "0.2.0",
+          "buildVersion": "39",
+          "date": "2026-12-06T07:13:27Z",
+          "localizedDescription": "适配 iOS 16.0，支持沉浸暗场首页上下滑动刷剧与播放器内滑动切集。\n新增分集评论面板、定时关闭（含播完本集与自定义时间）、后台播放（息屏听剧）与竖屏双指沉浸模式。\n新增弹幕屏蔽词（最多 200 条）、国际/港澳台手机号区号登录、新剧上新日历与本地搜索历史。\n重构竖屏播放页与「更多」控制面板，优化倍速人声清晰度、画中画与收藏同步核对。\n未签名 IPA，需使用本人的证书签名后安装。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
+          "size": 3299604,
+          "sha256": "3401f243e64119e8fccde9d291b2f152a7dc8a9ee47e59c32c568902c31e5da1",
+          "minOSVersion": "16.0"
         }
       ],
-      "version": "0.1.37",
-      "versionDate": "2026-12-03T11:37:40Z",
-      "versionDescription": "横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n横屏播放时轻点画面，顶部可查看系统时间和电量。\n弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n调整沉浸暗场首页布局、底栏名称和预览进度显示。\n减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n修复搜索翻页失败时已获取的结果丢失的问题。\n未签名 IPA，需使用本人的证书签名后安装。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
-      "size": 2704780,
+      "version": "0.2.0",
+      "versionDate": "2026-12-06T07:13:27Z",
+      "versionDescription": "适配 iOS 16.0，支持沉浸暗场首页上下滑动刷剧与播放器内滑动切集。\n新增分集评论面板、定时关闭（含播完本集与自定义时间）、后台播放（息屏听剧）与竖屏双指沉浸模式。\n新增弹幕屏蔽词（最多 200 条）、国际/港澳台手机号区号登录、新剧上新日历与本地搜索历史。\n重构竖屏播放页与「更多」控制面板，优化倍速人声清晰度、画中画与收藏同步核对。\n未签名 IPA，需使用本人的证书签名后安装。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
+      "size": 3299604,
       "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
       "subtitle": "红果短剧原生 SwiftUI 客户端"
     },
@@ -1910,21 +1910,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
       "versions": [
         {
-          "version": "3.0.7",
+          "version": "3.0.9",
           "buildVersion": "1",
-          "date": "2026-12-04T17:19:11Z",
+          "date": "2026-12-06T21:53:18Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
-          "size": 73472086,
-          "sha256": "c04a1deb8aa6c260058f2b3d5f5908f5a1984717d4a42cd51dd3db418ea86841",
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+          "size": 67997673,
+          "sha256": "a06d5006f4baa5bf6e8d687c3b078476e48f066173d033b9712fc18913c0c8f3",
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.0.7",
-      "versionDate": "2026-12-04T17:19:11Z",
+      "version": "3.0.9",
+      "versionDate": "2026-12-06T21:53:18Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
-      "size": 73472086,
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+      "size": 67997673,
       "subtitle": "开源侧载工具"
     },
     {
@@ -1935,21 +1935,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
       "versions": [
         {
-          "version": "2.0.1",
-          "buildVersion": "334",
-          "date": "2026-12-03T09:38:46Z",
+          "version": "2.0.2",
+          "buildVersion": "503",
+          "date": "2026-12-06T13:50:03Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
-          "size": 27768231,
-          "sha256": "583b3275eaf9754ba0421cdef6ebc36eb93608c4d781c340ff1399a1e780d1ae",
+          "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
+          "size": 27564242,
+          "sha256": "0657534069fe24b7f3f78ce50d033b6c5ca858deed28e9466ae62ffd75c59fbe",
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.0.1",
-      "versionDate": "2026-12-03T09:38:46Z",
+      "version": "2.0.2",
+      "versionDate": "2026-12-06T13:50:03Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
-      "size": 27768231,
+      "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
+      "size": 27564242,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
     },
     {
@@ -2535,21 +2535,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/breeze-project-org-breeze.png",
       "versions": [
         {
-          "version": "3.1.2",
+          "version": "3.1.3",
           "buildVersion": "2226",
-          "date": "2026-12-01T15:26:28Z",
+          "date": "2026-12-06T05:42:29Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
-          "size": 27840901,
-          "sha256": "d1d2189c8331a9e2d5173e9b94708a9080afc982ecbdf5a7ae93e76cd31348f3",
+          "downloadURL": "https://ghfast.top/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "size": 28853719,
+          "sha256": "0f08ae3657b0338ae1ab49c8d029068556b39c2e9500680bb463e42e788a8fca",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.1.2",
-      "versionDate": "2026-12-01T15:26:28Z",
+      "version": "3.1.3",
+      "versionDate": "2026-12-06T05:42:29Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
-      "size": 27840901,
+      "downloadURL": "https://ghfast.top/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+      "size": 28853719,
       "subtitle": "使用 Flutter 构建的开源漫画阅读器"
     },
     {
@@ -2785,21 +2785,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.5.4",
-          "buildVersion": "33",
-          "date": "2026-12-05T07:42:59Z",
+          "version": "0.5.9",
+          "buildVersion": "38",
+          "date": "2026-12-06T20:39:54Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.5.4/PortQuarry-0.5.4-iOS-arm64-unsigned.ipa",
-          "size": 3905229,
-          "sha256": "c6fb18bd5e126e33a2f8fbad6c496b934b1df1b4a5bc2afaebb97e1a92e5f978",
+          "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.5.9/PortQuarry-0.5.9-iOS-arm64-unsigned.ipa",
+          "size": 3922541,
+          "sha256": "b9286c637f6da4886b64f11d42f78c590043ff448a2f4d9027d0dac6600bb9ae",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.5.4",
-      "versionDate": "2026-12-05T07:42:59Z",
+      "version": "0.5.9",
+      "versionDate": "2026-12-06T20:39:54Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.5.4/PortQuarry-0.5.4-iOS-arm64-unsigned.ipa",
-      "size": 3905229,
+      "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.5.9/PortQuarry-0.5.9-iOS-arm64-unsigned.ipa",
+      "size": 3922541,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
     },
     {
@@ -3010,21 +3010,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
       "versions": [
         {
-          "version": "2.1.0",
-          "buildVersion": "145",
-          "date": "2026-12-05T20:20:01Z",
+          "version": "2.1.1",
+          "buildVersion": "146",
+          "date": "2026-12-06T18:53:29Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
-          "size": 22087393,
-          "sha256": "a97cea0be14eeae27f72345997cb205fa59c911f00845afe05d951e499c40078",
+          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+          "size": 22110375,
+          "sha256": "c8c632d37dd9c2f0c323eac8a665ca0495dd40c6ab49aa9ca6e1ce5f93b3d3d1",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.1.0",
-      "versionDate": "2026-12-05T20:20:01Z",
+      "version": "2.1.1",
+      "versionDate": "2026-12-06T18:53:29Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
-      "size": 22087393,
+      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+      "size": 22110375,
       "subtitle": "开源第三方抖音客户端"
     },
     {
@@ -3333,21 +3333,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/resistanceto-miniwatts.png",
       "versions": [
         {
-          "version": "1.7.0",
-          "buildVersion": "22",
-          "date": "2026-11-07T08:08:32Z",
+          "version": "1.7.1",
+          "buildVersion": "23",
+          "date": "2026-12-06T05:02:49Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "size": 3374224,
-          "sha256": "c8f1332e6f41244be9309a465d17dadef571ffe88d6c650af8f04c2b485768f8",
+          "downloadURL": "https://ghfast.top/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.7.0",
-      "versionDate": "2026-11-07T08:08:32Z",
+      "version": "1.7.1",
+      "versionDate": "2026-12-06T05:02:49Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-      "size": 3374224,
+      "downloadURL": "https://ghfast.top/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+      "size": 3381818,
       "subtitle": "基于私有 API 的 iPhone 电池与充电监测"
     },
     {
