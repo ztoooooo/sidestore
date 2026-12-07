@@ -191,6 +191,23 @@ section{margin-top:64px}
 .log-item .rt .sz{font-size:12px;color:var(--text-3);margin-top:1px;display:block}
 @media(max-width:600px){ .log-item .sb{display:none} }
 
+/* ---------- 同步记录（changelog.json） ---------- */
+.sync-card{background:var(--card);border:1px solid var(--card-border);border-radius:20px;box-shadow:var(--shadow);padding:16px 18px}
+.sync-meta{font-size:13px;color:var(--text-3);display:flex;align-items:center;gap:8px;flex-wrap:wrap;line-height:1.6}
+.badge{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--text-2);white-space:nowrap}
+.badge.ok{background:var(--accent-soft);color:var(--accent-dark)}
+@media (prefers-color-scheme: dark){ .badge.ok{color:#FB923C} }
+.sync-ups{margin-top:10px;display:flex;flex-direction:column}
+.sync-up{display:flex;align-items:center;gap:10px;padding:9px 10px;margin:0 -10px;border-radius:12px;text-align:left;width:calc(100% + 20px);min-height:44px}
+.sync-up:hover{background:var(--accent-soft)}
+.sync-up .nm{font-size:14.5px;font-weight:600;min-width:0;word-break:break-word}
+.sync-up .chg{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--accent-dark);white-space:nowrap}
+@media (prefers-color-scheme: dark){ .sync-up .chg{color:#FB923C} }
+.sync-none{margin-top:12px;font-size:14px;color:var(--text-3)}
+.sync-fail{margin-top:12px;font-size:13.5px;line-height:1.65;color:#B3261E;word-break:break-word}
+@media (prefers-color-scheme: dark){ .sync-fail{color:#F28B82} }
+.sync-note{margin-top:10px;font-size:14px;line-height:1.7;color:var(--text-2);white-space:pre-wrap;word-break:break-word}
+
 /* ---------- footer ---------- */
 footer{margin-top:72px;text-align:center;color:var(--text-3);font-size:13px;line-height:2}
 footer a{color:var(--accent-dark);font-weight:600}
@@ -406,7 +423,7 @@ function siteIconFallback(el){
   <!-- ======= 更新日志页 ======= -->
   <div class="page" id="page-changelog">
   <section id="changelog">
-    <div class="sec-head"><h2>更新日志</h2><span class="hint">每个应用当前版本的发布时间线，点任意一条看详情</span></div>
+    <div class="sec-head"><h2>更新日志</h2><span class="hint" id="logHint">每个应用当前版本的发布时间线，点任意一条看详情</span></div>
     <div id="logWrap"></div>
     <div class="more-row"><button class="more-btn" id="logMoreBtn" style="display:none">查看更早的记录</button></div>
   </section>
@@ -415,7 +432,7 @@ function siteIconFallback(el){
   <footer>
     Tony 的 SideStore 源 · identifier com.uuoooo.sidestore<br>
     有好用的软件想推荐？<a href="https://github.com/ztoooooo/sidestore/issues/new" target="_blank" rel="noopener">提交软件（Issue）</a> 或到 <a href="https://github.com/ztoooooo/sidestore" target="_blank" rel="noopener">GitHub 仓库</a> 提交 PR。<br>
-    本页为发布页预览版，数据与源文件同步于 2026 年 12 月 7 日。
+    应用列表与更新日志在打开页面时从 GitHub 仓库实时拉取；网络异常时显示内置快照（2026 年 12 月 7 日）。
   </footer>
 </main>
 
@@ -432,7 +449,11 @@ var RAW_SOURCE = "https://raw.githubusercontent.com/ztoooooo/sidestore/main/sour
 var MIRROR_PREFIX = "https://ghfast.top/";
 var CDN_SOURCE = "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/source.json";
 var currentApp = null;
-function iconSrc(ic){ return ICON_OVERRIDE[ic] || (ICON_CDN + ic); }
+function iconSrc(ic){
+  if(!ic) return "";
+  if(/^https?:\/\//.test(ic)) return ic;
+  return ICON_OVERRIDE[ic] || (ICON_CDN + ic);
+}
 /* 本地 favicon 加载失败时（如只部署了单个 HTML 的 GitHub Pages）换成仓库 CDN 图标 */
 (function(){
   var probe = new Image();
@@ -474,7 +495,7 @@ var PASTELS = [
   "linear-gradient(135deg,#DFF7F0,#E8E4FF)", "linear-gradient(135deg,#FDE8E8,#FFF1D6)"
 ];
 var PAGE = 60;
-var state = { q: "", sort: "recent", shown: PAGE, logDays: 6, mode: "mirror" };
+var state = { q: "", sort: "recent", shown: PAGE, logDays: 6, logShown: 10, changelog: null, mode: "mirror" };
 
 function fmtSize(b){
   if(!b) return "";
@@ -620,6 +641,11 @@ function renderMarkdown(src){
   return out.join("");
 }
 
+function updateStats(){
+  document.getElementById("statApps").textContent = APPS.length + " 个应用";
+  if(APPS.length) document.getElementById("statDate").textContent = fmtDate(APPS[0].dt);
+}
+
 /* ---------- 订阅地址与连接方式 ---------- */
 (function(){
   document.getElementById("cdnUrl").textContent = CDN_SOURCE;
@@ -632,20 +658,20 @@ function renderMarkdown(src){
   document.getElementById("subCopy").addEventListener("click", function(){ copyText(sourceURL(), this); });
   document.getElementById("cdnCopy").addEventListener("click", function(){ copyText(CDN_SOURCE, this); });
   setMode(state.mode);
-  document.getElementById("statApps").textContent = APPS.length + " 个应用";
-  if(APPS.length) document.getElementById("statDate").textContent = fmtDate(APPS[0].dt);
+  updateStats();
 })();
 
 /* ---------- 最近更新 ---------- */
-(function(){
+function renderRecent(){
   var grid = document.getElementById("recentGrid");
+  grid.innerHTML = "";
   APPS.slice(0, 8).forEach(function(a, i){
     var card = document.createElement("button");
     card.className = "recent-card";
     card.style.background = PASTELS[i % PASTELS.length];
     var fresh = (Date.now() - new Date(a.dt).getTime()) < 14*24*3600*1000;
     card.innerHTML =
-      '<span class="top"><img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.ic) + '" alt="' + esc(a.n) + ' 图标" loading="lazy" onerror="iconFallback(this)">' +
+      '<span class="top"><img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.icf || a.ic) + '" alt="' + esc(a.n) + ' 图标" loading="lazy" onerror="iconFallback(this)">' +
       '<span><h3>' + esc(a.n) + '</h3></span></span>' +
       (fresh ? '<span class="new-chip">NEW UPDATE</span>' : '') +
       '<p>' + esc(a.s || a.desc) + '</p>' +
@@ -653,7 +679,8 @@ function renderMarkdown(src){
     card.addEventListener("click", function(){ openDetail(a); });
     grid.appendChild(card);
   });
-})();
+}
+renderRecent();
 
 /* ---------- 应用库 ---------- */
 function filtered(){
@@ -682,7 +709,7 @@ function renderGrid(){
     var card = document.createElement("button");
     card.className = "card";
     card.innerHTML =
-      '<span class="head"><img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.ic) + '" alt="' + esc(a.n) + ' 图标" loading="lazy" onerror="iconFallback(this)">' +
+      '<span class="head"><img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.icf || a.ic) + '" alt="' + esc(a.n) + ' 图标" loading="lazy" onerror="iconFallback(this)">' +
       '<span class="head-titles"><span class="name">' + esc(a.n) + '</span><span class="dev">' + esc(a.d) + '</span></span>' +
       '<span class="ver-chip">v' + esc(a.v) + '</span></span>' +
       '<span class="sub-t">' + esc(a.s || a.desc) + '</span>' +
@@ -712,8 +739,9 @@ document.getElementById("sortRecent").addEventListener("click", function(){ setS
 document.getElementById("sortName").addEventListener("click", function(){ setSort("name"); });
 renderGrid();
 
-/* ---------- 更新日志 ---------- */
-function renderLog(){
+/* ---------- 更新日志（内置快照兜底：按应用版本日期推导） ---------- */
+function renderLogDerived(){
+  document.getElementById("logHint").textContent = "每个应用当前版本的发布时间线，点任意一条看详情";
   var byDate = {};
   APPS.forEach(function(a){
     var key = (a.dt || "").slice(0, 10) || "未知日期";
@@ -730,7 +758,7 @@ function renderLog(){
     g.className = "log-group";
     var items = byDate[day].map(function(a){
       return '<button class="log-item" data-b="' + esc(a.b) + '">' +
-        '<img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.ic) + '" alt="" loading="lazy" onerror="iconFallback(this)">' +
+        '<img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.icf || a.ic) + '" alt="" loading="lazy" onerror="iconFallback(this)">' +
         '<span style="min-width:0"><span class="nm">' + esc(a.n) + '</span><br><span class="sb">' + esc(a.s || a.desc) + '</span></span>' +
         '<span class="rt"><span class="vv">v' + esc(a.v) + '</span><span class="sz">' + esc(fmtSize(a.sz)) + '</span></span></button>';
     }).join("");
@@ -749,9 +777,10 @@ function renderLog(){
   }
 }
 document.getElementById("logMoreBtn").addEventListener("click", function(){
-  state.logDays += 10; renderLog();
+  if(state.changelog){ state.logShown += 10; renderChangelog(); }
+  else { state.logDays += 10; renderLogDerived(); }
 });
-renderLog();
+renderLogDerived();
 
 /* ---------- 详情弹窗 ---------- */
 var overlay = document.getElementById("overlay");
@@ -764,7 +793,7 @@ function openDetail(a){
   currentApp = a;
   var dl = dlURL(a);
   var html =
-    '<div class="sheet-head"><img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.ic) + '" alt="' + esc(a.n) + ' 图标" onerror="iconFallback(this)">' +
+    '<div class="sheet-head"><img src="' + iconSrc(a.ic) + '" data-ic="' + esc(a.icf || a.ic) + '" alt="' + esc(a.n) + ' 图标" onerror="iconFallback(this)">' +
     '<div style="min-width:0"><h3>' + esc(a.n) + '</h3><div class="dv">' + esc(a.d) + '</div>' +
     (a.s ? '<div class="sb2">' + esc(a.s) + '</div>' : '') + '</div>' +
     '<button class="close-x" id="closeSheet" aria-label="关闭">✕</button></div>';
@@ -836,6 +865,142 @@ document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeDe
     if(PAGES.indexOf(h) !== -1) activate(h);
   });
   activate(location.hash.replace("#", ""));
+})();
+
+/* ---------- 实时数据：打开页面时从仓库拉取最新 source.json / changelog.json，失败用内置快照兜底 ---------- */
+var CHANGELOG_URL = "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/changelog.json";
+function mapSourceApp(a){
+  var v = (a.versions && a.versions[0]) || {};
+  var icon = a.iconURL || "";
+  var sz = (v.size != null ? v.size : a.size);
+  return {
+    n: a.name || "",
+    d: a.developerName || "",
+    b: a.bundleIdentifier || "",
+    s: a.subtitle || "",
+    desc: a.localizedDescription || "",
+    v: v.version || a.version || "",
+    bv: v.buildVersion || "",
+    dt: v.date || a.versionDate || "",
+    sz: (typeof sz === "number" ? sz : parseInt(sz, 10)) || 0,
+    os: v.minOSVersion || "",
+    sha: v.sha256 || "",
+    dl: v.downloadURL || a.downloadURL || "",
+    vd: v.localizedDescription || a.versionDescription || "",
+    ic: icon,
+    icf: icon.split("/").pop() || ""
+  };
+}
+function applyData(){
+  updateStats();
+  renderRecent();
+  renderGrid();
+  if(state.changelog) renderChangelog(); else renderLogDerived();
+}
+function fmtDay(s){
+  if(!s) return "";
+  s = String(s);
+  if(/^\d{4}-\d{2}-\d{2}$/.test(s)) return fmtDate(s + "T00:00:00");
+  return fmtDate(s);
+}
+function fmtTime(iso){
+  var d = new Date(iso);
+  if(isNaN(d.getTime())) return "";
+  return String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+}
+function failedText(f){
+  if(f == null || f === "") return "";
+  if(typeof f === "number") return f > 0 ? (f + " 个来源") : "";
+  if(typeof f === "string") return f;
+  if(Object.prototype.toString.call(f) === "[object Array]"){
+    return f.map(function(x){
+      if(x == null) return "";
+      if(typeof x === "string") return x;
+      return x.name || x.source || x.repo || x.title || "";
+    }).filter(Boolean).join("、");
+  }
+  if(typeof f === "object") return f.name || f.source || "";
+  return "";
+}
+function renderChangelog(){
+  document.getElementById("logHint").textContent = "每日自动同步的记录：更新了哪些应用、失败来源与推送状态，点应用名看详情";
+  var entries = (state.changelog || []).slice().sort(function(x, y){
+    return String(y.syncedAt || y.date || "").localeCompare(String(x.syncedAt || x.date || ""));
+  });
+  var wrap = document.getElementById("logWrap");
+  wrap.innerHTML = "";
+  if(!entries.length){
+    wrap.innerHTML = '<div class="empty">暂无同步记录。</div>';
+  }
+  entries.slice(0, state.logShown).forEach(function(e){
+    var ups = (e.updated && e.updated.length) ? e.updated : [];
+    var g = document.createElement("div");
+    g.className = "log-group";
+    var html = '<div class="log-date">' + esc(fmtDay(e.date || e.syncedAt) || "未知日期") +
+      (ups.length ? '<span class="cnt">更新 ' + ups.length + ' 个应用</span>' : '') + '</div>';
+    html += '<div class="sync-card">';
+    var meta = [];
+    var t = e.syncedAt ? fmtTime(e.syncedAt) : "";
+    if(t) meta.push("同步于 " + t);
+    if(e.appsTotal != null && e.appsTotal !== "") meta.push("源内共 " + e.appsTotal + " 个应用");
+    html += '<div class="sync-meta">' + (meta.length ? '<span>' + esc(meta.join(" · ")) + '</span>' : '') +
+      '<span class="badge' + (e.pushed ? ' ok' : '') + '">' + (e.pushed ? "已推送" : "未推送") + '</span></div>';
+    if(ups.length){
+      html += '<div class="sync-ups">' + ups.map(function(u){
+        var nm = (u && u.name) || "";
+        var chg = "";
+        if(u && u.from && u.to) chg = u.from + " → " + u.to;
+        else if(u && u.to) chg = "→ " + u.to;
+        else if(u && u.from) chg = u.from;
+        return '<button type="button" class="sync-up" data-n="' + esc(nm) + '"><span class="nm">' + esc(nm) + '</span>' +
+          (chg ? '<span class="chg">' + esc(chg) + '</span>' : '') + '</button>';
+      }).join("") + '</div>';
+    } else {
+      html += '<p class="sync-none">本次同步没有应用更新。</p>';
+    }
+    var ft = failedText(e.failed);
+    if(ft) html += '<p class="sync-fail">失败来源：' + esc(ft) + '</p>';
+    if(e.note) html += '<p class="sync-note">' + esc(e.note) + '</p>';
+    html += '</div>';
+    g.innerHTML = html;
+    wrap.appendChild(g);
+  });
+  var btn = document.getElementById("logMoreBtn");
+  btn.style.display = entries.length > state.logShown ? "" : "none";
+  var items = wrap.querySelectorAll(".sync-up");
+  for(var i = 0; i < items.length; i++){
+    items[i].addEventListener("click", function(){
+      var n = this.getAttribute("data-n");
+      for(var j = 0; j < APPS.length; j++) if(APPS[j].n === n){ openDetail(APPS[j]); break; }
+    });
+  }
+}
+(function loadLiveData(){
+  if(!window.fetch) return;
+  fetch(CDN_SOURCE, { cache: "no-cache" }).then(function(r){
+    if(!r.ok) throw new Error("source " + r.status);
+    return r.json();
+  }).then(function(data){
+    if(!data || !data.apps || !data.apps.length) return;
+    var mapped = [];
+    for(var i = 0; i < data.apps.length; i++){
+      var m = mapSourceApp(data.apps[i]);
+      if(m.n) mapped.push(m);
+    }
+    if(!mapped.length) return;
+    mapped.sort(function(x, y){ return (y.dt || "") < (x.dt || "") ? -1 : ((y.dt || "") > (x.dt || "") ? 1 : 0); });
+    APPS = mapped;
+    applyData();
+  }).catch(function(){ /* 拉取失败：继续使用内置快照 */ });
+  fetch(CHANGELOG_URL, { cache: "no-cache" }).then(function(r){
+    if(!r.ok) throw new Error("changelog " + r.status);
+    return r.json();
+  }).then(function(list){
+    if(Object.prototype.toString.call(list) !== "[object Array]") return;
+    state.changelog = list;
+    state.logShown = 10;
+    renderChangelog();
+  }).catch(function(){ /* 拉取失败：更新日志继续用内置快照推导 */ });
 })();
 </script>
 </body>
