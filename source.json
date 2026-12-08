@@ -590,21 +590,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coolapk-desktop-coolapk-desktop.png",
       "versions": [
         {
-          "version": "1.50.0",
-          "buildVersion": "150.9.99",
-          "date": "2026-12-03T08:08:29Z",
+          "version": "1.51.0",
+          "buildVersion": "151.9.99",
+          "date": "2026-12-07T07:23:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
-          "size": 9337118,
-          "sha256": "047b0cf9863244668194149935745e8f4bfae598d0455907dffd97296fedd305",
+          "downloadURL": "https://ghfast.top/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
+          "size": 9368319,
+          "sha256": "f5a2f32ff1a72eeece4d70a3d6d4133cd4f3e22a3c4875ddce465c2512ed27a1",
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.50.0",
-      "versionDate": "2026-12-03T08:08:29Z",
+      "version": "1.51.0",
+      "versionDate": "2026-12-07T07:23:34Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
-      "size": 9337118,
+      "downloadURL": "https://ghfast.top/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
+      "size": 9368319,
       "subtitle": "非官方酷安第三方客户端 — 基于 Tauri 2"
     },
     {
@@ -716,21 +716,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/predidit-kazumi.png",
       "versions": [
         {
-          "version": "2.4.8",
-          "buildVersion": "20408",
-          "date": "2026-12-06T14:02:10Z",
+          "version": "2.4.9",
+          "buildVersion": "20409",
+          "date": "2026-12-07T13:44:44Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-          "size": 30473508,
-          "sha256": "4a095c94fa002e13b182e5a8c8193daa6423355aa40b4a9002fbd7aa0f87441c",
+          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "sha256": "bd45d0354b263db649fb6845db7c3bbc18f2dc513a5f966c6ee5c7a0bb99053a",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.4.8",
-      "versionDate": "2026-12-06T14:02:10Z",
+      "version": "2.4.9",
+      "versionDate": "2026-12-07T13:44:44Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-      "size": 30473508,
+      "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+      "size": 30514267,
       "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
@@ -887,21 +887,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mrdrvt99-youproextra.png",
       "versions": [
         {
-          "version": "21.47.6",
-          "buildVersion": "21.47.6",
-          "date": "2026-12-02T20:58:59Z",
+          "version": "21.49.5",
+          "buildVersion": "21.49.5",
+          "date": "2026-12-07T09:39:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.47.6_1.2.0.ipa",
-          "size": 138861124,
-          "sha256": "5e5ee1e4affaaec2cd64c1abcb691f247a496acced52afa442ace62e19b4acc6",
+          "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa4/YouProExtra_21.49.5_1.3.4.ipa",
+          "size": 137252271,
+          "sha256": "21d75bfd0bbc8cbbbab372683a39a1ac988e89d4d4103d5fcaaa0b37beca38f0",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "21.47.6",
-      "versionDate": "2026-12-02T20:58:59Z",
+      "version": "21.49.5",
+      "versionDate": "2026-12-07T09:39:34Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.47.6_1.2.0.ipa",
-      "size": 138861124,
+      "downloadURL": "https://ghfast.top/https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa4/YouProExtra_21.49.5_1.3.4.ipa",
+      "size": 137252271,
       "subtitle": "YouTube 增强版"
     },
     {
@@ -914,21 +914,21 @@
       "tintColor": "#0E7490",
       "versions": [
         {
-          "version": "3.5.7",
-          "buildVersion": "3.5.7",
-          "date": "2026-12-06T17:36:13Z",
+          "version": "3.6.3",
+          "buildVersion": "3.6.3",
+          "date": "2026-12-07T19:47:17Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
-          "size": 6253778,
-          "sha256": "47004e54277fcc612d0d379681c1d2c7628506f6800ee33101377a0bc57a7f3c",
+          "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
+          "size": 6879812,
+          "sha256": "12d1e237b0ef70872dc8440029274fd9b1bee5c1be3af7426fe119a587796b1d",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.5.7",
-      "versionDate": "2026-12-06T17:36:13Z",
+      "version": "3.6.3",
+      "versionDate": "2026-12-07T19:47:17Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
-      "size": 6253778
+      "downloadURL": "https://ghfast.top/https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
+      "size": 6879812
     },
     {
       "name": "GestaltX",
@@ -1123,21 +1123,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kaic5504-bilifast.png",
       "versions": [
         {
-          "version": "1.6.0",
+          "version": "1.6.1",
           "buildVersion": "1",
-          "date": "2026-12-04T20:04:16Z",
+          "date": "2026-12-07T09:18:13Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
-          "size": 19686151,
-          "sha256": "f6111b3c0dedd3f2e333684daeddca6df895acc2f48b1e090b1affba762db2c2",
+          "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+          "size": 19772825,
+          "sha256": "8df99d35b25278e0eff5fca5c792d26a1a096684673984b07cef73ae8f2e45fc",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.6.0",
-      "versionDate": "2026-12-04T20:04:16Z",
+      "version": "1.6.1",
+      "versionDate": "2026-12-07T09:18:13Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
-      "size": 19686151,
+      "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+      "size": 19772825,
       "subtitle": "还是熟悉的味道"
     },
     {
@@ -1235,21 +1235,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
       "versions": [
         {
-          "version": "3.1.7",
-          "buildVersion": "30107",
-          "date": "2026-12-06T14:49:48Z",
+          "version": "3.1.8",
+          "buildVersion": "30108",
+          "date": "2026-12-07T16:28:35Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
-          "size": 21460605,
-          "sha256": "e3d476dd03118f27f569ef8b851909eb19344a5f5a995e7dd9bd0e79ee4297e2",
+          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
+          "size": 21469654,
+          "sha256": "340e5e172f06790e5670770d9e8633f9a01d07220bb4360af494cc648e47813c",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.7",
-      "versionDate": "2026-12-06T14:49:48Z",
+      "version": "3.1.8",
+      "versionDate": "2026-12-07T16:28:35Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
-      "size": 21460605,
+      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
+      "size": 21469654,
       "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
@@ -1285,21 +1285,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
       "versions": [
         {
-          "version": "1.0.66",
-          "buildVersion": "91",
-          "date": "2026-12-06T15:00:56Z",
+          "version": "1.0.67",
+          "buildVersion": "92",
+          "date": "2026-12-07T09:32:50Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-          "size": 35999434,
-          "sha256": "b9e8e6a7d23d0fc2fa4c51524f77bf4697d185ce13eb06fcf4e2ca76b6f99b12",
+          "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
+          "size": 37003036,
+          "sha256": "8c4a676a2f1eee1255daa54f9513c4c336cbf7de2b0c1a164427dd76238ec323",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.66",
-      "versionDate": "2026-12-06T15:00:56Z",
+      "version": "1.0.67",
+      "versionDate": "2026-12-07T09:32:50Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-      "size": 35999434,
+      "downloadURL": "https://ghfast.top/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
+      "size": 37003036,
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
@@ -1335,21 +1335,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
       "versions": [
         {
-          "version": "1.0.15",
-          "buildVersion": "16",
-          "date": "2026-12-06T08:59:51Z",
+          "version": "1.0.18",
+          "buildVersion": "19",
+          "date": "2026-12-07T08:37:50Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
-          "size": 60637483,
-          "sha256": "6e98ebe8af0693308144f82e44bbab836f9a7d5d211ffc298b20d180dae124d0",
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
+          "size": 60656020,
+          "sha256": "9b79d1f8c2943b8d618a25f6f2ed226fe2cb9d7f635655dba248a2ca6697aad9",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.15",
-      "versionDate": "2026-12-06T08:59:51Z",
+      "version": "1.0.18",
+      "versionDate": "2026-12-07T08:37:50Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
-      "size": 60637483,
+      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
+      "size": 60656020,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
@@ -1659,21 +1659,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
       "versions": [
         {
-          "version": "2.1.2",
-          "buildVersion": "48",
-          "date": "2026-12-06T09:23:56Z",
+          "version": "2.1.3",
+          "buildVersion": "49",
+          "date": "2026-12-07T22:46:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
-          "size": 53718920,
-          "sha256": "6ae6f8a8f292cb8e6ddd0f0ec89d6eb7c8dd5fc99e6e5c159eecd3853f14cac8",
+          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.3/MoviePilot-2.1.3-ios-unsigned.ipa",
+          "size": 53865640,
+          "sha256": "25f05734be633b2b8dbb5cb6bec23c262f4ae5032ad26c16a9ab1042ae3ca10e",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.1.2",
-      "versionDate": "2026-12-06T09:23:56Z",
+      "version": "2.1.3",
+      "versionDate": "2026-12-07T22:46:34Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
-      "size": 53718920,
+      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.3/MoviePilot-2.1.3-ios-unsigned.ipa",
+      "size": 53865640,
       "subtitle": "MoviePilot 的 iOS 原生客户端"
     },
     {
@@ -1935,21 +1935,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
       "versions": [
         {
-          "version": "2.0.2",
-          "buildVersion": "503",
-          "date": "2026-12-06T13:50:03Z",
+          "version": "2.0.3",
+          "buildVersion": "569",
+          "date": "2026-12-07T17:12:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-          "size": 27564242,
-          "sha256": "0657534069fe24b7f3f78ce50d033b6c5ca858deed28e9466ae62ffd75c59fbe",
+          "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+          "size": 27994435,
+          "sha256": "302ab98b7c2f1582d0778e6517b24b1f2dd2cde39c4ff7585aae189a18e67481",
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.0.2",
-      "versionDate": "2026-12-06T13:50:03Z",
+      "version": "2.0.3",
+      "versionDate": "2026-12-07T17:12:34Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-      "size": 27564242,
+      "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+      "size": 27994435,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
     },
     {
@@ -2585,21 +2585,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
       "versions": [
         {
-          "version": "0.9.40",
-          "buildVersion": "122",
-          "date": "2026-12-04T19:39:34Z",
+          "version": "0.9.50",
+          "buildVersion": "124",
+          "date": "2026-12-07T19:05:23Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-          "size": 2411848,
-          "sha256": "c5619cf603edf8874ff43bcca2ce486e8e0609292265b7c7f7ff4a44df33a6f5",
+          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "size": 3618141,
+          "sha256": "76ac1bd659c9f110207a5be352b7e670d579fd4b721c80a40dc9d182782e7b69",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.40",
-      "versionDate": "2026-12-04T19:39:34Z",
+      "version": "0.9.50",
+      "versionDate": "2026-12-07T19:05:23Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-      "size": 2411848,
+      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+      "size": 3618141,
       "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
@@ -2635,21 +2635,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/ckxkx-account-atlas.png",
       "versions": [
         {
-          "version": "2.8",
-          "buildVersion": "1176",
-          "date": "2026-12-04T08:38:26Z",
+          "version": "2.9",
+          "buildVersion": "1194",
+          "date": "2026-12-07T08:20:35Z",
           "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
-          "size": 4875427,
-          "sha256": "e894c7cdacdcd06fa3ac0b16e3e500d3c728ee9a40a95848057a81063519a109",
+          "downloadURL": "https://ghfast.top/https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+          "size": 4960117,
+          "sha256": "cdd368ddadf59930ff5fb302057bdd4917f66c1d087ce0982a4d9a27a3208d56",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.8",
-      "versionDate": "2026-12-04T08:38:26Z",
+      "version": "2.9",
+      "versionDate": "2026-12-07T08:20:35Z",
       "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
-      "size": 4875427,
+      "downloadURL": "https://ghfast.top/https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+      "size": 4960117,
       "subtitle": "记录邮箱和手机号绑定的各类账号 — 支持卡包视图"
     },
     {
@@ -3526,31 +3526,6 @@
       "subtitle": "面向开发者证书的免费开源侧载工具"
     },
     {
-      "name": "BiliSponsorBlock",
-      "bundleIdentifier": "tv.danmaku.bilianime",
-      "developerName": "lcmovie",
-      "localizedDescription": "官方哔哩哔哩 iOS App 的 SponsorBlock 空降助手插件——自动跳过赞助、自我推广、片头片尾等片段，支持分类独立设置与进度条彩色标记。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/lcmovie-bilisponsorblock-ios.png",
-      "versions": [
-        {
-          "version": "9.10.0",
-          "buildVersion": "91000100",
-          "date": "2026-10-19T07:09:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa",
-          "size": 279835183,
-          "sha256": "224517ed22e74ccc1ed7403e6bfd44fe2277be5380630262254e29cfb1fbd945",
-          "minOSVersion": "10.0"
-        }
-      ],
-      "version": "9.10.0",
-      "versionDate": "2026-10-19T07:09:39Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa",
-      "size": 279835183,
-      "subtitle": "官方哔哩哔哩 iOS App 的"
-    },
-    {
       "name": "Asspp",
       "bundleIdentifier": "wiki.qaq.Asspp",
       "developerName": "Lakr233",
@@ -3599,32 +3574,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
       "size": 7328410,
       "subtitle": "在另一台 iGhostVT 设备上打开终端"
-    },
-    {
-      "name": "Coda",
-      "bundleIdentifier": "wow.caicai.coda",
-      "developerName": "Wow-CaiCai",
-      "subtitle": "多音源聚合音乐客户端",
-      "localizedDescription": "Coda：面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。iOS 包为未签名 IPA，需要用自己的证书签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coda.png",
-      "tintColor": "#2563EB",
-      "versions": [
-        {
-          "version": "0.1.5",
-          "buildVersion": "13",
-          "date": "2026-12-05T12:31:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-          "size": 10058226,
-          "sha256": "4b5124d35b6374ef772b64e22e80a56142cb2607882cf0ecd419241fa6eec6c6",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.1.5",
-      "versionDate": "2026-12-05T12:31:45Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-      "size": 10058226
     }
   ],
   "news": []
