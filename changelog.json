@@ -1,1 +1,363 @@
-[{"appsTotal":140,"date":"2026-12-08","failed":["Coda","BiliSponsorBlock"],"note":"Coda、BiliSponsorBlock 因来源抓取失败已从源中移除（Coda 无法解析最新 Release；BiliSponsorBlock 最新 Release v2.1.0 无 IPA 附件），应用总数由 142 降至 140。","pushed":true,"removed":["Coda","BiliSponsorBlock"],"syncedAt":"2026-12-08T09:23:16+08:00","updated":[{"from":"1.50.0","name":"CoolapkDesktop","to":"1.51.0"},{"from":"2.4.8","name":"Kazumi","to":"2.4.9"},{"from":"21.47.6","name":"YouProEXTRA","to":"21.49.5"},{"from":"3.5.7","name":"HGhubX","to":"3.6.3"},{"from":"1.6.0","name":"BiliFast","to":"1.6.1"},{"from":"3.1.7","name":"Kazumi-Swift","to":"3.1.8"},{"from":"1.0.66","name":"LiLite","to":"1.0.67"},{"from":"1.0.15","name":"i短剧","to":"1.0.18"},{"from":"2.1.2","name":"MoviePilot","to":"2.1.3"},{"from":"2.0.2","name":"cilicili","to":"2.0.3"},{"from":"0.9.40","name":"WQ Files","to":"0.9.50"},{"from":"2.8","name":"Account Atlas","to":"2.9"}]},{"appsTotal":142,"date":"2026-12-07","failed":[],"pushed":true,"syncedAt":"2026-12-07T09:23:14+08:00","updated":[{"from":null,"name":"Swift C001APK","to":"2.3.1"},{"from":null,"name":"Kazumi","to":"2.4.8"},{"from":null,"name":"HGhubX","to":"3.5.7"},{"from":null,"name":"Kazumi-Swift","to":"3.1.7"},{"from":null,"name":"LiLite","to":"1.0.66"},{"from":null,"name":"i短剧","to":"1.0.15"},{"from":null,"name":"Reynard Browser","to":"0.24.3"},{"from":null,"name":"MoviePilot","to":"2.1.2"},{"from":null,"name":"红果独立版","to":"0.2.0"},{"from":null,"name":"APP","to":"3.0.9"},{"from":null,"name":"cilicili","to":"2.0.2"},{"from":null,"name":"Breeze","to":"3.1.3"},{"from":null,"name":"PortQuarry","to":"0.5.9"},{"from":null,"name":"DouDuo","to":"2.1.1"},{"from":null,"name":"MiniWatts","to":"1.7.1"}]},{"appsTotal":142,"date":"2026-12-06","failed":[],"pushed":true,"syncedAt":"2026-12-06T09:23:14+08:00","updated":[{"from":null,"name":"Kazumi-Swift","to":"3.1.6"},{"from":null,"name":"LiLite","to":"1.0.63"},{"from":null,"name":"MoviePilot","to":"2.1.1"},{"from":null,"name":"Mornye","to":"5.5.1"},{"from":null,"name":"DouDuo","to":"2.1.0"},{"from":null,"name":"GuoDuo","to":"1.1.8"}]},{"appsTotal":142,"date":"2026-12-05","failed":[],"pushed":true,"syncedAt":"2026-12-05T09:23:14+08:00","updated":[{"from":"4.1.0","name":"Apollo Reborn","to":"4.2.0"},{"from":"3.3.1","name":"HGhubX","to":"3.4.1"},{"from":"1.5.0","name":"BiliFast","to":"1.6.0"},{"from":"1.0.60","name":"LiLite","to":"1.0.61"},{"from":"1.0.12","name":"i短剧","to":"1.0.13"},{"from":"4.7.0","name":"Mori","to":"4.8.0"},{"from":"3.0.6","name":"APP","to":"3.0.7"},{"from":"0.9.32","name":"WQ Files","to":"0.9.40"},{"from":"0.3.3","name":"PortQuarry","to":"0.5.1"}]},{"appsTotal":142,"date":"2026-12-04","failed":[],"note":"批量添加完成，源内应用从 8 个扩至 142 个；全部应用补齐中文描述与简介。","pushed":true,"syncedAt":"2026-12-04T18:47:00+08:00","updated":[]}]
+[
+  {
+    "date": "2026-12-09",
+    "syncedAt": "2026-12-09T09:52:21+08:00",
+    "appsTotal": 141,
+    "updated": [
+      {
+        "name": "CoolapkDesktop",
+        "from": "1.51.0",
+        "to": "1.51.1"
+      },
+      {
+        "name": "Musly",
+        "from": "2.0.3",
+        "to": "2.1.0"
+      },
+      {
+        "name": "HGhubX",
+        "from": "3.6.3",
+        "to": "3.7.0"
+      },
+      {
+        "name": "Kazumi-Swift",
+        "from": "3.1.8",
+        "to": "3.1.9"
+      },
+      {
+        "name": "LiLite",
+        "from": "1.0.67",
+        "to": "1.0.68"
+      },
+      {
+        "name": "APP",
+        "from": "3.0.9",
+        "to": "3.1.0"
+      },
+      {
+        "name": "BCD",
+        "from": "0.1.1000",
+        "to": "0.1.1005"
+      },
+      {
+        "name": "Orca",
+        "from": "0.1.8",
+        "to": "0.1.10"
+      },
+      {
+        "name": "TwinDesk",
+        "from": "3.3.3",
+        "to": "3.3.4"
+      },
+      {
+        "name": "iBuilder",
+        "from": "0.1.8",
+        "to": "0.2.0"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.5.9",
+        "to": "0.5.14"
+      },
+      {
+        "name": "IPA Decrypt",
+        "from": "1.1.1",
+        "to": "1.1.2"
+      },
+      {
+        "name": "DouDuo",
+        "from": "2.1.1",
+        "to": "2.2.0"
+      },
+      {
+        "name": "GuoDuo",
+        "from": "1.1.8",
+        "to": "1.2.0"
+      },
+      {
+        "name": "音多",
+        "from": null,
+        "to": "0.10.0"
+      },
+      {
+        "name": "WQManager",
+        "from": "0.6.2",
+        "to": "0.7.0"
+      },
+      {
+        "name": "Rich4Renew",
+        "from": "1.3.0",
+        "to": "1.4.2"
+      }
+    ],
+    "failed": [
+      "Coda",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "CoolapkDesktop 回归：v1.51.1 已附 IPA（09:23 同步时该版本暂无 IPA，曾短暂掉出源），应用总数由 140 增至 141；Coda、BiliSponsorBlock 仍因上游无可用 IPA 未入源。源文件与三份镜像变体均已推送。"
+  },
+  {
+    "appsTotal": 140,
+    "date": "2026-12-08",
+    "failed": [
+      "Coda",
+      "BiliSponsorBlock"
+    ],
+    "note": "Coda、BiliSponsorBlock 因来源抓取失败已从源中移除（Coda 无法解析最新 Release；BiliSponsorBlock 最新 Release v2.1.0 无 IPA 附件），应用总数由 142 降至 140。",
+    "pushed": true,
+    "removed": [
+      "Coda",
+      "BiliSponsorBlock"
+    ],
+    "syncedAt": "2026-12-08T09:23:16+08:00",
+    "updated": [
+      {
+        "from": "1.50.0",
+        "name": "CoolapkDesktop",
+        "to": "1.51.0"
+      },
+      {
+        "from": "2.4.8",
+        "name": "Kazumi",
+        "to": "2.4.9"
+      },
+      {
+        "from": "21.47.6",
+        "name": "YouProEXTRA",
+        "to": "21.49.5"
+      },
+      {
+        "from": "3.5.7",
+        "name": "HGhubX",
+        "to": "3.6.3"
+      },
+      {
+        "from": "1.6.0",
+        "name": "BiliFast",
+        "to": "1.6.1"
+      },
+      {
+        "from": "3.1.7",
+        "name": "Kazumi-Swift",
+        "to": "3.1.8"
+      },
+      {
+        "from": "1.0.66",
+        "name": "LiLite",
+        "to": "1.0.67"
+      },
+      {
+        "from": "1.0.15",
+        "name": "i短剧",
+        "to": "1.0.18"
+      },
+      {
+        "from": "2.1.2",
+        "name": "MoviePilot",
+        "to": "2.1.3"
+      },
+      {
+        "from": "2.0.2",
+        "name": "cilicili",
+        "to": "2.0.3"
+      },
+      {
+        "from": "0.9.40",
+        "name": "WQ Files",
+        "to": "0.9.50"
+      },
+      {
+        "from": "2.8",
+        "name": "Account Atlas",
+        "to": "2.9"
+      }
+    ]
+  },
+  {
+    "appsTotal": 142,
+    "date": "2026-12-07",
+    "failed": [],
+    "pushed": true,
+    "syncedAt": "2026-12-07T09:23:14+08:00",
+    "updated": [
+      {
+        "from": null,
+        "name": "Swift C001APK",
+        "to": "2.3.1"
+      },
+      {
+        "from": null,
+        "name": "Kazumi",
+        "to": "2.4.8"
+      },
+      {
+        "from": null,
+        "name": "HGhubX",
+        "to": "3.5.7"
+      },
+      {
+        "from": null,
+        "name": "Kazumi-Swift",
+        "to": "3.1.7"
+      },
+      {
+        "from": null,
+        "name": "LiLite",
+        "to": "1.0.66"
+      },
+      {
+        "from": null,
+        "name": "i短剧",
+        "to": "1.0.15"
+      },
+      {
+        "from": null,
+        "name": "Reynard Browser",
+        "to": "0.24.3"
+      },
+      {
+        "from": null,
+        "name": "MoviePilot",
+        "to": "2.1.2"
+      },
+      {
+        "from": null,
+        "name": "红果独立版",
+        "to": "0.2.0"
+      },
+      {
+        "from": null,
+        "name": "APP",
+        "to": "3.0.9"
+      },
+      {
+        "from": null,
+        "name": "cilicili",
+        "to": "2.0.2"
+      },
+      {
+        "from": null,
+        "name": "Breeze",
+        "to": "3.1.3"
+      },
+      {
+        "from": null,
+        "name": "PortQuarry",
+        "to": "0.5.9"
+      },
+      {
+        "from": null,
+        "name": "DouDuo",
+        "to": "2.1.1"
+      },
+      {
+        "from": null,
+        "name": "MiniWatts",
+        "to": "1.7.1"
+      }
+    ]
+  },
+  {
+    "appsTotal": 142,
+    "date": "2026-12-06",
+    "failed": [],
+    "pushed": true,
+    "syncedAt": "2026-12-06T09:23:14+08:00",
+    "updated": [
+      {
+        "from": null,
+        "name": "Kazumi-Swift",
+        "to": "3.1.6"
+      },
+      {
+        "from": null,
+        "name": "LiLite",
+        "to": "1.0.63"
+      },
+      {
+        "from": null,
+        "name": "MoviePilot",
+        "to": "2.1.1"
+      },
+      {
+        "from": null,
+        "name": "Mornye",
+        "to": "5.5.1"
+      },
+      {
+        "from": null,
+        "name": "DouDuo",
+        "to": "2.1.0"
+      },
+      {
+        "from": null,
+        "name": "GuoDuo",
+        "to": "1.1.8"
+      }
+    ]
+  },
+  {
+    "appsTotal": 142,
+    "date": "2026-12-05",
+    "failed": [],
+    "pushed": true,
+    "syncedAt": "2026-12-05T09:23:14+08:00",
+    "updated": [
+      {
+        "from": "4.1.0",
+        "name": "Apollo Reborn",
+        "to": "4.2.0"
+      },
+      {
+        "from": "3.3.1",
+        "name": "HGhubX",
+        "to": "3.4.1"
+      },
+      {
+        "from": "1.5.0",
+        "name": "BiliFast",
+        "to": "1.6.0"
+      },
+      {
+        "from": "1.0.60",
+        "name": "LiLite",
+        "to": "1.0.61"
+      },
+      {
+        "from": "1.0.12",
+        "name": "i短剧",
+        "to": "1.0.13"
+      },
+      {
+        "from": "4.7.0",
+        "name": "Mori",
+        "to": "4.8.0"
+      },
+      {
+        "from": "3.0.6",
+        "name": "APP",
+        "to": "3.0.7"
+      },
+      {
+        "from": "0.9.32",
+        "name": "WQ Files",
+        "to": "0.9.40"
+      },
+      {
+        "from": "0.3.3",
+        "name": "PortQuarry",
+        "to": "0.5.1"
+      }
+    ]
+  },
+  {
+    "appsTotal": 142,
+    "date": "2026-12-04",
+    "failed": [],
+    "note": "批量添加完成，源内应用从 8 个扩至 142 个；全部应用补齐中文描述与简介。",
+    "pushed": true,
+    "syncedAt": "2026-12-04T18:47:00+08:00",
+    "updated": []
+  }
+]
