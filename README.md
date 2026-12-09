@@ -16,7 +16,7 @@
 
 按你想用的加速镜像，任选一个地址粘贴到 SideStore → Sources → + ：
 
-- gh-proxy（推荐）：`https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghproxy.json`
+- gh-proxy（推荐）：`https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-gh-proxy.json`
 - ghfast：`https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghfast.json`
 - 直连：`https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-direct.json`
 - jsDelivr CDN（默认源文件）：`https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/source.json`
