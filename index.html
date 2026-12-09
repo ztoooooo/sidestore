@@ -611,8 +611,8 @@ function siteIconFallback(el){
     <div class="sub-list">
       <div class="sub-row" data-subrow="gh-proxy">
         <span class="tag">gh-proxy 加速</span>
-        <span class="url">https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghproxy.json</span>
-        <button class="copy-btn" data-copy="https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghproxy.json">复制</button>
+        <span class="url">https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-gh-proxy.json</span>
+        <button class="copy-btn" data-copy="https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-gh-proxy.json">复制</button>
       </div>
       <div class="sub-row" data-subrow="ghfast">
         <span class="tag">ghfast 加速</span>
@@ -700,7 +700,7 @@ var APPS = [{"n":"Reynard Browser","d":"minh-ton","b":"com.minh-ton.Reynard","s"
 
 /* 订阅地址按镜像分文件：三个源文件内容相同，只差下载链接的镜像前缀 */
 var SOURCE_FILES = {
-  "gh-proxy": "https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghproxy.json",
+  "gh-proxy": "https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-gh-proxy.json",
   "ghfast": "https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghfast.json",
   "direct": "https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-direct.json"
 };
@@ -710,7 +710,7 @@ var MODE_LABEL = { "direct": "GitHub 直连", "ghfast": "ghfast 加速", "gh-pro
 var MODE_NOTE = {
   "direct": "直连模式：订阅 source-direct.json，IPA 下载也直连 GitHub，海外网络更直接。",
   "ghfast": "ghfast 模式：订阅 source-ghfast.json，IPA 下载也经 ghfast.top 加速，国内网络更稳。少数非 GitHub 托管的安装包（如果多、Regram）始终直连其官方地址。",
-  "gh-proxy": "gh-proxy 模式：订阅 source-ghproxy.json，IPA 下载也经 gh-proxy.com 加速，国内网络更稳。少数非 GitHub 托管的安装包（如果多、Regram）始终直连其官方地址。"
+  "gh-proxy": "gh-proxy 模式：订阅 source-gh-proxy.json，IPA 下载也经 gh-proxy.com 加速，国内网络更稳。少数非 GitHub 托管的安装包（如果多、Regram）始终直连其官方地址。"
 };
 var CDN_SOURCE = "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/source.json";
 var currentApp = null;
