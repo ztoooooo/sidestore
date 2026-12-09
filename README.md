@@ -2,7 +2,7 @@
 
 一个聚合多种好用软件的 SideStore / AltStore 聚合源（identifier：`com.uuoooo.sidestore`）。
 
-这里汇集了 Camlo（开幕）、Erosion-CN、GuoDuo、红果独立版、HGhubX、RubyReel、Coda、Regram 等来源的优质应用，目前共 142 个，每天自动检查更新，每个应用只保留最新版本，下载链接经国内加速，装一次、常更新。
+这里汇集了 Camlo（开幕）、Erosion-CN、GuoDuo、红果独立版、HGhubX、RubyReel、Regram 等来源的优质应用，目前共 141 个，每天自动检查更新，每个应用只保留最新版本，下载链接经国内加速，装一次、常更新。
 
 ## 发布页
 
@@ -10,21 +10,22 @@
 
 👉 https://ztoooooo.github.io/sidestore/
 
-发布页支持搜索应用、查看每个应用的版本与更新说明、切换直链 / 镜像下载，以及一键添加到 SideStore。
+发布页支持搜索应用、查看每个应用的版本与更新说明、切换直连 / ghfast / gh-proxy 三种镜像下载，以及一键添加到 SideStore。
 
 ## 在 SideStore 里添加
 
-任选一个地址粘贴到 SideStore → Sources → + ：
+按你想用的加速镜像，任选一个地址粘贴到 SideStore → Sources → + ：
 
-- 加速版（推荐）：`https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source.json`
-- jsDelivr CDN：`https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/source.json`
-- GitHub 原始：`https://raw.githubusercontent.com/ztoooooo/sidestore/main/source.json`
+- gh-proxy（推荐）：`https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghproxy.json`
+- ghfast：`https://ghfast.top/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-ghfast.json`
+- 直连：`https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-direct.json`
+- jsDelivr CDN（默认源文件）：`https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/source.json`
 
 ## 推荐好用的软件
 
 发现好用的软件？欢迎提交 [Issue](https://github.com/ztoooooo/sidestore/issues/new) 或 PR 推荐加入订阅列表，一起把这个源做丰富。
 
-## 应用列表（共 142 个应用，每日自动更新）
+## 应用列表（共 141 个应用，每日自动更新）
 
 | 图标 | 应用名 | 介绍 | 来源 |
 | --- | --- | --- | --- |
@@ -45,15 +46,13 @@
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/thebcd69-bcd-games.png" width="24" alt="BCD"> | BCD | 在 iPhone 和 iPad 上运行 | BCD |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xiaodou0416-beans-music.png" width="24" alt="Beans Music"> | Beans Music | 开源 SwiftUI 多源音乐播放器 | Beans Music |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kaic5504-bilifast.png" width="24" alt="BiliFast"> | BiliFast | 还是熟悉的味道 | BiliFast |
-| <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/lcmovie-bilisponsorblock-ios.png" width="24" alt="BiliSponsorBlock"> | BiliSponsorBlock | 官方哔哩哔哩 iOS App 的 | BiliSponsorBlock |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/maanya145-bitchord-ios.png" width="24" alt="BitChord"> | BitChord | 开源 YouTube Music 客户端 | BitChord |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/breeze-project-org-breeze.png" width="24" alt="Breeze"> | Breeze | 使用 Flutter 构建的开源漫画阅读器 | Breeze |
-| <img src="https://ghfast.top/https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png" width="24" alt="Camlo"> | Camlo | 开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊 | Camlo |
+| <img src="https://gh-proxy.com/https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png" width="24" alt="Camlo"> | Camlo | 开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊 | Camlo |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-carcanvas.png" width="24" alt="CarCanvas"> | CarCanvas | 用自己的照片替换 CarPlay 壁纸 | CarCanvas |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/moffatman-chan.png" width="24" alt="Chance"> | Chance | 适用于 iOS 与 Android 的匿名版浏览器 | Chance |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png" width="24" alt="cilicili"> | cilicili | 使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专 | cilicili |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mengangs-cloudn.png" width="24" alt="Cloudn"> | Cloudn | 开源网盘与短视频解析下载器 | Cloudn |
-| <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coda.png" width="24" alt="Coda"> | Coda | 多音源聚合音乐客户端 | Coda |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coolapk-desktop-coolapk-desktop.png" width="24" alt="CoolapkDesktop"> | CoolapkDesktop | 非官方酷安第三方客户端 — 基于 Tauri 2 | CoolapkDesktop |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/boierito-crumb.png" width="24" alt="Crumb"> | Crumb | 开源 App Store 下载器 | Crumb |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/d2r-mobile-d2r-mobile.png" width="24" alt="D2R Mobile"> | D2R Mobile | 在 iPhone 和 iPad 上玩《暗黑破坏神 II | D2R Mobile |
@@ -65,7 +64,7 @@
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/twilitrealm-dusklight.png" width="24" alt="Dusklight"> | Dusklight | 经典冒险游戏的原生移植 — 《黄昏公主》的逆向工程重制版 | Dusklight |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/yangokok886-dylix.png" width="24" alt="Dylix"> | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | Dylix |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/ehpanda-team-ehpanda.png" width="24" alt="EhPanda"> | EhPanda | 非官方 E-Hentai iOS 客户端 | EhPanda |
-| <img src="https://ghfast.top/https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png" width="24" alt="Erosion-CN"> | Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语） | Erosion-CN |
+| <img src="https://gh-proxy.com/https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png" width="24" alt="Erosion-CN"> | Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语） | Erosion-CN |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pwnapplehat-escapeos.png" width="24" alt="EscapeOS"> | EscapeOS | 设备端浏览与备份其他应用 Data 容器的工具 | EscapeOS |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/leviidev-fathom.png" width="24" alt="Fathom"> | Fathom | iOS 上的 x86-64 PC 模拟器 | Fathom |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/claration-feather.png" width="24" alt="Feather"> | Feather | 面向开发者证书的免费开源侧载工具 | Feather |
@@ -131,7 +130,7 @@
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuchuancong-pure-live.png" width="24" alt="PureLive"> | PureLive | 基于 Flutter 的开源多平台直播聚合播放器 | PureLive |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rajnishone-qbitconnect.png" width="24" alt="qBitConnect"> | qBitConnect | 开源跨平台 qBittorrent 远程客户端 | qBitConnect |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/michael-128-qbitcontrol.png" width="24" alt="qBitControl"> | qBitControl | 开源 qBittorrent 远程控制客户端 | qBitControl |
-| <img src="https://ghfast.top/https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png" width="24" alt="Regram (Duplicate)"> | Regram (Duplicate) | Instagram 全功能增强版（Duplicate 版 | Regram |
+| <img src="https://gh-proxy.com/https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png" width="24" alt="Regram (Duplicate)"> | Regram (Duplicate) | Instagram 全功能增强版（Duplicate 版 | Regram |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/wm0104-repopocket.png" width="24" alt="RepoPocket"> | RepoPocket | 在 iPhone | RepoPocket |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/tarblefr-rewindbox.png" width="24" alt="RewindBox"> | RewindBox | 独立维护的 NeoStation iOS 分支 | RewindBox |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/minh-ton-reynard-browser.png" width="24" alt="Reynard Browser"> | Reynard Browser | 实验性 Gecko 内核 iOS 浏览器 | Reynard Browser |
@@ -170,6 +169,7 @@
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mrdrvt99-youproextra.png" width="24" alt="YouProEXTRA"> | YouProEXTRA | YouTube 增强版 | YouProEXTRA |
 | <img src="https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huamurui-zhihu-minus-minus.png" width="24" alt="ZhihuMinusMinus"> | ZhihuMinusMinus | 纯净的第三方知乎客户端 | ZhihuMinusMinus |
 | <img src="https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.0/distribution/icon.png" width="24" alt="红果独立版"> | 红果独立版 | 红果短剧原生 SwiftUI 客户端 | 红果独立版 |
+| <img src="https://dl.oneduo.app/yinduo/app-icon.png" width="24" alt="音多"> | 音多 | 音多 · 音乐本无门户 |  |
 
 ## 维护方式
 
