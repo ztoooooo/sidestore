@@ -1,6 +1,56 @@
 [
   {
     "date": "2026-12-10",
+    "syncedAt": "2026-12-10T23:36:57+08:00",
+    "appsTotal": 142,
+    "updated": [
+      {
+        "name": "WCLab",
+        "from": null,
+        "to": "1.0.4"
+      },
+      {
+        "name": "HGhubX",
+        "from": "3.7.2",
+        "to": "3.8.0"
+      },
+      {
+        "name": "i短剧",
+        "from": "1.0.19",
+        "to": "1.0.21"
+      },
+      {
+        "name": "红果独立版",
+        "from": "0.2.0",
+        "to": "0.2.1"
+      },
+      {
+        "name": "cilicili",
+        "from": "2.0.3",
+        "to": "2.1"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.5.21",
+        "to": "0.5.28"
+      },
+      {
+        "name": "WQManager",
+        "from": "0.7.0",
+        "to": "0.7.1"
+      },
+      {
+        "name": "RyukSign",
+        "from": "4.3.0",
+        "to": "4.4.0"
+      }
+    ],
+    "failed": [],
+    "pushed": true,
+    "note": "新增 WCLab 1.0.4（huami1314/WCLab）"
+  },
+  {
+    "date": "2026-12-10",
     "syncedAt": "2026-12-10T09:32:28+08:00",
     "appsTotal": 141,
     "updated": [
