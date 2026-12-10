@@ -889,19 +889,19 @@
         {
           "version": "21.49.5",
           "buildVersion": "21.49.5",
-          "date": "2026-12-07T09:39:34Z",
+          "date": "2026-12-07T20:21:57Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa4/YouProExtra_21.49.5_1.3.4.ipa",
-          "size": 137252271,
-          "sha256": "21d75bfd0bbc8cbbbab372683a39a1ac988e89d4d4103d5fcaaa0b37beca38f0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.49.5_1.2.1.ipa",
+          "size": 140557301,
+          "sha256": "118900a16fb9fe731adabd9570394923954304251ea1bc916b0f5186c7be8cb2",
           "minOSVersion": "17.0"
         }
       ],
       "version": "21.49.5",
-      "versionDate": "2026-12-07T09:39:34Z",
+      "versionDate": "2026-12-07T20:21:57Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa4/YouProExtra_21.49.5_1.3.4.ipa",
-      "size": 137252271,
+      "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.49.5_1.2.1.ipa",
+      "size": 140557301,
       "subtitle": "YouTube 增强版"
     },
     {
@@ -914,21 +914,21 @@
       "tintColor": "#0E7490",
       "versions": [
         {
-          "version": "3.7.2",
-          "buildVersion": "3.7.2",
-          "date": "2026-12-09T17:21:06Z",
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-12-10T15:26:41Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
-          "size": 7395577,
-          "sha256": "eacc015ea596f5e91388d4e3323dce42185a96225eb9cb0f1c4018ee821b2b8e",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
+          "size": 7563422,
+          "sha256": "394cb22e8ae600deab21d2ecd3f13e2e7341d04036b8aea47518d51d71be72c2",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.7.2",
-      "versionDate": "2026-12-09T17:21:06Z",
+      "version": "3.8.0",
+      "versionDate": "2026-12-10T15:26:41Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
-      "size": 7395577
+      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
+      "size": 7563422
     },
     {
       "name": "GestaltX",
@@ -954,6 +954,31 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
       "size": 6774794,
       "subtitle": "iOS 27 MobileGestalt 编辑器"
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-wclab.png",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "12072001",
+          "date": "2026-12-07T12:02:59Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "size": 993354,
+          "sha256": "9da81376d5481f2c120b4a04c864bb501f342702a29ef717d3f0ff367b418409",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.4",
+      "versionDate": "2026-12-07T12:02:59Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+      "size": 993354,
+      "subtitle": "微信实验室"
     },
     {
       "name": "ZhihuMinusMinus",
@@ -1335,21 +1360,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
       "versions": [
         {
-          "version": "1.0.19",
-          "buildVersion": "20",
-          "date": "2026-12-09T04:03:51Z",
+          "version": "1.0.21",
+          "buildVersion": "22",
+          "date": "2026-12-10T11:03:27Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-          "size": 60729074,
-          "sha256": "276169edd4bcd22612bab59b6d1abd391efb0c9b3dcc79946b44279617c4db54",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
+          "size": 60809009,
+          "sha256": "7fa682e1a0ba1ce38f5e0a7879026d93f6a2f7299858c18a767f9a8e6ed98cb9",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.19",
-      "versionDate": "2026-12-09T04:03:51Z",
+      "version": "1.0.21",
+      "versionDate": "2026-12-10T11:03:27Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-      "size": 60729074,
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
+      "size": 60809009,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
@@ -1855,25 +1880,25 @@
       "name": "红果独立版",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.0/distribution/icon.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.1/distribution/icon.png",
       "tintColor": "#E8463F",
       "versions": [
         {
-          "version": "0.2.0",
-          "buildVersion": "39",
-          "date": "2026-12-06T07:13:27Z",
-          "localizedDescription": "适配 iOS 16.0，支持沉浸暗场首页上下滑动刷剧与播放器内滑动切集。\n新增分集评论面板、定时关闭（含播完本集与自定义时间）、后台播放（息屏听剧）与竖屏双指沉浸模式。\n新增弹幕屏蔽词（最多 200 条）、国际/港澳台手机号区号登录、新剧上新日历与本地搜索历史。\n重构竖屏播放页与「更多」控制面板，优化倍速人声清晰度、画中画与收藏同步核对。\n未签名 IPA，需使用本人的证书签名后安装。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
-          "size": 3299604,
-          "sha256": "3401f243e64119e8fccde9d291b2f152a7dc8a9ee47e59c32c568902c31e5da1",
+          "version": "0.2.1",
+          "buildVersion": "40",
+          "date": "2026-12-10T05:01:34Z",
+          "localizedDescription": "新增横屏左/中/右三分区手势设置与可视化示意图、横屏跟手上下拖拽切集与竖屏横滑调进度手势。\n重绘圆角矢量底部图标，统一发现、搜索（新增热门搜剧榜）、热门榜单（Top 3 领奖台）与新剧日历（今日上新/官方预约榜）视觉体验，弹幕面板升级双页签实时预览。\n新增参与 Beta 版本更新开关与 gh.monlor 加速线路，优化冷启动直出、猜你喜欢会话续接与曝光过滤、自动画质 HEVC 硬解策略及短信设备身份持久化。\n修复竖屏切集偶尔回弹、横屏旋转解除触控锁、临时倍速弹幕清屏与点击画面关闭评论误触播放等问题。\n未签名 IPA，需使用本人的证书签名后安装。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+          "size": 3727769,
+          "sha256": "9bd7e146550c9c744f096ccb766db324aae6ec99b13b40a37be87a93a0dcc378",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.2.0",
-      "versionDate": "2026-12-06T07:13:27Z",
-      "versionDescription": "适配 iOS 16.0，支持沉浸暗场首页上下滑动刷剧与播放器内滑动切集。\n新增分集评论面板、定时关闭（含播完本集与自定义时间）、后台播放（息屏听剧）与竖屏双指沉浸模式。\n新增弹幕屏蔽词（最多 200 条）、国际/港澳台手机号区号登录、新剧上新日历与本地搜索历史。\n重构竖屏播放页与「更多」控制面板，优化倍速人声清晰度、画中画与收藏同步核对。\n未签名 IPA，需使用本人的证书签名后安装。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
-      "size": 3299604,
+      "version": "0.2.1",
+      "versionDate": "2026-12-10T05:01:34Z",
+      "versionDescription": "新增横屏左/中/右三分区手势设置与可视化示意图、横屏跟手上下拖拽切集与竖屏横滑调进度手势。\n重绘圆角矢量底部图标，统一发现、搜索（新增热门搜剧榜）、热门榜单（Top 3 领奖台）与新剧日历（今日上新/官方预约榜）视觉体验，弹幕面板升级双页签实时预览。\n新增参与 Beta 版本更新开关与 gh.monlor 加速线路，优化冷启动直出、猜你喜欢会话续接与曝光过滤、自动画质 HEVC 硬解策略及短信设备身份持久化。\n修复竖屏切集偶尔回弹、横屏旋转解除触控锁、临时倍速弹幕清屏与点击画面关闭评论误触播放等问题。\n未签名 IPA，需使用本人的证书签名后安装。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+      "size": 3727769,
       "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
       "subtitle": "红果短剧原生 SwiftUI 客户端"
     },
@@ -1935,21 +1960,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
       "versions": [
         {
-          "version": "2.0.3",
-          "buildVersion": "569",
-          "date": "2026-12-07T17:12:34Z",
+          "version": "2.1",
+          "buildVersion": "797",
+          "date": "2026-12-10T10:05:42Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
-          "size": 27994435,
-          "sha256": "302ab98b7c2f1582d0778e6517b24b1f2dd2cde39c4ff7585aae189a18e67481",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
+          "size": 29586153,
+          "sha256": "0975e70e5a57a6d30d0a5896ec4cf99cb02346b0575eebd7fa119dc351f20e18",
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.0.3",
-      "versionDate": "2026-12-07T17:12:34Z",
+      "version": "2.1",
+      "versionDate": "2026-12-10T10:05:42Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
-      "size": 27994435,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
+      "size": 29586153,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
     },
     {
@@ -2785,21 +2810,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.5.21",
-          "buildVersion": "50",
-          "date": "2026-12-10T01:11:30Z",
+          "version": "0.5.28",
+          "buildVersion": "57",
+          "date": "2026-12-10T15:11:10Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.21/PortQuarry-0.5.21-iOS-arm64-unsigned.ipa",
-          "size": 4036736,
-          "sha256": "bd80a1405656db88fd469869ca1459261f4fe303d1e9800a1954a7a80381043d",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.28/PortQuarry-0.5.28-iOS-arm64-unsigned.ipa",
+          "size": 3052081,
+          "sha256": "cba16c617d2ba9f6f56e8558e313be84ddaaf54cc1262d0f7319df28046cf8eb",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.21",
-      "versionDate": "2026-12-10T01:11:30Z",
+      "version": "0.5.28",
+      "versionDate": "2026-12-10T15:11:10Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.21/PortQuarry-0.5.21-iOS-arm64-unsigned.ipa",
-      "size": 4036736,
+      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.28/PortQuarry-0.5.28-iOS-arm64-unsigned.ipa",
+      "size": 3052081,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
     },
     {
@@ -3107,21 +3132,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hseons-wqmanager.png",
       "versions": [
         {
-          "version": "0.7.0",
-          "buildVersion": "9",
-          "date": "2026-12-08T09:50:08Z",
+          "version": "0.7.1",
+          "buildVersion": "10",
+          "date": "2026-12-10T10:02:06Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "size": 1343436,
-          "sha256": "909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248,
+          "sha256": "30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.7.0",
-      "versionDate": "2026-12-08T09:50:08Z",
+      "version": "0.7.1",
+      "versionDate": "2026-12-10T10:02:06Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-      "size": 1343436,
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "size": 1725248,
       "subtitle": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导"
     },
     {
@@ -3407,21 +3432,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/faroukbmiled-ryuksign.png",
       "versions": [
         {
-          "version": "4.3.0",
+          "version": "4.4.0",
           "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
-          "date": "2026-12-02T03:07:32Z",
+          "date": "2026-12-10T08:58:18Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
-          "size": 22479916,
-          "sha256": "8f2f4f86f2422249ce23ce807527c8d1b9abcece14db3384f248d391b3f29f33",
+          "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668,
+          "sha256": "779d10a568f2bd7e523dc0ac3d10d192143595563dda9697f62aa734d5116a43",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "4.3.0",
-      "versionDate": "2026-12-02T03:07:32Z",
+      "version": "4.4.0",
+      "versionDate": "2026-12-10T08:58:18Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
-      "size": 22479916,
+      "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+      "size": 22580668,
       "subtitle": "iOS 端本地应用签名与安装工具 — Feather 分"
     },
     {
