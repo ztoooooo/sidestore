@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-10",
+    "syncedAt": "2026-12-10T09:32:28+08:00",
+    "appsTotal": 141,
+    "updated": [
+      {
+        "name": "JoyComic",
+        "from": "1.0.01",
+        "to": "2.0.0"
+      },
+      {
+        "name": "HGhubX",
+        "from": "3.7.0",
+        "to": "3.7.2"
+      },
+      {
+        "name": "LiLite",
+        "from": "1.0.68",
+        "to": "1.0.70"
+      },
+      {
+        "name": "LSX4",
+        "from": "128.9954",
+        "to": "128.9955"
+      },
+      {
+        "name": "i短剧",
+        "from": "1.0.18",
+        "to": "1.0.19"
+      },
+      {
+        "name": "APP",
+        "from": "3.1.0",
+        "to": "3.1.1"
+      },
+      {
+        "name": "StikDebug",
+        "from": "3.2.2",
+        "to": "3.3.0"
+      },
+      {
+        "name": "Tsumiru",
+        "from": "1.6.6",
+        "to": "1.7.0"
+      },
+      {
+        "name": "iBuilder",
+        "from": "0.2.0",
+        "to": "0.2.1"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.5.14",
+        "to": "0.5.21"
+      },
+      {
+        "name": "IPA Decrypt",
+        "from": "1.1.2",
+        "to": "1.1.3"
+      },
+      {
+        "name": "PPSSPP",
+        "from": "1.20.4",
+        "to": "20000.0.0"
+      },
+      {
+        "name": "Feather",
+        "from": "2.9.0",
+        "to": "2.10.0"
+      },
+      {
+        "name": "Ghost Remote",
+        "from": "1.6.43",
+        "to": "1.6.44"
+      }
+    ],
+    "failed": [
+      "Coda",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true
+  },
+  {
     "date": "2026-12-09",
     "syncedAt": "2026-12-09T09:52:21+08:00",
     "appsTotal": 141,
