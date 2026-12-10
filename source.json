@@ -691,21 +691,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xiaoqi419-joycomic.png",
       "versions": [
         {
-          "version": "1.0.01",
+          "version": "2.0.0",
           "buildVersion": "50",
-          "date": "2026-07-24T08:06:33Z",
+          "date": "2026-12-09T07:52:46Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xiaoqi419/JoyComic/releases/download/v1.0.0/joycomic-unsigned.ipa",
-          "size": 17055092,
-          "sha256": "14f0f296a8870f8d33111d8d78dc1850825401e924e9cbfc7f02041b06422b0b",
-          "minOSVersion": "13.0"
+          "downloadURL": "https://gh-proxy.com/https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.0/joycomic-unsigned.ipa",
+          "size": 30549263,
+          "sha256": "7d999323cb3cbf475b3e2af6e42f3840d75aad87a3985fc1b8e5d82e0e9bcd58",
+          "minOSVersion": "15.0"
         }
       ],
-      "version": "1.0.01",
-      "versionDate": "2026-07-24T08:06:33Z",
+      "version": "2.0.0",
+      "versionDate": "2026-12-09T07:52:46Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xiaoqi419/JoyComic/releases/download/v1.0.0/joycomic-unsigned.ipa",
-      "size": 17055092,
+      "downloadURL": "https://gh-proxy.com/https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.0/joycomic-unsigned.ipa",
+      "size": 30549263,
       "subtitle": "哔咔 & 禁漫双源 iOS 漫画阅读器"
     },
     {
@@ -914,21 +914,21 @@
       "tintColor": "#0E7490",
       "versions": [
         {
-          "version": "3.7.0",
-          "buildVersion": "3.7.0",
-          "date": "2026-12-08T18:58:15Z",
+          "version": "3.7.2",
+          "buildVersion": "3.7.2",
+          "date": "2026-12-09T17:21:06Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_ios.ipa",
-          "size": 6956906,
-          "sha256": "dff036e8c759609fdb57ea72bf249aae618cfd1220db5f8dafe3d6b2da1289b3",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
+          "size": 7395577,
+          "sha256": "eacc015ea596f5e91388d4e3323dce42185a96225eb9cb0f1c4018ee821b2b8e",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.7.0",
-      "versionDate": "2026-12-08T18:58:15Z",
+      "version": "3.7.2",
+      "versionDate": "2026-12-09T17:21:06Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_ios.ipa",
-      "size": 6956906
+      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
+      "size": 7395577
     },
     {
       "name": "GestaltX",
@@ -1285,21 +1285,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
       "versions": [
         {
-          "version": "1.0.68",
-          "buildVersion": "93",
-          "date": "2026-12-08T01:49:12Z",
+          "version": "1.0.70",
+          "buildVersion": "95",
+          "date": "2026-12-09T18:18:50Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
-          "size": 37140992,
-          "sha256": "d2ae250851c16a633405ff2ac8598287c3181aca02773a8f88451e70ace62904",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+          "size": 37697627,
+          "sha256": "986b1900a450bb8b4cf252087a2733c22a8617c7130cddf0c4783c823d2d24c6",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.68",
-      "versionDate": "2026-12-08T01:49:12Z",
+      "version": "1.0.70",
+      "versionDate": "2026-12-09T18:18:50Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
-      "size": 37140992,
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+      "size": 37697627,
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
@@ -1310,21 +1310,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/lpfoj-lsx4.png",
       "versions": [
         {
-          "version": "128.9954",
-          "buildVersion": "128.9954",
-          "date": "2026-12-04T00:23:02Z",
+          "version": "128.9955",
+          "buildVersion": "128.9955",
+          "date": "2026-12-10T00:24:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa",
-          "size": 77020574,
-          "sha256": "93bbc3be5d57a5a020e196c7bc5ea0b4ca12781108ab0c7d1cd95ebb3570394e",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
+          "size": 77587720,
+          "sha256": "162b0f13f12ddd1faff4186178ebdf06fe8b50119c435ec60f518e3666328757",
           "minOSVersion": ""
         }
       ],
-      "version": "128.9954",
-      "versionDate": "2026-12-04T00:23:02Z",
+      "version": "128.9955",
+      "versionDate": "2026-12-10T00:24:34Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa",
-      "size": 77020574,
+      "downloadURL": "https://gh-proxy.com/https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
+      "size": 77587720,
       "subtitle": "开源 PS4/PS5 模拟器"
     },
     {
@@ -1335,21 +1335,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
       "versions": [
         {
-          "version": "1.0.18",
-          "buildVersion": "19",
-          "date": "2026-12-07T08:37:50Z",
+          "version": "1.0.19",
+          "buildVersion": "20",
+          "date": "2026-12-09T04:03:51Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
-          "size": 60656020,
-          "sha256": "9b79d1f8c2943b8d618a25f6f2ed226fe2cb9d7f635655dba248a2ca6697aad9",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+          "size": 60729074,
+          "sha256": "276169edd4bcd22612bab59b6d1abd391efb0c9b3dcc79946b44279617c4db54",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.18",
-      "versionDate": "2026-12-07T08:37:50Z",
+      "version": "1.0.19",
+      "versionDate": "2026-12-09T04:03:51Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
-      "size": 60656020,
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+      "size": 60729074,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
@@ -1910,21 +1910,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
       "versions": [
         {
-          "version": "3.1.0",
+          "version": "3.1.1",
           "buildVersion": "1",
-          "date": "2026-12-08T18:20:22Z",
+          "date": "2026-12-09T19:58:44Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-          "size": 68041200,
-          "sha256": "24d3709978ff364e14eb06d27f5e5738b68e23122087868c3c5c4408cc40237a",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+          "size": 68125948,
+          "sha256": "c5dbe460852767aa62a228da3f39a04d50cabef6289044a1136fc2ffda7dc859",
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.1.0",
-      "versionDate": "2026-12-08T18:20:22Z",
+      "version": "3.1.1",
+      "versionDate": "2026-12-09T19:58:44Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-      "size": 68041200,
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+      "size": 68125948,
       "subtitle": "开源侧载工具"
     },
     {
@@ -2085,21 +2085,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/stikdebug-stikdebug.png",
       "versions": [
         {
-          "version": "3.2.2",
+          "version": "3.3.0",
           "buildVersion": "1",
-          "date": "2026-11-08T22:05:57Z",
+          "date": "2026-12-10T01:26:49Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-          "size": 16924687,
-          "sha256": "2f238d89ba828d41b7830e4b1bae44ee6fd04e50d3d8c0ffe15ad47bd66af170",
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "sha256": "c73a89db23e09288816c83e26d68364d48ce32660e55648c72bf30f861e27694",
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.2.2",
-      "versionDate": "2026-11-08T22:05:57Z",
+      "version": "3.3.0",
+      "versionDate": "2026-12-10T01:26:49Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-      "size": 16924687,
+      "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+      "size": 17353262,
       "subtitle": "基于 idevice 的本机 JIT 开启器与开发者工具"
     },
     {
@@ -2160,21 +2160,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/suwayomi-suwayomi-tsumiru.png",
       "versions": [
         {
-          "version": "1.6.6",
-          "buildVersion": "5007",
-          "date": "2026-12-02T17:52:32Z",
+          "version": "1.7.0",
+          "buildVersion": "5008",
+          "date": "2026-12-09T05:08:14Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
-          "size": 17582268,
-          "sha256": "12a61a8d12554ad4f71df09daf3ca8e9ba2beefbfa978e06ac774ee16d01f67f",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+          "size": 17464944,
+          "sha256": "ecdb1c5a4309b97d73e4d2f9888f8f6fb186153ca913162ec2efbad00fd4e139",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.6.6",
-      "versionDate": "2026-12-02T17:52:32Z",
+      "version": "1.7.0",
+      "versionDate": "2026-12-09T05:08:14Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
-      "size": 17582268,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+      "size": 17464944,
       "subtitle": "Suwayomi-Server 的原生漫画客户端"
     },
     {
@@ -2660,21 +2660,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
       "versions": [
         {
-          "version": "0.2.0",
-          "buildVersion": "202612082138",
-          "date": "2026-12-08T21:41:15Z",
+          "version": "0.2.1",
+          "buildVersion": "202612091817",
+          "date": "2026-12-09T18:20:18Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.0/iBuilder-0.2.0.ipa",
-          "size": 72644378,
-          "sha256": "3c668c9a37afe67b8d7ed961caa85399cc12ea48874880ae22f42a873b246cfd",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
+          "size": 70949163,
+          "sha256": "22ad929159fe7ae06a4bfedd94a32b4de50e8edc1dcc68844b9dcfe31dff5e2a",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.0",
-      "versionDate": "2026-12-08T21:41:15Z",
+      "version": "0.2.1",
+      "versionDate": "2026-12-09T18:20:18Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.0/iBuilder-0.2.0.ipa",
-      "size": 72644378,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
+      "size": 70949163,
       "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
     },
     {
@@ -2785,21 +2785,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.5.14",
-          "buildVersion": "43",
-          "date": "2026-12-08T23:29:58Z",
+          "version": "0.5.21",
+          "buildVersion": "50",
+          "date": "2026-12-10T01:11:30Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.14/PortQuarry-0.5.14-iOS-arm64-unsigned.ipa",
-          "size": 3965691,
-          "sha256": "ddf1dbc8ad5f3b018b38642be31395c8ca63e8938523eb3749861405f55ec9bf",
-          "minOSVersion": "16.0"
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.21/PortQuarry-0.5.21-iOS-arm64-unsigned.ipa",
+          "size": 4036736,
+          "sha256": "bd80a1405656db88fd469869ca1459261f4fe303d1e9800a1954a7a80381043d",
+          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.14",
-      "versionDate": "2026-12-08T23:29:58Z",
+      "version": "0.5.21",
+      "versionDate": "2026-12-10T01:11:30Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.14/PortQuarry-0.5.14-iOS-arm64-unsigned.ipa",
-      "size": 3965691,
+      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.21/PortQuarry-0.5.21-iOS-arm64-unsigned.ipa",
+      "size": 4036736,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
     },
     {
@@ -2985,21 +2985,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/re13orn-ipa-decrypt.png",
       "versions": [
         {
-          "version": "1.1.2",
-          "buildVersion": "12",
-          "date": "2026-12-08T03:39:56Z",
+          "version": "1.1.3",
+          "buildVersion": "13",
+          "date": "2026-12-09T08:59:50Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.4/IPA-Decrypt-iOS-1.1.2-unsigned.ipa",
-          "size": 100155088,
-          "sha256": "742b583e1884b6ff756f7a6608328662d51f83e3169c511e47ce4fe5cea3c175",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.5/IPA-Decrypt-iOS-1.1.3-unsigned.ipa",
+          "size": 100154929,
+          "sha256": "e65cf4d5b60a1a035d09f39fe9ddb4669234abe3aaac86a66787619ae1c22c5a",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.1.2",
-      "versionDate": "2026-12-08T03:39:56Z",
+      "version": "1.1.3",
+      "versionDate": "2026-12-09T08:59:50Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.4/IPA-Decrypt-iOS-1.1.2-unsigned.ipa",
-      "size": 100155088,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.5/IPA-Decrypt-iOS-1.1.3-unsigned.ipa",
+      "size": 100154929,
       "subtitle": "开源工具"
     },
     {
@@ -3257,21 +3257,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hrydgard-ppsspp.png",
       "versions": [
         {
-          "version": "1.20.4",
-          "buildVersion": "1.20.4",
-          "date": "2026-05-16T12:35:08Z",
+          "version": "20000.0.0",
+          "buildVersion": "20000.0.0",
+          "date": "2026-12-09T13:58:58Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-          "size": 31124277,
-          "sha256": "822c7042311ff47710c9148c8edb5aab649cf85ce6ba96b9e8190feb91f45a51",
-          "minOSVersion": "11.0"
+          "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
+          "sha256": "0fe8c024709b0db75f3f0947467abd884a2552a8a4d1f522ed021a0f6c41a29f",
+          "minOSVersion": "15.0"
         }
       ],
-      "version": "1.20.4",
-      "versionDate": "2026-05-16T12:35:08Z",
+      "version": "20000.0.0",
+      "versionDate": "2026-12-09T13:58:58Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-      "size": 31124277,
+      "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+      "size": 20422762,
       "subtitle": "开源 PSP 模拟器"
     },
     {
@@ -3532,21 +3532,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/claration-feather.png",
       "versions": [
         {
-          "version": "2.9.0",
-          "buildVersion": "1",
-          "date": "2026-07-05T02:11:53Z",
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-          "size": 14241853,
-          "sha256": "833c57d3c4bf4b4a9fe408be72e1c720cbb949f736a00286750f50e7915730ea",
+          "downloadURL": "https://gh-proxy.com/https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.9.0",
-      "versionDate": "2026-07-05T02:11:53Z",
+      "version": "2.10.0",
+      "versionDate": "2026-12-09T05:49:34Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-      "size": 14241853,
+      "downloadURL": "https://gh-proxy.com/https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
       "subtitle": "面向开发者证书的免费开源侧载工具"
     },
     {
@@ -3582,21 +3582,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
       "versions": [
         {
-          "version": "1.6.43",
-          "buildVersion": "456",
-          "date": "2026-11-29T15:20:34Z",
+          "version": "1.6.44",
+          "buildVersion": "460",
+          "date": "2026-12-09T18:18:46Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
-          "size": 7328410,
-          "sha256": "fc9e33a566b37c766fd7252db9d171c643f83b9ac0f2986176d6c2a6f3015899",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
+          "size": 7364651,
+          "sha256": "d08d7bbb4f7581967457f59631f43b12354c0eeeac890aa80c3f0c968affd10f",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.6.43",
-      "versionDate": "2026-11-29T15:20:34Z",
+      "version": "1.6.44",
+      "versionDate": "2026-12-09T18:18:46Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
-      "size": 7328410,
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
+      "size": 7364651,
       "subtitle": "在另一台 iGhostVT 设备上打开终端"
     }
   ],
