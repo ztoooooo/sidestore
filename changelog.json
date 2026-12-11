@@ -1,6 +1,29 @@
 [
   {
     "date": "2026-12-11",
+    "syncedAt": "2026-12-11T16:16:33+08:00",
+    "appsTotal": 142,
+    "updated": [
+      {
+        "name": "APP",
+        "from": "3.1.1",
+        "to": "3.1.2"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.5.34",
+        "to": "0.5.35"
+      }
+    ],
+    "failed": [
+      "Coda",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "修复 KMusic 2.3.0 空日期导致 SideStore 无法导入（date 为 null）；源格式按 AltGallery 对齐，新增顶层 message 与 sourceicon，同步脚本加空日期兜底，今后不再出现"
+  },
+  {
+    "date": "2026-12-11",
     "syncedAt": "2026-12-11T09:29:43+08:00",
     "appsTotal": 142,
     "updated": [
