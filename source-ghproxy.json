@@ -6,6 +6,8 @@
   "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "website": "https://github.com/ztoooooo/sidestore",
   "tintColor": "#F97316",
+  "message": "一个聚合多种好用软件的 SideStore 聚合源：汇集 Camlo（开幕）、Erosion-CN、GuoDuo、红果独立版、HGhubX、RubyReel、Coda、Regram 等来源的优质应用，每日自动检查更新，每个应用只保留最新版本，下载链接经 gh-proxy.com 国内加速，装一次、常更新。欢迎到 GitHub 仓库提交 Issue 或 PR，推荐你觉得好用的软件加入订阅列表，一起把这个源做丰富。",
+  "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
       "name": "qBitControl",
@@ -1387,7 +1389,7 @@
         {
           "version": "2.3.0",
           "buildVersion": "22.2",
-          "date": null,
+          "date": "2026-03-12T08:39:59Z",
           "localizedDescription": "",
           "downloadURL": "https://gh-proxy.com/https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
           "size": 3836900,
@@ -1396,6 +1398,7 @@
         }
       ],
       "version": "2.3.0",
+      "versionDate": "2026-03-12T08:39:59Z",
       "versionDescription": "",
       "downloadURL": "https://gh-proxy.com/https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
       "size": 3836900,
@@ -1935,21 +1938,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
       "versions": [
         {
-          "version": "3.1.1",
+          "version": "3.1.2",
           "buildVersion": "1",
-          "date": "2026-12-09T19:58:44Z",
+          "date": "2026-12-11T04:35:49Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
-          "size": 68125948,
-          "sha256": "c5dbe460852767aa62a228da3f39a04d50cabef6289044a1136fc2ffda7dc859",
-          "minOSVersion": "16.4"
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
+          "size": 68500358,
+          "sha256": "b881d8a8e1fe0c33b031a3beb307af8e95a8323d02e682483ca3538dbb4efc23",
+          "minOSVersion": "17.0"
         }
       ],
-      "version": "3.1.1",
-      "versionDate": "2026-12-09T19:58:44Z",
+      "version": "3.1.2",
+      "versionDate": "2026-12-11T04:35:49Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
-      "size": 68125948,
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
+      "size": 68500358,
       "subtitle": "开源侧载工具"
     },
     {
@@ -2810,21 +2813,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.5.34",
-          "buildVersion": "63",
-          "date": "2026-12-11T00:23:27Z",
+          "version": "0.5.35",
+          "buildVersion": "64",
+          "date": "2026-12-11T06:34:39Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.34/PortQuarry-0.5.34-iOS-arm64-unsigned.ipa",
-          "size": 3094933,
-          "sha256": "e7795e235322f378f5384e35090a24e0374fdd047ced5a8f8eb60e83b7e10185",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.35/PortQuarry-0.5.35-iOS-arm64-unsigned.ipa",
+          "size": 3125742,
+          "sha256": "dfb5ee9ec155cb48c3618ae067147125c5a04d196eeabce586b5da3cc67e2f87",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.34",
-      "versionDate": "2026-12-11T00:23:27Z",
+      "version": "0.5.35",
+      "versionDate": "2026-12-11T06:34:39Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.34/PortQuarry-0.5.34-iOS-arm64-unsigned.ipa",
-      "size": 3094933,
+      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.35/PortQuarry-0.5.35-iOS-arm64-unsigned.ipa",
+      "size": 3125742,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
     },
     {
@@ -3608,20 +3611,20 @@
       "versions": [
         {
           "version": "1.6.44",
-          "buildVersion": "460",
-          "date": "2026-12-09T18:18:46Z",
+          "buildVersion": "461",
+          "date": "2026-12-11T05:53:10Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
-          "size": 7364651,
-          "sha256": "d08d7bbb4f7581967457f59631f43b12354c0eeeac890aa80c3f0c968affd10f",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
+          "size": 7341174,
+          "sha256": "e253e8c3fad8ad0bd6df215a36064564c6c3fbcd089b7f3da7554afd11d6f046",
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.6.44",
-      "versionDate": "2026-12-09T18:18:46Z",
+      "versionDate": "2026-12-11T05:53:10Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-460/GhostRemote-1.6.44-460.ipa",
-      "size": 7364651,
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
+      "size": 7341174,
       "subtitle": "在另一台 iGhostVT 设备上打开终端"
     }
   ],
