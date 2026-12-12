@@ -813,23 +813,23 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings."
         }
       },
-      "fullDate": "20261210174147",
-      "down": "https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa",
+      "fullDate": "20261211180915",
+      "down": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
       "versions": [
         {
           "version": "458.0.0",
-          "marketingVersion": "7.4",
-          "date": "2026-12-10T17:41:47+00:00",
-          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for IG 458.\n- Hidden Chats: new Notifications option: Discreet (just \"New message\") or Off; Regram's own alerts skip hidden chats too. Opening a hidden chat from a profile, link or notification now shows a cover first (Face ID or passcode if lock is on), and the app switcher hides it.\n- New Sound option for Stories, Reels and Feed videos: always start with sound on (even when your iPhone is on silent) or always muted. Find Start With Sound in Stories › Playback Controls, Reels › Playback Controls and Feed.\n- New Silent Shutter (General > Camera): turn off the camera click sound when taking photos, even when your phone isn't on silent.\n- Feature Flags: new Try These pick \"Friends Row in Inbox\" (notes, stories and instants from friends in one row at the top of your inbox).\n- Feature Flags: new Try These pick \"Story Super Likes\": hold the heart on a story to send a super like, without Instagram Plus.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want).\n- Profile Spoofing: spoof your profile picture (from Photos, Media Vault or Files), your bio and your profile background color (like Instagram's Rings look). Counts can now be a multiplier of your real count (for example 5×).\n- Profile Spoofing: clone another profile (by username, link, from your followers / following, or Clone Profile in a profile's action menu): pick which fields to copy, and Clear Clone takes you back.\n- Profile Spoofing: save several spoofs as presets and switch between them.\n- New \"Report to Regram\" action for feed and reels (off by default, add it in Customize Menu): send us an ad or post that isn't hidden, so we can hide it.\n- New section for Ways to Open Regram in App Utilities: make the Regram button in Instagram's Settings and on the shake menu invisible or hide it, and copy a link to open Regram settings from Shortcuts.\n- Send Audio: 3 new voice effects: Megaphone, Alien and Underwater.\n- Direct Update: fixed \"Unable to Install\" with duplicate, seller-signed or new-certificate installs, and a \"Free space\" check that wrongly blocked Update Now. Adding a certificate now warns if its profile is for another app.\n- New language: Traditional Chinese.\n- Fixed Send Audio playing and sending silence on iOS 17 for videos and clips that start silent.\n- Stories: fixed Mark Seen sometimes failing with \"Could not find media\" on some accounts.\n- Fixed Filters › Search and Hide Search History not working on Instagram's new search screen.\n- Fixed the Audio Download Button missing on Instagram's new audio page.\n- Fixed Instagram not opening on jailbroken devices after updating to 7.3.\n- Fixed the Mark Seen button in chats not using the chat theme's icon color.\n- Fixed Hide Suggested Accounts in the stories bar also hiding muted accounts and leaving a loading spinner at the end.\n- Hide Suggested Posts and Hide Ads now also hide groups of several ads shown together in the feed.\n- Stories Archive: fixed a crash when loading viewers of a story with a slider nobody has voted on yet.\n- Fixed Profile Analyzer crashing on open when a custom app font is set.\n- Stories: the playback button now shows the speed when it isn't 1× (Show Speed in Stories › Playback Controls).\n\nBased on base app 458.0.0.",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa",
-          "size": 344632562
+          "marketingVersion": "7.4.1",
+          "date": "2026-12-11T18:09:15+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top).\n- Feature Flags: fixed Try These picks missing on Instagram 458 (Instants, Friends Row, Custom Chat Themes and more), and picks turning on the wrong flags.\n- Fixed Instagram crashing a few seconds after launch on some accounts.\n\nBased on base app 458.0.0.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
+          "size": 344646764
         }
       ],
       "version": "458.0.0",
-      "versionDate": "2026-12-10T17:41:47+00:00",
-      "versionDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for IG 458.\n- Hidden Chats: new Notifications option: Discreet (just \"New message\") or Off; Regram's own alerts skip hidden chats too. Opening a hidden chat from a profile, link or notification now shows a cover first (Face ID or passcode if lock is on), and the app switcher hides it.\n- New Sound option for Stories, Reels and Feed videos: always start with sound on (even when your iPhone is on silent) or always muted. Find Start With Sound in Stories › Playback Controls, Reels › Playback Controls and Feed.\n- New Silent Shutter (General > Camera): turn off the camera click sound when taking photos, even when your phone isn't on silent.\n- Feature Flags: new Try These pick \"Friends Row in Inbox\" (notes, stories and instants from friends in one row at the top of your inbox).\n- Feature Flags: new Try These pick \"Story Super Likes\": hold the heart on a story to send a super like, without Instagram Plus.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want).\n- Profile Spoofing: spoof your profile picture (from Photos, Media Vault or Files), your bio and your profile background color (like Instagram's Rings look). Counts can now be a multiplier of your real count (for example 5×).\n- Profile Spoofing: clone another profile (by username, link, from your followers / following, or Clone Profile in a profile's action menu): pick which fields to copy, and Clear Clone takes you back.\n- Profile Spoofing: save several spoofs as presets and switch between them.\n- New \"Report to Regram\" action for feed and reels (off by default, add it in Customize Menu): send us an ad or post that isn't hidden, so we can hide it.\n- New section for Ways to Open Regram in App Utilities: make the Regram button in Instagram's Settings and on the shake menu invisible or hide it, and copy a link to open Regram settings from Shortcuts.\n- Send Audio: 3 new voice effects: Megaphone, Alien and Underwater.\n- Direct Update: fixed \"Unable to Install\" with duplicate, seller-signed or new-certificate installs, and a \"Free space\" check that wrongly blocked Update Now. Adding a certificate now warns if its profile is for another app.\n- New language: Traditional Chinese.\n- Fixed Send Audio playing and sending silence on iOS 17 for videos and clips that start silent.\n- Stories: fixed Mark Seen sometimes failing with \"Could not find media\" on some accounts.\n- Fixed Filters › Search and Hide Search History not working on Instagram's new search screen.\n- Fixed the Audio Download Button missing on Instagram's new audio page.\n- Fixed Instagram not opening on jailbroken devices after updating to 7.3.\n- Fixed the Mark Seen button in chats not using the chat theme's icon color.\n- Fixed Hide Suggested Accounts in the stories bar also hiding muted accounts and leaving a loading spinner at the end.\n- Hide Suggested Posts and Hide Ads now also hide groups of several ads shown together in the feed.\n- Stories Archive: fixed a crash when loading viewers of a story with a slider nobody has voted on yet.\n- Fixed Profile Analyzer crashing on open when a custom app font is set.\n- Stories: the playback button now shows the speed when it isn't 1× (Show Speed in Stories › Playback Controls).\n\nBased on base app 458.0.0.",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa",
-      "size": 344632562
+      "versionDate": "2026-12-11T18:09:15+00:00",
+      "versionDescription": "This update contains the following changes:\n\n- Fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top).\n- Feature Flags: fixed Try These picks missing on Instagram 458 (Instants, Friends Row, Custom Chat Themes and more), and picks turning on the wrong flags.\n- Fixed Instagram crashing a few seconds after launch on some accounts.\n\nBased on base app 458.0.0.",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
+      "size": 344646764
     },
     {
       "name": "Photos Backup",
@@ -864,21 +864,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/cyrilpeng-venera-next.png",
       "versions": [
         {
-          "version": "1.19.0",
-          "buildVersion": "256",
-          "date": "2026-12-03T05:31:37Z",
+          "version": "1.20.0",
+          "buildVersion": "257",
+          "date": "2026-12-11T13:01:07Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0+256.ipa",
-          "size": 22073920,
-          "sha256": "cbef9915dba2684a489fcea775913676038941d99657f997c70ee99b739148f1",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0+257.ipa",
+          "size": 22098051,
+          "sha256": "1a7e045ce7a4225911a4e4d5f06e871d8a5be810be85e4d88a0729f479c43d94",
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.19.0",
-      "versionDate": "2026-12-03T05:31:37Z",
+      "version": "1.20.0",
+      "versionDate": "2026-12-11T13:01:07Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0+256.ipa",
-      "size": 22073920,
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0+257.ipa",
+      "size": 22098051,
       "subtitle": "基于 Flutter 的跨平台漫画阅读器"
     },
     {
@@ -916,21 +916,21 @@
       "tintColor": "#0E7490",
       "versions": [
         {
-          "version": "3.8.0",
-          "buildVersion": "3.8.0",
-          "date": "2026-12-10T15:26:41Z",
+          "version": "3.8.2",
+          "buildVersion": "3.8.2",
+          "date": "2026-12-11T17:11:25Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
-          "size": 7563422,
-          "sha256": "394cb22e8ae600deab21d2ecd3f13e2e7341d04036b8aea47518d51d71be72c2",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
+          "sha256": "07ed18e13960488e50c148e7da4502e4356d6d76b55eb98e64fee00455a73adb",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.8.0",
-      "versionDate": "2026-12-10T15:26:41Z",
+      "version": "3.8.2",
+      "versionDate": "2026-12-11T17:11:25Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
-      "size": 7563422
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+      "size": 8061957
     },
     {
       "name": "GestaltX",
@@ -1237,21 +1237,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/openanimeflow-animeflow.png",
       "versions": [
         {
-          "version": "2.7.1",
-          "buildVersion": "2.7.1",
-          "date": "2026-11-29T12:08:42Z",
+          "version": "2.8.0",
+          "buildVersion": "2.8.0",
+          "date": "2026-12-11T15:18:56Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
-          "size": 29762308,
-          "sha256": "0f1507ec9e1cbb707ef589e4ea2c75d06a845442e22cf6e1fae92279796626da",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
+          "size": 40010764,
+          "sha256": "a59ebea6cee17af839d7501738d39bb0027914ace4c7ed8544fa76b9a3941844",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.7.1",
-      "versionDate": "2026-11-29T12:08:42Z",
+      "version": "2.8.0",
+      "versionDate": "2026-12-11T15:18:56Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
-      "size": 29762308,
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
+      "size": 40010764,
       "subtitle": "跨平台动漫视频播放器"
     },
     {
@@ -1312,21 +1312,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
       "versions": [
         {
-          "version": "1.0.71",
-          "buildVersion": "96",
-          "date": "2026-12-11T01:26:00Z",
+          "version": "1.0.73",
+          "buildVersion": "98",
+          "date": "2026-12-11T23:51:31Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-          "size": 37794235,
-          "sha256": "5cef3eae74d7b9c8a3ac7153581e5a63e87b867562a3174bb2a162b438c113b4",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+          "size": 38424180,
+          "sha256": "be3abc7d49c7d657ffc0754e12a2dbeb60ea97762b9a8d697e6b3eaf6e68d2e8",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.71",
-      "versionDate": "2026-12-11T01:26:00Z",
+      "version": "1.0.73",
+      "versionDate": "2026-12-11T23:51:31Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-      "size": 37794235,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+      "size": 38424180,
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
@@ -1362,21 +1362,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
       "versions": [
         {
-          "version": "1.0.21",
-          "buildVersion": "22",
-          "date": "2026-12-10T11:03:27Z",
+          "version": "1.0.22",
+          "buildVersion": "23",
+          "date": "2026-12-11T08:14:49Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
-          "size": 60809009,
-          "sha256": "7fa682e1a0ba1ce38f5e0a7879026d93f6a2f7299858c18a767f9a8e6ed98cb9",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
+          "size": 60982156,
+          "sha256": "fa80e38bf5782d0943fc86c364cca42de392bb619a27b22839f928d99622a574",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.21",
-      "versionDate": "2026-12-10T11:03:27Z",
+      "version": "1.0.22",
+      "versionDate": "2026-12-11T08:14:49Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
-      "size": 60809009,
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
+      "size": 60982156,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
@@ -1938,21 +1938,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
       "versions": [
         {
-          "version": "3.1.2",
+          "version": "3.1.3",
           "buildVersion": "1",
-          "date": "2026-12-11T04:35:49Z",
+          "date": "2026-12-11T09:14:34Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
-          "size": 68500358,
-          "sha256": "b881d8a8e1fe0c33b031a3beb307af8e95a8323d02e682483ca3538dbb4efc23",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+          "size": 68742842,
+          "sha256": "26bb99442db92ad24e0b8658b48fd457f44a661f1ccddcd48e377fdb65a9daa9",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "3.1.2",
-      "versionDate": "2026-12-11T04:35:49Z",
+      "version": "3.1.3",
+      "versionDate": "2026-12-11T09:14:34Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
-      "size": 68500358,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+      "size": 68742842,
       "subtitle": "开源侧载工具"
     },
     {
@@ -1963,21 +1963,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
       "versions": [
         {
-          "version": "2.1",
-          "buildVersion": "797",
-          "date": "2026-12-10T10:05:42Z",
+          "version": "2.1.1",
+          "buildVersion": "823",
+          "date": "2026-12-11T18:24:12Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-          "size": 29586153,
-          "sha256": "0975e70e5a57a6d30d0a5896ec4cf99cb02346b0575eebd7fa119dc351f20e18",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+          "size": 22859361,
+          "sha256": "ffcdabf5d3b1b0b319f343ffffb97dc4761e33d617c6059bf49e883f8aed34ec",
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.1",
-      "versionDate": "2026-12-10T10:05:42Z",
+      "version": "2.1.1",
+      "versionDate": "2026-12-11T18:24:12Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-      "size": 29586153,
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+      "size": 22859361,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
     },
     {
@@ -2813,21 +2813,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.5.35",
-          "buildVersion": "64",
-          "date": "2026-12-11T06:34:39Z",
+          "version": "0.6.0",
+          "buildVersion": "71",
+          "date": "2026-12-12T01:16:28Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.5.35/PortQuarry-0.5.35-iOS-arm64-unsigned.ipa",
-          "size": 3125742,
-          "sha256": "dfb5ee9ec155cb48c3618ae067147125c5a04d196eeabce586b5da3cc67e2f87",
+          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.6.0/PortQuarry-0.6.0-iOS-arm64-unsigned.ipa",
+          "size": 3266494,
+          "sha256": "79f5006bedbe3782d7516837c531eff7f9164ab663da457334b3afb20467c48d",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.35",
-      "versionDate": "2026-12-11T06:34:39Z",
+      "version": "0.6.0",
+      "versionDate": "2026-12-12T01:16:28Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.5.35/PortQuarry-0.5.35-iOS-arm64-unsigned.ipa",
-      "size": 3125742,
+      "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.6.0/PortQuarry-0.6.0-iOS-arm64-unsigned.ipa",
+      "size": 3266494,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
     },
     {
@@ -3088,19 +3088,19 @@
       "tintColor": "#E8553D",
       "versions": [
         {
-          "version": "0.10.0",
-          "buildVersion": "133",
-          "date": "2026-12-08",
-          "localizedDescription": "音多 YinDuo · 音乐本无门户\n多平台音乐聚合播放器：目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。歌词逐字落进鱼池，封面沉在池底随水波折射；半折叠时上半屏封面歌词、下半屏鱼池。\n- 首个公开版本，安装包为未签名 IPA，需要用自己的证书签名\n- 源码已在 GitHub 开源：https://github.com/81199000/YinDuo\n- 演示视频（抖音 · 無為）：https://v.douyin.com/f5C47rVQCFo/",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v0.10.0/YinDuo-0.10.0-unsigned.ipa",
-          "size": 44293066
+          "version": "2.0",
+          "buildVersion": "212",
+          "date": "2026-12-12",
+          "localizedDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.0/YinDuo-2.0-unsigned.ipa",
+          "size": 67364888
         }
       ],
-      "version": "0.10.0",
-      "versionDate": "2026-12-08",
-      "versionDescription": "音多 YinDuo · 音乐本无门户\n多平台音乐聚合播放器：目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。歌词逐字落进鱼池，封面沉在池底随水波折射；半折叠时上半屏封面歌词、下半屏鱼池。\n- 首个公开版本，安装包为未签名 IPA，需要用自己的证书签名\n- 源码已在 GitHub 开源：https://github.com/81199000/YinDuo\n- 演示视频（抖音 · 無為）：https://v.douyin.com/f5C47rVQCFo/",
-      "downloadURL": "https://dl.oneduo.app/yinduo/v0.10.0/YinDuo-0.10.0-unsigned.ipa",
-      "size": 44293066
+      "version": "2.0",
+      "versionDate": "2026-12-12",
+      "versionDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.0/YinDuo-2.0-unsigned.ipa",
+      "size": 67364888
     },
     {
       "name": "MeloX",
@@ -3460,21 +3460,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/missuo-kumone.png",
       "versions": [
         {
-          "version": "0.4.0",
-          "buildVersion": "487",
-          "date": "2026-12-10T16:18:47Z",
+          "version": "0.4.1",
+          "buildVersion": "498",
+          "date": "2026-12-11T14:03:53Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.0/Kumone-iOS-0.4.0.ipa",
-          "size": 4738627,
-          "sha256": "79d991142917c0138ebc6067caa902ac58f2bcf8b8a8b6f06b1633aba10b1317",
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
+          "size": 4771288,
+          "sha256": "ce499566cf13385533f0e7fec34cd610261fee9960b94f5ac96b79523fb62864",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.4.0",
-      "versionDate": "2026-12-10T16:18:47Z",
+      "version": "0.4.1",
+      "versionDate": "2026-12-11T14:03:53Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.0/Kumone-iOS-0.4.0.ipa",
-      "size": 4738627,
+      "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
+      "size": 4771288,
       "subtitle": "第三方网易云音乐客户端（雲の音）"
     },
     {
@@ -3610,21 +3610,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
       "versions": [
         {
-          "version": "1.6.44",
-          "buildVersion": "461",
-          "date": "2026-12-11T05:53:10Z",
+          "version": "1.7.0",
+          "buildVersion": "462",
+          "date": "2026-12-11T09:06:08Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
-          "size": 7341174,
-          "sha256": "e253e8c3fad8ad0bd6df215a36064564c6c3fbcd089b7f3da7554afd11d6f046",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
+          "size": 7341183,
+          "sha256": "c81031abcb6d8fecac6ce4b381886b08dbfd0f05f039c4a6efcc3b5d3e0a5b7f",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.6.44",
-      "versionDate": "2026-12-11T05:53:10Z",
+      "version": "1.7.0",
+      "versionDate": "2026-12-11T09:06:08Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
-      "size": 7341174,
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
+      "size": 7341183,
       "subtitle": "在另一台 iGhostVT 设备上打开终端"
     }
   ],
