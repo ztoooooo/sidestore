@@ -1,5 +1,72 @@
 [
   {
+    "date": "2026-12-12",
+    "syncedAt": "2026-12-12T09:29:02+08:00",
+    "appsTotal": 142,
+    "updated": [
+      {
+        "name": "VeneraNext",
+        "from": "1.19.0",
+        "to": "1.20.0"
+      },
+      {
+        "name": "HGhubX",
+        "from": "3.8.0",
+        "to": "3.8.2"
+      },
+      {
+        "name": "AnimeFlow",
+        "from": "2.7.1",
+        "to": "2.8.0"
+      },
+      {
+        "name": "LiLite",
+        "from": "1.0.71",
+        "to": "1.0.73"
+      },
+      {
+        "name": "i短剧",
+        "from": "1.0.21",
+        "to": "1.0.22"
+      },
+      {
+        "name": "APP",
+        "from": "3.1.2",
+        "to": "3.1.3"
+      },
+      {
+        "name": "cilicili",
+        "from": "2.1",
+        "to": "2.1.1"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.5.35",
+        "to": "0.6.0"
+      },
+      {
+        "name": "音多",
+        "from": "0.10.0",
+        "to": "2.0"
+      },
+      {
+        "name": "Kumone",
+        "from": "0.4.0",
+        "to": "0.4.1"
+      },
+      {
+        "name": "Ghost Remote",
+        "from": "1.6.44",
+        "to": "1.7.0"
+      }
+    ],
+    "failed": [
+      "Coda",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true
+  },
+  {
     "date": "2026-12-11",
     "syncedAt": "2026-12-11T16:16:33+08:00",
     "appsTotal": 142,
