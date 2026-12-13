@@ -67,21 +67,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/anibakabaka-anibaka.png",
       "versions": [
         {
-          "version": "5.2.5",
-          "buildVersion": "261113",
-          "date": "2026-11-18T12:04:44Z",
+          "version": "5.3.0",
+          "buildVersion": "261211",
+          "date": "2026-12-12T12:32:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5+261113-ios-unsigned.ipa",
-          "size": 23563780,
-          "sha256": "574b241ff075041c744847dc62eb70a550dcc264ff70dfb360cb99103b1593b0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0+261211-ios-unsigned.ipa",
+          "size": 23663604,
+          "sha256": "2e87159a81fd1185219917bf9a24c4afb3c0b9c91ddad186f2bb5f4991d38e3d",
           "minOSVersion": "13.0"
         }
       ],
-      "version": "5.2.5",
-      "versionDate": "2026-11-18T12:04:44Z",
+      "version": "5.3.0",
+      "versionDate": "2026-12-12T12:32:00Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5+261113-ios-unsigned.ipa",
-      "size": 23563780,
+      "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0+261211-ios-unsigned.ipa",
+      "size": 23663604,
       "subtitle": "跨平台番剧聚合与弹幕客户端"
     },
     {
@@ -142,21 +142,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/asrielxuwu-swift-c001apk.png",
       "versions": [
         {
-          "version": "2.3.1",
+          "version": "2.5.2",
           "buildVersion": "1",
-          "date": "2026-12-06T16:37:59Z",
+          "date": "2026-12-12T09:51:33Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
-          "size": 10563607,
-          "sha256": "81aaff5010cdc3f7f319112a9e77ea2a85889472406efdb695fce87661db326f",
+          "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+          "size": 10450528,
+          "sha256": "1821436285a171c98667a94adb7b22d0037e64eebfe839076bdd01095162bbd3",
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.3.1",
-      "versionDate": "2026-12-06T16:37:59Z",
+      "version": "2.5.2",
+      "versionDate": "2026-12-12T09:51:33Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
-      "size": 10563607,
+      "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+      "size": 10450528,
       "subtitle": "原生 SwiftUI 第三方酷安客户端"
     },
     {
@@ -492,21 +492,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-carcanvas.png",
       "versions": [
         {
-          "version": "2.1.2",
-          "buildVersion": "7",
-          "date": "2026-11-18T07:06:55Z",
+          "version": "3.0.0",
+          "buildVersion": "8",
+          "date": "2026-12-12T14:59:17Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/CarCanvas/releases/download/v2.1.2/CarCanvas-v2.1.2-unsigned.ipa",
-          "size": 1036546,
-          "sha256": "b49b6e26ec77453fba3b249116b66f3bd9cafdcbc60fc214420ade688a17c6af",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.0/CarCanvas-v3.0.0-unsigned.ipa",
+          "size": 824336,
+          "sha256": "c60fa15b9e8708bf3f79d3ac484d0f6dd00757f42a121d9eed306fbd13becb70",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.1.2",
-      "versionDate": "2026-11-18T07:06:55Z",
+      "version": "3.0.0",
+      "versionDate": "2026-12-12T14:59:17Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/CarCanvas/releases/download/v2.1.2/CarCanvas-v2.1.2-unsigned.ipa",
-      "size": 1036546,
+      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.0/CarCanvas-v3.0.0-unsigned.ipa",
+      "size": 824336,
       "subtitle": "用自己的照片替换 CarPlay 壁纸"
     },
     {
@@ -592,21 +592,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coolapk-desktop-coolapk-desktop.png",
       "versions": [
         {
-          "version": "1.51.1",
-          "buildVersion": "151.19.99",
-          "date": "2026-12-09T01:28:30Z",
+          "version": "1.51.2",
+          "buildVersion": "151.29.99",
+          "date": "2026-12-12T03:08:55Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
-          "size": 9374442,
-          "sha256": "52e21b65f3595dcd00e495b2e27faa51651a5fdf4485b1e44cc3c33deff90897",
+          "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
+          "size": 9382083,
+          "sha256": "986df81bb72a6c3696ae2291b3e5efeee45e1e7b5dc78941a4335ab4f4552e3e",
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.51.1",
-      "versionDate": "2026-12-09T01:28:30Z",
+      "version": "1.51.2",
+      "versionDate": "2026-12-12T03:08:55Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
-      "size": 9374442,
+      "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
+      "size": 9382083,
       "subtitle": "非官方酷安第三方客户端 — 基于 Tauri 2"
     },
     {
@@ -965,21 +965,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-wclab.png",
       "versions": [
         {
-          "version": "1.0.4",
-          "buildVersion": "12072001",
-          "date": "2026-12-07T12:02:59Z",
+          "version": "2.0.3",
+          "buildVersion": "12121654",
+          "date": "2026-12-12T08:55:43Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-          "size": 993354,
-          "sha256": "9da81376d5481f2c120b4a04c864bb501f342702a29ef717d3f0ff367b418409",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
+          "sha256": "46a726a023b31ea41ab761ba13cc3b08fc6b6e9166f50505464fd16e60dbc2d5",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.4",
-      "versionDate": "2026-12-07T12:02:59Z",
+      "version": "2.0.3",
+      "versionDate": "2026-12-12T08:55:43Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-      "size": 993354,
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+      "size": 1138249,
       "subtitle": "微信实验室"
     },
     {
@@ -1073,24 +1073,24 @@
         ],
         "privacy": {}
       },
-      "buildVersion": "33",
+      "buildVersion": "34",
       "versions": [
         {
-          "version": "1.0.8",
-          "buildVersion": "33",
-          "date": "2026-11-28T02:48:12Z",
-          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576,
-          "sha256": "44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6",
+          "version": "1.0.9",
+          "buildVersion": "34",
+          "date": "2026-12-12T13:21:44Z",
+          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+          "size": 7088180,
+          "sha256": "0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.8",
-      "versionDate": "2026-11-28T02:48:12Z",
-      "versionDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-      "size": 7081576
+      "version": "1.0.9",
+      "versionDate": "2026-12-12T13:21:44Z",
+      "versionDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+      "size": 7088180
     },
     {
       "name": "TDrive",
@@ -1210,24 +1210,24 @@
           "NSPhotoLibraryUsageDescription": "用于选择锁屏变身图片、视频或实况照片制作动态壁纸。"
         }
       },
-      "buildVersion": "27",
+      "buildVersion": "28",
       "versions": [
         {
-          "version": "1.3.4",
-          "buildVersion": "27",
-          "date": "2026-11-20T07:44:48Z",
-          "localizedDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n- **Satisfies `WallpaperKit` `Clownfish` Depth Gate**: Disassembling `WallpaperKit.framework` (`supportsDepthEffect`) confirmed that iOS collapses `FLOATING` behind the system clock (`\"Depth not supported, collapsing floating view into foreground view\"`) unless `\"Clownfish\"` appears in the `ParameterizedCA` bundle path or `LayeredAnimation` `Floating.ca` path. Both Camlo compilers (`7920.Camlo_Clownfish_3D-...wallpaper` & `7400.WWDC_2022_Clownfish_Floating-...ca`), all 76 cloud `.tendies` packs, and automatic in-place Vault/import self-healing now conform cleanly.\n\n### Overhaul 3D Gyroscope (`ParameterizedCA`) Spatial Depth & Ghosting Fix (#3)\n- **Exact 1:1 Rest Registration (`1.065x`)**: Aligns `Camlo_BG_Overscan` and `Camlo_FG_Overscan` scale identically so subjects register pixel-for-pixel at neutral rest.\n- **Exterior-Inward Background Occlusion Inpainting**: Automatically inpaints the occluded region behind `cutout_lock.png` / `cutout_unlock.png` in background JPEGs so tilting reveals continuous background scenery instead of a duplicated ghost silhouette.\n- **True 3D Perspective Tilt**: Adds `sublayerTransform` perspective projection (`m34 = -0.0010`), matched `zPosition=\"0\"` parallax planes, and subtle `transform.rotation.x/y` angular tilt alongside tight balanced translation.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
-          "size": 9563095,
-          "sha256": "963b83163a5c0b2c336b63728dfd4c61350d5641ccccd35ec1449fbd82f537cd",
+          "version": "1.3.5",
+          "buildVersion": "28",
+          "date": "2026-12-12T13:40:42Z",
+          "localizedDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n- **Unified In-Bundle `Light / Dark` State Trees** *(Special thanks to [@skyblue-girl](https://github.com/skyblue-girl) in [#10](https://github.com/Kianuni/Camlo/issues/10) for the on-device investigation and reference patch)*: Because `PosterBoard / CollectionsPoster` drives appearance inside a single `.ca` set rather than swapping to a separate `7401` bundle on the Lock Screen, `LayeredAnimation` Day and Night layer trees are now compiled together inside `7400.WWDC_2022_*` using native `<Stage> Light` / `<Stage> Dark` states (automatically zeroing hidden `CAEmitterLayer` `birthRate` to save battery).\n- **Clean Mutual Exclusion with 3D Gyroscope (`ParameterizedCA`)**: Since `ParameterizedCA` `<wallpaperPropertyGroups>` only interpolates `v_sleep` / `v_lock` / `v_home` without an appearance axis, Studio now cleanly toggles between Day/Night (`LayeredAnimation`) and 3D Gyro (`ParameterizedCA`) with inline guidance and drops unused duplicate dark `.ca` bundles.\n- **Studio Swap Fix & 120Hz Stage / X-Ray Upgrade**: Swapping Lock and Unlock media in Slide-to-Morph Studio now swaps paired Night images and Night cutouts in lockstep; `LiveCAPreviewView` animates `Light ↔ Dark` states seamlessly in-memory at 120Hz, and X-Ray reports `Light` / `Dark` state coverage.\n\n---\n\n### Install & Checksum / 下载安装与校验\n- **SideStore / AltStore / Feather Source / 官方软件源**：`https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json`\n- **IPA Asset / 安装包**：`Camlo_v1.3.5_Bilingual.ipa` (`9,566,762` bytes; preserve `App Group` entitlements when signing for direct on-device apply)\n- **SHA-256**：`69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d`\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+          "size": 9566762,
+          "sha256": "69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.3.4",
-      "versionDate": "2026-11-20T07:44:48Z",
-      "versionDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n- **Satisfies `WallpaperKit` `Clownfish` Depth Gate**: Disassembling `WallpaperKit.framework` (`supportsDepthEffect`) confirmed that iOS collapses `FLOATING` behind the system clock (`\"Depth not supported, collapsing floating view into foreground view\"`) unless `\"Clownfish\"` appears in the `ParameterizedCA` bundle path or `LayeredAnimation` `Floating.ca` path. Both Camlo compilers (`7920.Camlo_Clownfish_3D-...wallpaper` & `7400.WWDC_2022_Clownfish_Floating-...ca`), all 76 cloud `.tendies` packs, and automatic in-place Vault/import self-healing now conform cleanly.\n\n### Overhaul 3D Gyroscope (`ParameterizedCA`) Spatial Depth & Ghosting Fix (#3)\n- **Exact 1:1 Rest Registration (`1.065x`)**: Aligns `Camlo_BG_Overscan` and `Camlo_FG_Overscan` scale identically so subjects register pixel-for-pixel at neutral rest.\n- **Exterior-Inward Background Occlusion Inpainting**: Automatically inpaints the occluded region behind `cutout_lock.png` / `cutout_unlock.png` in background JPEGs so tilting reveals continuous background scenery instead of a duplicated ghost silhouette.\n- **True 3D Perspective Tilt**: Adds `sublayerTransform` perspective projection (`m34 = -0.0010`), matched `zPosition=\"0\"` parallax planes, and subtle `transform.rotation.x/y` angular tilt alongside tight balanced translation.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
-      "size": 9563095
+      "version": "1.3.5",
+      "versionDate": "2026-12-12T13:40:42Z",
+      "versionDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n- **Unified In-Bundle `Light / Dark` State Trees** *(Special thanks to [@skyblue-girl](https://github.com/skyblue-girl) in [#10](https://github.com/Kianuni/Camlo/issues/10) for the on-device investigation and reference patch)*: Because `PosterBoard / CollectionsPoster` drives appearance inside a single `.ca` set rather than swapping to a separate `7401` bundle on the Lock Screen, `LayeredAnimation` Day and Night layer trees are now compiled together inside `7400.WWDC_2022_*` using native `<Stage> Light` / `<Stage> Dark` states (automatically zeroing hidden `CAEmitterLayer` `birthRate` to save battery).\n- **Clean Mutual Exclusion with 3D Gyroscope (`ParameterizedCA`)**: Since `ParameterizedCA` `<wallpaperPropertyGroups>` only interpolates `v_sleep` / `v_lock` / `v_home` without an appearance axis, Studio now cleanly toggles between Day/Night (`LayeredAnimation`) and 3D Gyro (`ParameterizedCA`) with inline guidance and drops unused duplicate dark `.ca` bundles.\n- **Studio Swap Fix & 120Hz Stage / X-Ray Upgrade**: Swapping Lock and Unlock media in Slide-to-Morph Studio now swaps paired Night images and Night cutouts in lockstep; `LiveCAPreviewView` animates `Light ↔ Dark` states seamlessly in-memory at 120Hz, and X-Ray reports `Light` / `Dark` state coverage.\n\n---\n\n### Install & Checksum / 下载安装与校验\n- **SideStore / AltStore / Feather Source / 官方软件源**：`https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json`\n- **IPA Asset / 安装包**：`Camlo_v1.3.5_Bilingual.ipa` (`9,566,762` bytes; preserve `App Group` entitlements when signing for direct on-device apply)\n- **SHA-256**：`69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d`\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+      "size": 9566762
     },
     {
       "name": "AnimeFlow",
@@ -1262,21 +1262,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
       "versions": [
         {
-          "version": "3.1.9",
-          "buildVersion": "30109",
-          "date": "2026-12-08T09:08:42Z",
+          "version": "3.1.10",
+          "buildVersion": "30110",
+          "date": "2026-12-12T07:24:26Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
-          "size": 21430046,
-          "sha256": "a17b1ecbd63263e67b34a61b94ad206d27dbc3a05c1f71c3ace933c431e2f791",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
+          "size": 21486513,
+          "sha256": "6d9d9a61a6995d25e297bb008048de19cbc31ef359efcb53df418190a33d8650",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.9",
-      "versionDate": "2026-12-08T09:08:42Z",
+      "version": "3.1.10",
+      "versionDate": "2026-12-12T07:24:26Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
-      "size": 21430046,
+      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
+      "size": 21486513,
       "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
@@ -1287,21 +1287,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-airbeep.png",
       "versions": [
         {
-          "version": "2.5.2",
-          "buildVersion": "10",
-          "date": "2026-10-19T11:35:11Z",
+          "version": "3.0.5",
+          "buildVersion": "19",
+          "date": "2026-12-12T16:10:52Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
-          "size": 5880046,
-          "sha256": "c7eff1f8613535d4ac04caa40241add4c0acd59190a134d024788531ee97afe9",
-          "minOSVersion": "18.0"
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+          "size": 260357,
+          "sha256": "12e03b3fe44eff7a5daff4d4bea4e460a27714284c6b4c92a80ea5a57ba7c036",
+          "minOSVersion": "18.1"
         }
       ],
-      "version": "2.5.2",
-      "versionDate": "2026-10-19T11:35:11Z",
+      "version": "3.0.5",
+      "versionDate": "2026-12-12T16:10:52Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
-      "size": 5880046,
+      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+      "size": 260357,
       "subtitle": "一键静音系统通话录音提示音"
     },
     {
@@ -1312,21 +1312,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
       "versions": [
         {
-          "version": "1.0.73",
-          "buildVersion": "98",
-          "date": "2026-12-11T23:51:31Z",
+          "version": "1.0.74",
+          "buildVersion": "99",
+          "date": "2026-12-12T07:43:58Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-          "size": 38424180,
-          "sha256": "be3abc7d49c7d657ffc0754e12a2dbeb60ea97762b9a8d697e6b3eaf6e68d2e8",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+          "size": 38807774,
+          "sha256": "dc17c18d1a70ce02778c7c4cb4e5241692debdb73f35d1325425d459b710ae45",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.73",
-      "versionDate": "2026-12-11T23:51:31Z",
+      "version": "1.0.74",
+      "versionDate": "2026-12-12T07:43:58Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-      "size": 38424180,
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+      "size": 38807774,
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
@@ -1362,21 +1362,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
       "versions": [
         {
-          "version": "1.0.22",
-          "buildVersion": "23",
-          "date": "2026-12-11T08:14:49Z",
+          "version": "1.0.26",
+          "buildVersion": "27",
+          "date": "2026-12-12T10:13:48Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
-          "size": 60982156,
-          "sha256": "fa80e38bf5782d0943fc86c364cca42de392bb619a27b22839f928d99622a574",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
+          "size": 61537895,
+          "sha256": "59afb38937cd3466fe906a0f8cfc004057cec31cc33bf0f90a75657bf315f7aa",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.22",
-      "versionDate": "2026-12-11T08:14:49Z",
+      "version": "1.0.26",
+      "versionDate": "2026-12-12T10:13:48Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
-      "size": 60982156,
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
+      "size": 61537895,
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
@@ -1938,21 +1938,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
       "versions": [
         {
-          "version": "3.1.3",
+          "version": "3.1.4",
           "buildVersion": "1",
-          "date": "2026-12-11T09:14:34Z",
+          "date": "2026-12-13T00:17:10Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
-          "size": 68742842,
-          "sha256": "26bb99442db92ad24e0b8658b48fd457f44a661f1ccddcd48e377fdb65a9daa9",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
+          "size": 74743214,
+          "sha256": "fc6132bceac7cea33817dca75602de3e822567520145d181c9c7a5a7b7fdba9d",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "3.1.3",
-      "versionDate": "2026-12-11T09:14:34Z",
+      "version": "3.1.4",
+      "versionDate": "2026-12-13T00:17:10Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
-      "size": 68742842,
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
+      "size": 74743214,
       "subtitle": "开源侧载工具"
     },
     {
@@ -2138,21 +2138,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vortxtv-vortx.png",
       "versions": [
         {
-          "version": "0.5.7",
-          "buildVersion": "302",
-          "date": "2026-11-17T04:41:28Z",
+          "version": "0.5.8",
+          "buildVersion": "303",
+          "date": "2026-12-12T18:52:54Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/VortXTV/VortX/releases/download/v0.5.7/VortX-iOS-v0.5.7-ci.ipa",
-          "size": 70046400,
-          "sha256": "cb51cc821f0aaa7e48e41ca29432faf5456e47fd687194a149886d834045a1bc",
+          "downloadURL": "https://gh-proxy.com/https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-iOS-v0.5.8-beta.1-ci.ipa",
+          "size": 70918227,
+          "sha256": "6ada42a24c65b32bafdd1cc41208d431bb3e0a565a21c6b1de6015f3e6cfb497",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.5.7",
-      "versionDate": "2026-11-17T04:41:28Z",
+      "version": "0.5.8",
+      "versionDate": "2026-12-12T18:52:54Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/VortXTV/VortX/releases/download/v0.5.7/VortX-iOS-v0.5.7-ci.ipa",
-      "size": 70046400,
+      "downloadURL": "https://gh-proxy.com/https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-iOS-v0.5.8-beta.1-ci.ipa",
+      "size": 70918227,
       "subtitle": "GPL-3.0 开源原生 Stremio 客户端"
     },
     {
@@ -2613,21 +2613,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
       "versions": [
         {
-          "version": "0.9.51",
-          "buildVersion": "125",
-          "date": "2026-12-10T17:56:22Z",
+          "version": "0.9.63",
+          "buildVersion": "135",
+          "date": "2026-12-12T20:11:37Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-          "size": 3678660,
-          "sha256": "59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59",
-          "minOSVersion": "26.0"
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "size": 3775340,
+          "sha256": "bd2234ae3d9b7874cd0757e204a932d3c74a4ea6876bf72cbc8cd2b094289d63",
+          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.9.51",
-      "versionDate": "2026-12-10T17:56:22Z",
+      "version": "0.9.63",
+      "versionDate": "2026-12-12T20:11:37Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-      "size": 3678660,
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+      "size": 3775340,
       "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
@@ -2688,21 +2688,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
       "versions": [
         {
-          "version": "0.2.1",
-          "buildVersion": "202612091817",
-          "date": "2026-12-09T18:20:18Z",
+          "version": "0.2.2",
+          "buildVersion": "202612120149",
+          "date": "2026-12-12T01:52:41Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
-          "size": 70949163,
-          "sha256": "22ad929159fe7ae06a4bfedd94a32b4de50e8edc1dcc68844b9dcfe31dff5e2a",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
+          "size": 82491718,
+          "sha256": "f24b742f73c0efae5d672a742c2a6ad62f8b290add13a19f6936bcfd1c8456c1",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.1",
-      "versionDate": "2026-12-09T18:20:18Z",
+      "version": "0.2.2",
+      "versionDate": "2026-12-12T01:52:41Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
-      "size": 70949163,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
+      "size": 82491718,
       "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
     },
     {
@@ -2813,21 +2813,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.6.0",
-          "buildVersion": "71",
-          "date": "2026-12-12T01:16:28Z",
+          "version": "0.6.5",
+          "buildVersion": "76",
+          "date": "2026-12-12T22:13:26Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.6.0/PortQuarry-0.6.0-iOS-arm64-unsigned.ipa",
-          "size": 3266494,
-          "sha256": "79f5006bedbe3782d7516837c531eff7f9164ab663da457334b3afb20467c48d",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.6.5/PortQuarry-0.6.5-iOS-arm64-unsigned.ipa",
+          "size": 3344315,
+          "sha256": "c8d1376b6a646712ebfdc160fcac91dbac052bafdd866dd1f0126f890db3149a",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.6.0",
-      "versionDate": "2026-12-12T01:16:28Z",
+      "version": "0.6.5",
+      "versionDate": "2026-12-12T22:13:26Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.6.0/PortQuarry-0.6.0-iOS-arm64-unsigned.ipa",
-      "size": 3266494,
+      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.6.5/PortQuarry-0.6.5-iOS-arm64-unsigned.ipa",
+      "size": 3344315,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
     },
     {
@@ -3088,19 +3088,19 @@
       "tintColor": "#E8553D",
       "versions": [
         {
-          "version": "2.0",
-          "buildVersion": "212",
+          "version": "2.1",
+          "buildVersion": "241",
           "date": "2026-12-12",
-          "localizedDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v2.0/YinDuo-2.0-unsigned.ipa",
-          "size": 67364888
+          "localizedDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.1/YinDuo-2.1-unsigned.ipa",
+          "size": 67432680
         }
       ],
-      "version": "2.0",
+      "version": "2.1",
       "versionDate": "2026-12-12",
-      "versionDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://dl.oneduo.app/yinduo/v2.0/YinDuo-2.0-unsigned.ipa",
-      "size": 67364888
+      "versionDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.1/YinDuo-2.1-unsigned.ipa",
+      "size": 67432680
     },
     {
       "name": "MeloX",
@@ -3111,20 +3111,20 @@
       "versions": [
         {
           "version": "2.0",
-          "buildVersion": "9110600",
-          "date": "2026-12-05T12:37:23Z",
+          "buildVersion": "9110601",
+          "date": "2026-12-12T07:52:42Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
-          "size": 29832862,
-          "sha256": "cb554b1d13b1c0b34eefb7db00e0ddea47e56a8e1e090224c16391dd92e296ac",
+          "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-no-watch-unsigned.ipa",
+          "size": 29975508,
+          "sha256": "eb9dcc70948ccb0f457887b854d28cc397617991e26d65570e629303d26c4ef0",
           "minOSVersion": "26.0"
         }
       ],
       "version": "2.0",
-      "versionDate": "2026-12-05T12:37:23Z",
+      "versionDate": "2026-12-12T07:52:42Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
-      "size": 29832862,
+      "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-no-watch-unsigned.ipa",
+      "size": 29975508,
       "subtitle": "原生 SwiftUI 第三方网易云音乐客户端"
     },
     {
@@ -3460,21 +3460,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/missuo-kumone.png",
       "versions": [
         {
-          "version": "0.4.1",
-          "buildVersion": "498",
-          "date": "2026-12-11T14:03:53Z",
+          "version": "0.4.2",
+          "buildVersion": "501",
+          "date": "2026-12-12T09:20:32Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
-          "size": 4771288,
-          "sha256": "ce499566cf13385533f0e7fec34cd610261fee9960b94f5ac96b79523fb62864",
+          "downloadURL": "https://gh-proxy.com/https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+          "size": 4772249,
+          "sha256": "f2517aace3d917cc79db1446ccad63a3abef4515bedffb009e29c268a1e9b8f0",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.4.1",
-      "versionDate": "2026-12-11T14:03:53Z",
+      "version": "0.4.2",
+      "versionDate": "2026-12-12T09:20:32Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
-      "size": 4771288,
+      "downloadURL": "https://gh-proxy.com/https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+      "size": 4772249,
       "subtitle": "第三方网易云音乐客户端（雲の音）"
     },
     {
@@ -3626,6 +3626,32 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
       "size": 7341183,
       "subtitle": "在另一台 iGhostVT 设备上打开终端"
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "多音源聚合音乐客户端",
+      "localizedDescription": "Coda：面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。iOS 包为未签名 IPA，需要用自己的证书签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coda.png",
+      "tintColor": "#2563EB",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "buildVersion": "101",
+          "date": "2026-12-12T19:46:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413,
+          "sha256": "ea71db29265c7294ffd6d330ccb73b178456be2bb7389ef75b252fa4e6acd598",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.1.6",
+      "versionDate": "2026-12-12T19:46:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+      "size": 11041413
     }
   ],
   "news": []
