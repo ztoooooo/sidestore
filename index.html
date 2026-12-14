@@ -1246,7 +1246,21 @@ function renderChangelog(){
 }
 (function loadLiveData(){
   if(!window.fetch) return;
-  fetch(CDN_SOURCE, { cache: "no-cache" }).then(function(r){
+  // 数据拉取优先走 gh-proxy（实时），jsDelivr 缓存更新慢、只作兜底，
+  // 避免新应用已进源但发布页还搜不到。
+  function fetchFirst(urls){
+    var attempt = function(i){
+      return fetch(urls[i], { cache: "no-cache" }).then(function(r){
+        if(!r.ok) throw new Error("http " + r.status);
+        return r;
+      }).catch(function(e){
+        if(i + 1 < urls.length) return attempt(i + 1);
+        throw e;
+      });
+    };
+    return attempt(0);
+  }
+  fetchFirst(["https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/source.json", CDN_SOURCE]).then(function(r){
     if(!r.ok) throw new Error("source " + r.status);
     return r.json();
   }).then(function(data){
@@ -1261,7 +1275,7 @@ function renderChangelog(){
     APPS = mapped;
     applyData();
   }).catch(function(){ /* 拉取失败：继续使用内置快照 */ });
-  fetch(CHANGELOG_URL, { cache: "no-cache" }).then(function(r){
+  fetchFirst(["https://gh-proxy.com/https://raw.githubusercontent.com/ztoooooo/sidestore/main/changelog.json", CHANGELOG_URL]).then(function(r){
     if(!r.ok) throw new Error("changelog " + r.status);
     return r.json();
   }).then(function(list){
