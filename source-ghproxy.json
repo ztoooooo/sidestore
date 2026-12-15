@@ -10,6 +10,205 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "音多",
+      "bundleIdentifier": "me.rrmm.yinduo",
+      "developerName": "OneDuo",
+      "subtitle": "音多 · 音乐本无门户",
+      "localizedDescription": "音多 — 音乐本无门户。多平台音乐聚合播放器，歌词落进鱼池，适配 iPhone Duo 折叠屏与普通 iPhone。安装包为未签名 IPA，需要自行签名安装。",
+      "iconURL": "https://dl.oneduo.app/yinduo/app-icon.png",
+      "tintColor": "#E8553D",
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "338",
+          "date": "2026-12-15",
+          "localizedDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.2/YinDuo-2.2-unsigned.ipa",
+          "size": 67620373
+        }
+      ],
+      "version": "2.2",
+      "versionDate": "2026-12-15",
+      "versionDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.2/YinDuo-2.2-unsigned.ipa",
+      "size": 67620373
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "986",
+          "date": "2026-12-14T22:20:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
+          "size": 23431682,
+          "sha256": "57b94a9106525243a0a06396c7f72d0c7aab8d1ac3981a9c35832d4d026fb9be",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "version": "2.2",
+      "versionDate": "2026-12-14T22:20:41Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
+      "size": 23431682,
+      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.0.2",
+          "buildVersion": "154",
+          "date": "2026-12-14T19:19:16Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+          "size": 22953125,
+          "sha256": "c94c78663208c7db0dcad6786b90682fc8d2405c343b33f548452e34c01f25ab",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.0.2",
+      "versionDate": "2026-12-14T19:19:16Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+      "size": 22953125,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.1.7",
+          "buildVersion": "1",
+          "date": "2026-12-14T18:51:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+          "size": 74997979,
+          "sha256": "af185ed11739856f30f42c148f2e2cb2d4e9d6edce7c94435a5c485063062bfc",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.1.7",
+      "versionDate": "2026-12-14T18:51:24Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+      "size": 74997979,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
+      "versions": [
+        {
+          "version": "1.0.32",
+          "buildVersion": "33",
+          "date": "2026-12-14T18:45:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+          "size": 62514322,
+          "sha256": "22d1b766477cbb857c961ab523223a74b4d985df116489ab9557a6b42f2eab31",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.32",
+      "versionDate": "2026-12-14T18:45:46Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+      "size": 62514322,
+      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "localizedDescription": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI / UIKit 原生编写，支持 mpv / AVPlayer 双内核、弹幕与离线缓存。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
+      "versions": [
+        {
+          "version": "1.0.78",
+          "buildVersion": "103",
+          "date": "2026-12-14T16:46:20Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+          "size": 39962599,
+          "sha256": "c38b579cee7744d8658c3bcc9c1eb2913f26252dc3109616e5bd3932451b0106",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.78",
+      "versionDate": "2026-12-14T16:46:20Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+      "size": 39962599,
+      "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
+      "versions": [
+        {
+          "version": "0.9.72",
+          "buildVersion": "138",
+          "date": "2026-12-14T12:59:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302,
+          "sha256": "e9e85f620526e63c9695cb9455088ba6f76d543173331a3730506187cffc5ef7",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.9.72",
+      "versionDate": "2026-12-14T12:59:46Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "size": 3983302,
+      "subtitle": "iOS 26/27 文件管理器（worse_query）"
+    },
+    {
+      "name": "BCD",
+      "bundleIdentifier": "com.thebcd69.bcd",
+      "developerName": "thebcd69",
+      "localizedDescription": "在 iPhone 和 iPad 上运行 Windows 游戏，内置 Steam / GOG，基于 Wine、FEX 与 Metal。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/thebcd69-bcd-games.png",
+      "versions": [
+        {
+          "version": "0.1.1012",
+          "buildVersion": "1012",
+          "date": "2026-12-14T12:09:20Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
+          "size": 240217760,
+          "sha256": "9297586e31c755b109caa48ad15784c7a8b785e383f256c3a6da4a8de56a65c5",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "0.1.1012",
+      "versionDate": "2026-12-14T12:09:20Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
+      "size": 240217760,
+      "subtitle": "在 iPhone 和 iPad 上运行"
+    },
+    {
       "name": "AirBeep",
       "bundleIdentifier": "com.linkpass888.airbeep",
       "developerName": "LinkPass888",
@@ -58,56 +257,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
       "size": 2790172,
       "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具"
-    },
-    {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "localizedDescription": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI / UIKit 原生编写，支持 mpv / AVPlayer 双内核、弹幕与离线缓存。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
-      "versions": [
-        {
-          "version": "1.0.77",
-          "buildVersion": "102",
-          "date": "2026-12-14T04:53:17Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
-          "size": 39887499,
-          "sha256": "fa576cf2357b2d49274c125e9aa0dac3d76bcbdd981158ccc1fb8e723a1601a7",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "1.0.77",
-      "versionDate": "2026-12-14T04:53:17Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
-      "size": 39887499,
-      "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
-      "versions": [
-        {
-          "version": "1.0.29",
-          "buildVersion": "30",
-          "date": "2026-12-14T04:52:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
-          "size": 61634994,
-          "sha256": "8ad292c6e564e084a89a08a4999ae4a4e06ab74fe2cb835e8316126482b8df3e",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.0.29",
-      "versionDate": "2026-12-14T04:52:58Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
-      "size": 61634994,
-      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
       "name": "Coda",
@@ -236,31 +385,6 @@
       "subtitle": "社区维护的 Apollo for Reddit 增强版"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.1.6",
-          "buildVersion": "1",
-          "date": "2026-12-14T01:11:36Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "size": 74832003,
-          "sha256": "ce960de10ee6e817d67e13dd529fa7930c5a68958ce153c746ed6d7901924a35",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.1.6",
-      "versionDate": "2026-12-14T01:11:36Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-      "size": 74832003,
-      "subtitle": "开源侧载工具"
-    },
-    {
       "name": "YouProEXTRA",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "mrdrvt99",
@@ -358,31 +482,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.6.8/PortQuarry-0.6.8-iOS-arm64-unsigned.ipa",
       "size": 3404349,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
-      "versions": [
-        {
-          "version": "0.9.71",
-          "buildVersion": "137",
-          "date": "2026-12-13T16:35:50Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "size": 3893984,
-          "sha256": "97642ca2aa75c744eddcb7e7172a172ae2e21909ef504083fe68c9662cae4664",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.9.71",
-      "versionDate": "2026-12-13T16:35:50Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-      "size": 3893984,
-      "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
       "name": "Open Screen Sharing",
@@ -807,31 +906,6 @@
       "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
     },
     {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
-      "versions": [
-        {
-          "version": "2.1.1",
-          "buildVersion": "823",
-          "date": "2026-12-11T18:24:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
-          "size": 22859361,
-          "sha256": "ffcdabf5d3b1b0b319f343ffffb97dc4761e33d617c6059bf49e883f8aed34ec",
-          "minOSVersion": "26.1"
-        }
-      ],
-      "version": "2.1.1",
-      "versionDate": "2026-12-11T18:24:12Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
-      "size": 22859361,
-      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
-    },
-    {
       "id": "IG-SL-Duplicate",
       "developerName": "Fouad Raheb",
       "sortId": 17,
@@ -929,30 +1003,6 @@
       "size": 8061957
     },
     {
-      "name": "音多",
-      "bundleIdentifier": "me.rrmm.yinduo",
-      "developerName": "OneDuo",
-      "subtitle": "音多 · 音乐本无门户",
-      "localizedDescription": "音多 — 音乐本无门户。多平台音乐聚合播放器，歌词落进鱼池，适配 iPhone Duo 折叠屏与普通 iPhone。安装包为未签名 IPA，需要自行签名安装。",
-      "iconURL": "https://dl.oneduo.app/yinduo/app-icon.png",
-      "tintColor": "#E8553D",
-      "versions": [
-        {
-          "version": "2.1",
-          "buildVersion": "241",
-          "date": "2026-12-12",
-          "localizedDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v2.1/YinDuo-2.1-unsigned.ipa",
-          "size": 67432680
-        }
-      ],
-      "version": "2.1",
-      "versionDate": "2026-12-12",
-      "versionDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://dl.oneduo.app/yinduo/v2.1/YinDuo-2.1-unsigned.ipa",
-      "size": 67432680
-    },
-    {
       "name": "AnimeFlow",
       "bundleIdentifier": "com.ligg.animeflow",
       "developerName": "openAnimeFlow",
@@ -1026,56 +1076,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
       "size": 7341183,
       "subtitle": "在另一台 iGhostVT 设备上打开终端"
-    },
-    {
-      "name": "BCD",
-      "bundleIdentifier": "com.thebcd69.bcd",
-      "developerName": "thebcd69",
-      "localizedDescription": "在 iPhone 和 iPad 上运行 Windows 游戏，内置 Steam / GOG，基于 Wine、FEX 与 Metal。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/thebcd69-bcd-games.png",
-      "versions": [
-        {
-          "version": "0.1.1009",
-          "buildVersion": "1009",
-          "date": "2026-12-10T19:28:06Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
-          "size": 239668237,
-          "sha256": "15e19fe2bcb64c94526044d477da19e7a68574754cf6ffaebe6e4ec0d0a11f76",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "0.1.1009",
-      "versionDate": "2026-12-10T19:28:06Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
-      "size": 239668237,
-      "subtitle": "在 iPhone 和 iPad 上运行"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "buildVersion": "151",
-          "date": "2026-12-10T19:13:36Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
-          "size": 22719774,
-          "sha256": "787cda07e2a859bf9797f933303a9463c27b644eea388e55f6ded3ee5ef9be8e",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.3.0",
-      "versionDate": "2026-12-10T19:13:36Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
-      "size": 22719774,
-      "subtitle": "开源第三方抖音客户端"
     },
     {
       "name": "果多",
