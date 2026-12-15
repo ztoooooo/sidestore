@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-15",
+    "syncedAt": "2026-12-15T09:32:35+08:00",
+    "appsTotal": 146,
+    "updated": [
+      {
+        "name": "LiLite",
+        "from": "1.0.77",
+        "to": "1.0.78"
+      },
+      {
+        "name": "i短剧",
+        "from": "1.0.29",
+        "to": "1.0.32"
+      },
+      {
+        "name": "APP",
+        "from": "3.1.6",
+        "to": "3.1.7"
+      },
+      {
+        "name": "cilicili",
+        "from": "2.1.1",
+        "to": "2.2"
+      },
+      {
+        "name": "BCD",
+        "from": "0.1.1009",
+        "to": "0.1.1012"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.71",
+        "to": "0.9.72"
+      },
+      {
+        "name": "DouDuo",
+        "from": "2.3.0",
+        "to": "3.0.2"
+      },
+      {
+        "name": "音多",
+        "from": "2.1",
+        "to": "2.2"
+      }
+    ],
+    "failed": [
+      "BiliSponsorBlock"
+    ],
+    "pushed": true
+  },
+  {
     "date": "2026-12-14",
     "syncedAt": "2026-12-14T15:58:35+08:00",
     "appsTotal": 146,
