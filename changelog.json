@@ -1,5 +1,102 @@
 [
   {
+    "date": "2026-12-16",
+    "syncedAt": "2026-12-16T09:37:37+08:00",
+    "appsTotal": 147,
+    "updated": [
+      {
+        "name": "AniCh",
+        "from": "1.5.29",
+        "to": "1.5.30"
+      },
+      {
+        "name": "ManicEMU",
+        "from": "2.0.2",
+        "to": "2.1.0"
+      },
+      {
+        "name": "JoyComic",
+        "from": "2.0.0",
+        "to": "2.0.1"
+      },
+      {
+        "name": "SideInstaller",
+        "from": null,
+        "to": "2.5.0"
+      },
+      {
+        "name": "ZhihuMinusMinus",
+        "from": "0.10.1",
+        "to": "0.10.2"
+      },
+      {
+        "name": "Erosion-CN",
+        "from": "1.0.9",
+        "to": "1.0.10"
+      },
+      {
+        "name": "AirBeep",
+        "from": "3.0.7",
+        "to": "3.0.8"
+      },
+      {
+        "name": "LiLite",
+        "from": "1.0.78",
+        "to": "1.0.79"
+      },
+      {
+        "name": "i短剧",
+        "from": "1.0.32",
+        "to": "1.0.34"
+      },
+      {
+        "name": "Reynard Browser",
+        "from": "0.25.0",
+        "to": "0.25.1"
+      },
+      {
+        "name": "APP",
+        "from": "3.1.7",
+        "to": "3.1.9"
+      },
+      {
+        "name": "cilicili",
+        "from": "2.2",
+        "to": "2.2.1"
+      },
+      {
+        "name": "TwinDesk",
+        "from": "3.3.4",
+        "to": "3.3.5"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.6.8",
+        "to": "0.6.11"
+      },
+      {
+        "name": "DouDuo",
+        "from": "3.0.2",
+        "to": "3.0.3"
+      },
+      {
+        "name": "RyukSign",
+        "from": "4.4.0",
+        "to": "4.5.0"
+      },
+      {
+        "name": "VortX",
+        "from": "0.5.8-beta.1",
+        "to": "0.5.8-beta.2"
+      }
+    ],
+    "failed": [
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "新增 SideInstaller 2.5.0（issue #3）；BiliSponsorBlock 最新 v2.1.0 无 IPA，未收录。"
+  },
+  {
     "date": "2026-12-15",
     "syncedAt": "2026-12-15T09:32:35+08:00",
     "appsTotal": 146,
