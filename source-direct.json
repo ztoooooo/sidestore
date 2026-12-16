@@ -10,6 +10,416 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "ManicEMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "Manic-EMU",
+      "localizedDescription": "一体化复古游戏模拟器，界面清爽，支持多个经典主机平台、手柄与存档管理。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/manic-emu-manicemu.png",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "9",
+          "date": "2026-12-16T01:25:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+          "size": 326348407,
+          "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.1.0",
+      "versionDate": "2026-12-16T01:25:41Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+      "size": 326348407,
+      "subtitle": "一体化复古游戏模拟器"
+    },
+    {
+      "name": "RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "developerName": "faroukbmiled",
+      "localizedDescription": "iOS 端本地应用签名与安装工具 — Feather 分支，附带插件管理器、WebDAV 文件传输与后台下载。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/faroukbmiled-ryuksign.png",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-15T21:48:57Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+          "size": 22798634,
+          "sha256": "9b24b41946958888902c664e2ef5561de10c8d7ec150daba8ca42955aa249023",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "4.5.0",
+      "versionDate": "2026-12-15T21:48:57Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+      "size": 22798634,
+      "subtitle": "iOS 端本地应用签名与安装工具 — Feather 分"
+    },
+    {
+      "name": "PortQuarry",
+      "bundleIdentifier": "dev.portquarry.ios",
+      "developerName": "atomsprout",
+      "localizedDescription": "用 ARMv7 解释器在现代 iPhone / iPad 上运行原版 iOS 6，无需 JIT。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
+      "versions": [
+        {
+          "version": "0.6.11",
+          "buildVersion": "82",
+          "date": "2026-12-15T21:33:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.6.11/PortQuarry-0.6.11-iOS-arm64-unsigned.ipa",
+          "size": 3410045,
+          "sha256": "50db1521a2934affc334d50580d192d88c8c97e6650db9c34c18e26e955ee359",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.6.11",
+      "versionDate": "2026-12-15T21:33:58Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.6.11/PortQuarry-0.6.11-iOS-arm64-unsigned.ipa",
+      "size": 3410045,
+      "subtitle": "用 ARMv7 解释器在现代 iPhone /"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.1.9",
+          "buildVersion": "1",
+          "date": "2026-12-15T19:09:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
+          "size": 75021634,
+          "sha256": "213e65420661ae7699071253b11ac8ae3fcb6425f6c6393db545fa4e04238181",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.1.9",
+      "versionDate": "2026-12-15T19:09:24Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
+      "size": 75021634,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "localizedDescription": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI / UIKit 原生编写，支持 mpv / AVPlayer 双内核、弹幕与离线缓存。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
+      "versions": [
+        {
+          "version": "1.0.79",
+          "buildVersion": "104",
+          "date": "2026-12-15T19:03:14Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+          "size": 40071096,
+          "sha256": "3f2b1c18537a574b636ede84e45cba126fe788663f9d480d52e2569992983ed5",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.79",
+      "versionDate": "2026-12-15T19:03:14Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+      "size": 40071096,
+      "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
+    },
+    {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "localizedDescription": "实验性 Gecko 内核 iOS 浏览器，不走 WebKit。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/minh-ton-reynard-browser.png",
+      "versions": [
+        {
+          "version": "0.25.1",
+          "buildVersion": "b23e5be",
+          "date": "2026-12-15T15:21:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "size": 111193083,
+          "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "version": "0.25.1",
+      "versionDate": "2026-12-15T15:21:21Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+      "size": 111193083,
+      "subtitle": "实验性 Gecko 内核 iOS 浏览器"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "1008",
+          "date": "2026-12-15T14:12:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
+          "size": 23607783,
+          "sha256": "7f551c00f3f7fa5ac17bf11d489d9b94780ec35b4c922f37b9990ca7818d1122",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "version": "2.2.1",
+      "versionDate": "2026-12-15T14:12:58Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
+      "size": 23607783,
+      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
+      "versions": [
+        {
+          "version": "1.0.34",
+          "buildVersion": "35",
+          "date": "2026-12-15T12:42:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
+          "size": 55438470,
+          "sha256": "77c4fd56bbd82d91c320b9d7335c63a39c571a773416b270898389d661eb33a3",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.34",
+      "versionDate": "2026-12-15T12:42:01Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
+      "size": 55438470,
+      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
+    },
+    {
+      "name": "VortX",
+      "bundleIdentifier": "com.stremiox.app.native",
+      "developerName": "VortXTV",
+      "localizedDescription": "GPL-3.0 开源原生 Stremio 客户端，基于 stremio-core 与 libmpv。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vortxtv-vortx.png",
+      "versions": [
+        {
+          "version": "0.5.8",
+          "buildVersion": "306",
+          "date": "2026-12-15T09:37:20Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-iOS-v0.5.8-beta.2-ci.ipa",
+          "size": 76425520,
+          "sha256": "b74b2a4ab0fa80f758f6a897dea4229a044903403cac270ed3d67847f1771cc1",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.5.8",
+      "versionDate": "2026-12-15T09:37:20Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-iOS-v0.5.8-beta.2-ci.ipa",
+      "size": 76425520,
+      "subtitle": "GPL-3.0 开源原生 Stremio 客户端"
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语）",
+      "localizedDescription": "Erosion-CN 是面向 iOS / iPadOS 27.0–27.2.1 & 27.3 beta 1（及 26.x 部分功能）的中英双语系统配置与 MobileGestalt 研究工具箱（防白苹果安全加固版）。\n\n• 原位覆盖写入（pwrite + F_FULLFSYNC）与写后全量读回校验，杜绝重启反弹与 0 字节白苹果\n• 无损 CoreFoundation 类型直通，根治相机取景黑屏\n• 运行时动态解析 libMobileGestalt.dylib 槽位 + 双金库 SHA-256 备份一键恢复原厂\n• 支持国行 Apple 智能解锁、海外 eSIM 与 FaceTime 音频开启、应用存档备份、缓存清理与电池/崩溃诊断\n\n⚠️ 签名要求：安装时请务必保留 App Group 权限（SideStore / AltStore / Feather 默认支持）。\n\nBilingual (English + Simplified Chinese) bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "tintColor": "#CF7D46",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "buildVersion": "35",
+      "versions": [
+        {
+          "version": "1.0.10",
+          "buildVersion": "35",
+          "date": "2026-12-15T08:44:23Z",
+          "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75))*\n   - **Cancellable Fast Enumeration & Instant Back Navigation / 单次 `lstat` 极速扫描与中途秒退**：Replaced per-file `DateFormatter` allocations and main-thread sorting with cancellable POSIX `opendir`/`readdir` + `lstat` scanning and off-main-thread sorting/filtering — tapping **Back** mid-load cancels immediately without freezing UI navigation.\n   - **Zero File-Body Disk I/O During Scrolling / 消除滚动期间的主线程磁盘读取**：Removed synchronous full-file Plist/UTF-8 reads from `FileRow.onAppear`, replacing them with on-demand `128 B` / `4 KB` header prefix checks only when opening or long-pressing an item.\n   - **Progressive Infinite-Scroll Mounting & `O(1)` Multi-Select / 大目录按需分批挂载与 `O(1)` 多选**：Precomputed canonical item `id` and formatted byte strings, added seamless progressive `400`-item page mounting for massive directories (while keeping search and **Select All** scoped to the full directory), and reduced multi-select toggling and selection counts to `O(1)`.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.10_Bilingual.ipa` (`7,106,333` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c`",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "size": 7106333,
+          "sha256": "18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.10",
+      "versionDate": "2026-12-15T08:44:23Z",
+      "versionDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75))*\n   - **Cancellable Fast Enumeration & Instant Back Navigation / 单次 `lstat` 极速扫描与中途秒退**：Replaced per-file `DateFormatter` allocations and main-thread sorting with cancellable POSIX `opendir`/`readdir` + `lstat` scanning and off-main-thread sorting/filtering — tapping **Back** mid-load cancels immediately without freezing UI navigation.\n   - **Zero File-Body Disk I/O During Scrolling / 消除滚动期间的主线程磁盘读取**：Removed synchronous full-file Plist/UTF-8 reads from `FileRow.onAppear`, replacing them with on-demand `128 B` / `4 KB` header prefix checks only when opening or long-pressing an item.\n   - **Progressive Infinite-Scroll Mounting & `O(1)` Multi-Select / 大目录按需分批挂载与 `O(1)` 多选**：Precomputed canonical item `id` and formatted byte strings, added seamless progressive `400`-item page mounting for massive directories (while keeping search and **Select All** scoped to the full directory), and reduced multi-select toggling and selection counts to `O(1)`.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.10_Bilingual.ipa` (`7,106,333` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c`",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+      "size": 7106333
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.0.3",
+          "buildVersion": "155",
+          "date": "2026-12-15T07:51:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+          "size": 22953725,
+          "sha256": "b70bcffdaa9233c67e85f6e77a2933dd5745127e7ee2f9d7bc248335944a8834",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.0.3",
+      "versionDate": "2026-12-15T07:51:54Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+      "size": 22953725,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "ZhihuMinusMinus",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "localizedDescription": "轻量、纯净的第三方知乎客户端，基于 React Native (Expo) 构建，无广告，支持多账号切换、游客模式与深色模式。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huamurui-zhihu-minus-minus.png",
+      "versions": [
+        {
+          "version": "0.10.2",
+          "buildVersion": "1",
+          "date": "2026-12-15T06:32:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+          "size": 14945592,
+          "sha256": "a9181e80bddff3a8f0cd2ac384ef25e6e8e2634fab6a86416fc075881f4cf777",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "0.10.2",
+      "versionDate": "2026-12-15T06:32:09Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+      "size": 14945592,
+      "subtitle": "纯净的第三方知乎客户端"
+    },
+    {
+      "name": "AniCh",
+      "bundleIdentifier": "app.anich",
+      "developerName": "Sle2p",
+      "localizedDescription": "支持超分辨率的在线动漫弹幕播放器，多平台、多番剧源，提供倍速播放、追番管理、弹幕过滤与离线缓存。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/sle2p-anich.png",
+      "versions": [
+        {
+          "version": "1.5.30",
+          "buildVersion": "1",
+          "date": "2026-12-15T04:23:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
+          "size": 25307024,
+          "sha256": "79a0654443c8bdb6459e2c35e13fadc2e1c180e312f6d4bf508e7437cd6eb7a4",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.5.30",
+      "versionDate": "2026-12-15T04:23:25Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
+      "size": 25307024,
+      "subtitle": "支持超分辨率的在线动漫弹幕播放器"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "localizedDescription": "把 iPhone 与你的电脑合为一台工作台——共享屏幕、文件、剪贴板、通知与摄像头，一套鼠标键盘通用，支持 Wi-Fi、USB 与蓝牙连接。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/inukaasith-twindesk.png",
+      "versions": [
+        {
+          "version": "3.3.5",
+          "buildVersion": "132",
+          "date": "2026-12-15T04:14:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "size": 4517062,
+          "sha256": "7d65403c7529bd1ceac6c7db5d92696d9a0351109ba390cf3066b37b5f615abb",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "3.3.5",
+      "versionDate": "2026-12-15T04:14:39Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+      "size": 4517062,
+      "subtitle": "把 iPhone 与你的电脑合为一台工作台"
+    },
+    {
+      "name": "JoyComic",
+      "bundleIdentifier": "com.example.joycomic",
+      "developerName": "xiaoqi419",
+      "localizedDescription": "哔咔 & 禁漫双源 iOS 漫画阅读器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xiaoqi419-joycomic.png",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "50",
+          "date": "2026-12-15T03:20:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.1/joycomic-unsigned.ipa",
+          "size": 30564312,
+          "sha256": "d825b1183aef1a6d7b179c1226d4cc0041e3f76525d85389965a37b8cfa88593",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.0.1",
+      "versionDate": "2026-12-15T03:20:25Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.1/joycomic-unsigned.ipa",
+      "size": 30564312,
+      "subtitle": "哔咔 & 禁漫双源 iOS 漫画阅读器"
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "localizedDescription": "一键静音系统通话录音提示音，自动备份并可恢复。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-airbeep.png",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildVersion": "27",
+          "date": "2026-12-15T01:37:36Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "size": 255858,
+          "sha256": "ab8a05deeabc2eed132055608f3a54a0a43f1e1615df68d15aac7c5a58e4bed8",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.0.8",
+      "versionDate": "2026-12-15T01:37:36Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+      "size": 255858,
+      "subtitle": "一键静音系统通话录音提示音"
+    },
+    {
       "name": "音多",
       "bundleIdentifier": "me.rrmm.yinduo",
       "developerName": "OneDuo",
@@ -32,131 +442,6 @@
       "versionDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
       "downloadURL": "https://dl.oneduo.app/yinduo/v2.2/YinDuo-2.2-unsigned.ipa",
       "size": 67620373
-    },
-    {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
-      "versions": [
-        {
-          "version": "2.2",
-          "buildVersion": "986",
-          "date": "2026-12-14T22:20:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
-          "size": 23431682,
-          "sha256": "57b94a9106525243a0a06396c7f72d0c7aab8d1ac3981a9c35832d4d026fb9be",
-          "minOSVersion": "26.1"
-        }
-      ],
-      "version": "2.2",
-      "versionDate": "2026-12-14T22:20:41Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
-      "size": 23431682,
-      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.0.2",
-          "buildVersion": "154",
-          "date": "2026-12-14T19:19:16Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
-          "size": 22953125,
-          "sha256": "c94c78663208c7db0dcad6786b90682fc8d2405c343b33f548452e34c01f25ab",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.0.2",
-      "versionDate": "2026-12-14T19:19:16Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
-      "size": 22953125,
-      "subtitle": "开源第三方抖音客户端"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.1.7",
-          "buildVersion": "1",
-          "date": "2026-12-14T18:51:24Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
-          "size": 74997979,
-          "sha256": "af185ed11739856f30f42c148f2e2cb2d4e9d6edce7c94435a5c485063062bfc",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.1.7",
-      "versionDate": "2026-12-14T18:51:24Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
-      "size": 74997979,
-      "subtitle": "开源侧载工具"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
-      "versions": [
-        {
-          "version": "1.0.32",
-          "buildVersion": "33",
-          "date": "2026-12-14T18:45:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
-          "size": 62514322,
-          "sha256": "22d1b766477cbb857c961ab523223a74b4d985df116489ab9557a6b42f2eab31",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.0.32",
-      "versionDate": "2026-12-14T18:45:46Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
-      "size": 62514322,
-      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
-    },
-    {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "localizedDescription": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI / UIKit 原生编写，支持 mpv / AVPlayer 双内核、弹幕与离线缓存。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/liuliuya2333-lilite.png",
-      "versions": [
-        {
-          "version": "1.0.78",
-          "buildVersion": "103",
-          "date": "2026-12-14T16:46:20Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-          "size": 39962599,
-          "sha256": "c38b579cee7744d8658c3bcc9c1eb2913f26252dc3109616e5bd3932451b0106",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "1.0.78",
-      "versionDate": "2026-12-14T16:46:20Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-      "size": 39962599,
-      "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
       "name": "WQ Files",
@@ -207,31 +492,6 @@
       "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
       "size": 240217760,
       "subtitle": "在 iPhone 和 iPad 上运行"
-    },
-    {
-      "name": "AirBeep",
-      "bundleIdentifier": "com.linkpass888.airbeep",
-      "developerName": "LinkPass888",
-      "localizedDescription": "一键静音系统通话录音提示音，自动备份并可恢复。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-airbeep.png",
-      "versions": [
-        {
-          "version": "3.0.7",
-          "buildVersion": "26",
-          "date": "2026-12-14T07:24:35Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
-          "size": 256987,
-          "sha256": "d5845be656c55a4b283a049c9d84f690ca3f27c0b7259d68d675a2e4e7dc619e",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.0.7",
-      "versionDate": "2026-12-14T07:24:35Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
-      "size": 256987,
-      "subtitle": "一键静音系统通话录音提示音"
     },
     {
       "name": "WQGuard",
@@ -459,31 +719,6 @@
       "size": 534724
     },
     {
-      "name": "PortQuarry",
-      "bundleIdentifier": "dev.portquarry.ios",
-      "developerName": "atomsprout",
-      "localizedDescription": "用 ARMv7 解释器在现代 iPhone / iPad 上运行原版 iOS 6，无需 JIT。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
-      "versions": [
-        {
-          "version": "0.6.8",
-          "buildVersion": "79",
-          "date": "2026-12-13T17:37:48Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.6.8/PortQuarry-0.6.8-iOS-arm64-unsigned.ipa",
-          "size": 3404349,
-          "sha256": "6a1627fa0c362e5f38efcd746e233fa44f0e2f1827930934beb0ba9bcf43ce10",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.6.8",
-      "versionDate": "2026-12-13T17:37:48Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.6.8/PortQuarry-0.6.8-iOS-arm64-unsigned.ipa",
-      "size": 3404349,
-      "subtitle": "用 ARMv7 解释器在现代 iPhone /"
-    },
-    {
       "name": "Open Screen Sharing",
       "bundleIdentifier": "io.nekohasekai.screensharing",
       "developerName": "nekohasekai",
@@ -559,31 +794,6 @@
       "subtitle": "开源工具"
     },
     {
-      "name": "Reynard Browser",
-      "bundleIdentifier": "com.minh-ton.Reynard",
-      "developerName": "minh-ton",
-      "localizedDescription": "实验性 Gecko 内核 iOS 浏览器，不走 WebKit。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/minh-ton-reynard-browser.png",
-      "versions": [
-        {
-          "version": "0.25.0",
-          "buildVersion": "1b0bde3",
-          "date": "2026-12-13T09:56:25Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
-          "size": 111195074,
-          "sha256": "8a675b68e54724994cce0882ce72bddc6d5d8b90f69d4adb88fbe8aa411e573a",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "version": "0.25.0",
-      "versionDate": "2026-12-13T09:56:25Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
-      "size": 111195074,
-      "subtitle": "实验性 Gecko 内核 iOS 浏览器"
-    },
-    {
       "name": "NusaNX",
       "bundleIdentifier": "com.nusanx.studio",
       "developerName": "optimalabsistem",
@@ -607,31 +817,6 @@
       "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
       "size": 12293158,
       "subtitle": "在设备上把 Switch 游戏容器转换为原生"
-    },
-    {
-      "name": "VortX",
-      "bundleIdentifier": "com.stremiox.app.native",
-      "developerName": "VortXTV",
-      "localizedDescription": "GPL-3.0 开源原生 Stremio 客户端，基于 stremio-core 与 libmpv。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vortxtv-vortx.png",
-      "versions": [
-        {
-          "version": "0.5.8",
-          "buildVersion": "303",
-          "date": "2026-12-12T18:52:54Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-iOS-v0.5.8-beta.1-ci.ipa",
-          "size": 70918227,
-          "sha256": "6ada42a24c65b32bafdd1cc41208d431bb3e0a565a21c6b1de6015f3e6cfb497",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.5.8",
-      "versionDate": "2026-12-12T18:52:54Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-iOS-v0.5.8-beta.1-ci.ipa",
-      "size": 70918227,
-      "subtitle": "GPL-3.0 开源原生 Stremio 客户端"
     },
     {
       "name": "Camlo",
@@ -669,41 +854,6 @@
       "versionDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n- **Unified In-Bundle `Light / Dark` State Trees** *(Special thanks to [@skyblue-girl](https://github.com/skyblue-girl) in [#10](https://github.com/Kianuni/Camlo/issues/10) for the on-device investigation and reference patch)*: Because `PosterBoard / CollectionsPoster` drives appearance inside a single `.ca` set rather than swapping to a separate `7401` bundle on the Lock Screen, `LayeredAnimation` Day and Night layer trees are now compiled together inside `7400.WWDC_2022_*` using native `<Stage> Light` / `<Stage> Dark` states (automatically zeroing hidden `CAEmitterLayer` `birthRate` to save battery).\n- **Clean Mutual Exclusion with 3D Gyroscope (`ParameterizedCA`)**: Since `ParameterizedCA` `<wallpaperPropertyGroups>` only interpolates `v_sleep` / `v_lock` / `v_home` without an appearance axis, Studio now cleanly toggles between Day/Night (`LayeredAnimation`) and 3D Gyro (`ParameterizedCA`) with inline guidance and drops unused duplicate dark `.ca` bundles.\n- **Studio Swap Fix & 120Hz Stage / X-Ray Upgrade**: Swapping Lock and Unlock media in Slide-to-Morph Studio now swaps paired Night images and Night cutouts in lockstep; `LiveCAPreviewView` animates `Light ↔ Dark` states seamlessly in-memory at 120Hz, and X-Ray reports `Light` / `Dark` state coverage.\n\n---\n\n### Install & Checksum / 下载安装与校验\n- **SideStore / AltStore / Feather Source / 官方软件源**：`https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json`\n- **IPA Asset / 安装包**：`Camlo_v1.3.5_Bilingual.ipa` (`9,566,762` bytes; preserve `App Group` entitlements when signing for direct on-device apply)\n- **SHA-256**：`69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d`\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
       "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
       "size": 9566762
-    },
-    {
-      "name": "Erosion-CN",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语）",
-      "localizedDescription": "Erosion-CN 是面向 iOS / iPadOS 27.0–27.2.1 & 27.3 beta 1（及 26.x 部分功能）的中英双语系统配置与 MobileGestalt 研究工具箱（防白苹果安全加固版）。\n\n• 原位覆盖写入（pwrite + F_FULLFSYNC）与写后全量读回校验，杜绝重启反弹与 0 字节白苹果\n• 无损 CoreFoundation 类型直通，根治相机取景黑屏\n• 运行时动态解析 libMobileGestalt.dylib 槽位 + 双金库 SHA-256 备份一键恢复原厂\n• 支持国行 Apple 智能解锁、海外 eSIM 与 FaceTime 音频开启、应用存档备份、缓存清理与电池/崩溃诊断\n\n⚠️ 签名要求：安装时请务必保留 App Group 权限（SideStore / AltStore / Feather 默认支持）。\n\nBilingual (English + Simplified Chinese) bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
-      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "tintColor": "#CF7D46",
-      "category": "utilities",
-      "screenshots": [],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      },
-      "buildVersion": "34",
-      "versions": [
-        {
-          "version": "1.0.9",
-          "buildVersion": "34",
-          "date": "2026-12-12T13:21:44Z",
-          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "size": 7088180,
-          "sha256": "0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "1.0.9",
-      "versionDate": "2026-12-12T13:21:44Z",
-      "versionDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-      "size": 7088180
     },
     {
       "name": "AniBaka",
@@ -1126,6 +1276,31 @@
       "subtitle": "虚拟配件定位模拟器 — 在 iPhone 上模拟"
     },
     {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑；需 iOS 27+（低版本需配对文件），配合 WireGuard Loopback 使用。作者提醒仅从官方渠道安装、勿用来源不明的副本。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/frizzlem-sideinstaller.png",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-10T11:15:15Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "size": 12088921,
+          "sha256": "0f684287ff18635673c1df88bc355944ca88edf0ed62703b099b386f402b24bf",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+      "size": 12088921,
+      "subtitle": "在 iPhone 上直接安装 SideStore 与"
+    },
+    {
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
@@ -1149,31 +1324,6 @@
       "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
       "size": 1725248,
       "subtitle": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导"
-    },
-    {
-      "name": "RyukSign",
-      "bundleIdentifier": "ryuk2.anoxclan.com",
-      "developerName": "faroukbmiled",
-      "localizedDescription": "iOS 端本地应用签名与安装工具 — Feather 分支，附带插件管理器、WebDAV 文件传输与后台下载。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/faroukbmiled-ryuksign.png",
-      "versions": [
-        {
-          "version": "4.4.0",
-          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
-          "date": "2026-12-10T08:58:18Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
-          "size": 22580668,
-          "sha256": "779d10a568f2bd7e523dc0ac3d10d192143595563dda9697f62aa734d5116a43",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "4.4.0",
-      "versionDate": "2026-12-10T08:58:18Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
-      "size": 22580668,
-      "subtitle": "iOS 端本地应用签名与安装工具 — Feather 分"
     },
     {
       "name": "StikDebug",
@@ -1249,31 +1399,6 @@
       "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
       "size": 20422762,
       "subtitle": "开源 PSP 模拟器"
-    },
-    {
-      "name": "JoyComic",
-      "bundleIdentifier": "com.example.joycomic",
-      "developerName": "xiaoqi419",
-      "localizedDescription": "哔咔 & 禁漫双源 iOS 漫画阅读器。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xiaoqi419-joycomic.png",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "buildVersion": "50",
-          "date": "2026-12-09T07:52:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.0/joycomic-unsigned.ipa",
-          "size": 30549263,
-          "sha256": "7d999323cb3cbf475b3e2af6e42f3840d75aad87a3985fc1b8e5d82e0e9bcd58",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.0.0",
-      "versionDate": "2026-12-09T07:52:46Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.0/joycomic-unsigned.ipa",
-      "size": 30549263,
-      "subtitle": "哔咔 & 禁漫双源 iOS 漫画阅读器"
     },
     {
       "name": "Feather",
@@ -1399,31 +1524,6 @@
       "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
       "size": 1544522042,
       "subtitle": "大富翁4 高清重制版"
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "InukaAsith",
-      "localizedDescription": "把 iPhone 与你的电脑合为一台工作台——共享屏幕、文件、剪贴板、通知与摄像头，一套鼠标键盘通用，支持 Wi-Fi、USB 与蓝牙连接。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/inukaasith-twindesk.png",
-      "versions": [
-        {
-          "version": "3.3.4",
-          "buildVersion": "126",
-          "date": "2026-12-08T04:06:06Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-          "size": 4414945,
-          "sha256": "d4b8a57fee322e5779111659b151abef48e7c64006e1702b3acba42a834574bd",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "3.3.4",
-      "versionDate": "2026-12-08T04:06:06Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-      "size": 4414945,
-      "subtitle": "把 iPhone 与你的电脑合为一台工作台"
     },
     {
       "name": "Spotube",
@@ -1649,31 +1749,6 @@
       "downloadURL": "https://github.com/yaog6700-bit/Xxx/releases/download/1.1.1/Xxx.ipa",
       "size": 21289921,
       "subtitle": "基于 Feather 的本机签名商店"
-    },
-    {
-      "name": "AniCh",
-      "bundleIdentifier": "app.anich",
-      "developerName": "Sle2p",
-      "localizedDescription": "支持超分辨率的在线动漫弹幕播放器，多平台、多番剧源，提供倍速播放、追番管理、弹幕过滤与离线缓存。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/sle2p-anich.png",
-      "versions": [
-        {
-          "version": "1.5.29",
-          "buildVersion": "1",
-          "date": "2026-12-03T00:07:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
-          "size": 41583725,
-          "sha256": "6c2dfc4752673425a5ffafaf7215a41c919707bf7c38053545e7e92086407627",
-          "minOSVersion": "12.0"
-        }
-      ],
-      "version": "1.5.29",
-      "versionDate": "2026-12-03T00:07:41Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
-      "size": 41583725,
-      "subtitle": "支持超分辨率的在线动漫弹幕播放器"
     },
     {
       "name": "CatLoc",
@@ -2000,31 +2075,6 @@
       "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.3.5-build-12326/xenios_ios_iphone_ipad.ipa",
       "size": 41096850,
       "subtitle": "Xenia 的 Apple 向分支"
-    },
-    {
-      "name": "ZhihuMinusMinus",
-      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-      "developerName": "huamurui",
-      "localizedDescription": "轻量、纯净的第三方知乎客户端，基于 React Native (Expo) 构建，无广告，支持多账号切换、游客模式与深色模式。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huamurui-zhihu-minus-minus.png",
-      "versions": [
-        {
-          "version": "0.10.1",
-          "buildVersion": "1",
-          "date": "2026-11-25T07:00:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "size": 14916202,
-          "sha256": "a5f8a78eeb5a4ebef918a96f39c6dfabd6236579a42fd3b5949a9673e9928669",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "version": "0.10.1",
-      "versionDate": "2026-11-25T07:00:41Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-      "size": 14916202,
-      "subtitle": "纯净的第三方知乎客户端"
     },
     {
       "name": "LightNovelShelf",
@@ -2725,31 +2775,6 @@
       "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
       "size": 413322913,
       "subtitle": "在未越狱 iPhone 上原生运行 64 位和 32 位"
-    },
-    {
-      "name": "ManicEMU",
-      "bundleIdentifier": "com.aoshuang.manicemu",
-      "developerName": "Manic-EMU",
-      "localizedDescription": "一体化复古游戏模拟器，界面清爽，支持多个经典主机平台、手柄与存档管理。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/manic-emu-manicemu.png",
-      "versions": [
-        {
-          "version": "2.0.2",
-          "buildVersion": "5",
-          "date": "2026-11-02T08:03:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-          "size": 293317769,
-          "sha256": "fa3d1a272298b02de44eeec182ea5c2bb1f9800b65b3239a4f2ee1ea4f0d99a7",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.0.2",
-      "versionDate": "2026-11-02T08:03:58Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-      "size": 293317769,
-      "subtitle": "一体化复古游戏模拟器"
     },
     {
       "name": "TDrive",
