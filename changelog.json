@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-12-17",
+    "syncedAt": "2026-12-17T09:31:24+08:00",
+    "appsTotal": 147,
+    "updated": [
+      {
+        "name": "AniCh",
+        "from": "1.5.30",
+        "to": "1.5.31"
+      },
+      {
+        "name": "CarCanvas",
+        "from": "3.0.2",
+        "to": "3.0.3"
+      },
+      {
+        "name": "WCLab",
+        "from": "2.0.3",
+        "to": "2.0.5"
+      },
+      {
+        "name": "ZhihuMinusMinus",
+        "from": "0.10.2",
+        "to": "0.10.3"
+      },
+      {
+        "name": "Erosion-CN",
+        "from": "1.0.10",
+        "to": "1.0.11"
+      },
+      {
+        "name": "Kazumi-Swift",
+        "from": "3.1.10",
+        "to": "3.2.0"
+      },
+      {
+        "name": "LiLite",
+        "from": "1.0.79",
+        "to": "1.0.80"
+      },
+      {
+        "name": "i短剧",
+        "from": "1.0.34",
+        "to": "1.0.36"
+      },
+      {
+        "name": "Mori",
+        "from": "4.8.0",
+        "to": "4.9.0"
+      },
+      {
+        "name": "红果独立版",
+        "from": "0.2.2-beta.2",
+        "to": "0.2.2"
+      },
+      {
+        "name": "APP",
+        "from": "3.1.9",
+        "to": "3.2.0"
+      },
+      {
+        "name": "cilicili",
+        "from": "2.2.1",
+        "to": "2.2.2"
+      },
+      {
+        "name": "StikDebug",
+        "from": "3.3.0",
+        "to": "3.4.0"
+      },
+      {
+        "name": "BCD",
+        "from": "0.1.1012",
+        "to": "0.1.1014"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.72",
+        "to": "0.9.73"
+      },
+      {
+        "name": "iBuilder",
+        "from": "0.2.2",
+        "to": "0.2.4"
+      },
+      {
+        "name": "DouDuo",
+        "from": "3.0.3",
+        "to": "3.0.4"
+      },
+      {
+        "name": "iRAM+",
+        "from": "1.3.1",
+        "to": "1.3.2"
+      },
+      {
+        "name": "PPSSPP",
+        "from": "20000.0.0",
+        "to": "20000.1.0"
+      },
+      {
+        "name": "Ghost Remote",
+        "from": "1.7.0",
+        "to": "1.7.3"
+      }
+    ],
+    "failed": [
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "红果独立版由 0.2.2-beta.2 更新为正式版 0.2.2；BiliSponsorBlock 最新 v2.1.0 无 IPA，未收录。无 open issue。"
+  },
+  {
     "date": "2026-12-16",
     "syncedAt": "2026-12-16T09:37:37+08:00",
     "appsTotal": 147,
