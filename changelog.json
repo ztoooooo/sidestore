@@ -1,6 +1,28 @@
 [
  {
   "date": "2026-12-18",
+  "syncedAt": "2026-12-18T11:06:54+08:00",
+  "appsTotal": 150,
+  "updated": [
+   {
+    "name": "GlassForSlabs",
+    "from": null,
+    "to": "2.1"
+   },
+   {
+    "name": "Placard",
+    "from": null,
+    "to": "2.1.0"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "新增 GlassForSlabs（直板也要玻璃）与 Placard"
+ },
+ {
+  "date": "2026-12-18",
   "syncedAt": "2026-12-18T09:42:00+08:00",
   "appsTotal": 148,
   "updated": [
