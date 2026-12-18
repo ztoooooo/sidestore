@@ -10,6 +10,56 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "Mornye",
+      "bundleIdentifier": "com.zarz.mornye",
+      "developerName": "mornyeapp",
+      "localizedDescription": "Flutter + Rust 音乐应用，支持高解析播放、逐字歌词、下载扩展，以及 SMB / WebDAV / Subsonic 串流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mornyeapp-mornye.png",
+      "versions": [
+        {
+          "version": "5.5.5",
+          "buildVersion": "183",
+          "date": "2026-12-18T19:04:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+          "size": 39977719,
+          "sha256": "072b56eefc77750d49b360f00c081ff557fc119ddfc89824227782e697f3219d",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "5.5.5",
+      "versionDate": "2026-12-18T19:04:29Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+      "size": 39977719,
+      "subtitle": "Flutter + Rust 音乐应用"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
+      "versions": [
+        {
+          "version": "0.9.75",
+          "buildVersion": "141",
+          "date": "2026-12-18T17:00:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+          "size": 4056626,
+          "sha256": "8046962eaa844c6ebf930c0c147364bff81204a03ab9c153ca024e3c6a551f4b",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.9.75",
+      "versionDate": "2026-12-18T17:00:09Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+      "size": 4056626,
+      "subtitle": "iOS 26/27 文件管理器（worse_query）"
+    },
+    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -17,22 +67,296 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
       "versions": [
         {
-          "version": "3.2.2",
+          "version": "3.2.3",
           "buildVersion": "1",
-          "date": "2026-12-18T00:47:00Z",
+          "date": "2026-12-18T14:55:37Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
-          "size": 75436904,
-          "sha256": "047d5afb9218813161bfb27f07edf1e696f3e7a4ec3fa2df4ff1941defdd05eb",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
+          "size": 75418082,
+          "sha256": "2e645bf8305f54e9c03bf2a4b12cc79e28a4e27a9acad29d66fa0dabbf7d53ad",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "3.2.2",
-      "versionDate": "2026-12-18T00:47:00Z",
+      "version": "3.2.3",
+      "versionDate": "2026-12-18T14:55:37Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
-      "size": 75436904,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
+      "size": 75418082,
       "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
+      "versions": [
+        {
+          "version": "2.2.3",
+          "buildVersion": "1040",
+          "date": "2026-12-18T13:23:52Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
+          "size": 25320689,
+          "sha256": "482b62ebe6569c1cba7b6ac7633729d641bce306ae8a77e8f9dbd914ea6cff86",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "version": "2.2.3",
+      "versionDate": "2026-12-18T13:23:52Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
+      "size": 25320689,
+      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
+    },
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "buildVersion": "12502",
+          "date": "2026-12-18T13:12:50Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.1-build-12502/xenios_ios_iphone_ipad.ipa",
+          "size": 46291771,
+          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.4.1",
+      "versionDate": "2026-12-18T13:12:50Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.1-build-12502/xenios_ios_iphone_ipad.ipa",
+      "size": 46291771,
+      "subtitle": "Xenia 的 Apple 向分支"
+    },
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "localizedDescription": "在 iPhone 上把 Switch 游戏构建成原生 iOS 应用——用你自己的游戏转储在手机上完成打包。需要 A14 或更新芯片、iOS 26。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "202612181150",
+          "date": "2026-12-18T12:34:56Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
+          "size": 112614912,
+          "sha256": "c2d4105a338a1bc3cdd1d042bd3346a7054ffce13980da4a5690c91e1c89a057",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.2.6",
+      "versionDate": "2026-12-18T12:34:56Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
+      "size": 112614912,
+      "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
+    },
+    {
+      "name": "红果独立版（测试版 v0.2.3-beta.1）",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "",
+      "iconURL": "https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.3-beta.1/distribution/icon.png",
+      "tintColor": "#E8463F",
+      "versions": [
+        {
+          "version": "0.2.3-beta.1",
+          "buildVersion": "44",
+          "date": "2026-12-18T09:05:37Z",
+          "localizedDescription": "测试版 v0.2.3-beta.1，供手动安装验证。\n支持下载选集、管理离线剧集、切换剧季、预约待上线作品和本机上线提醒。\n新增 AirPlay 入口和 DLNA 电视投屏，支持手动添加电视。自动发现需要签名具备组播权限。\n精简竖屏播放控件，增加模糊背景和拉伸填充。首页三个频道分别去重。\n优化账号恢复和联网重试，观看进度同步开关按账号保存。\n未签名 IPA，需使用本人的证书签名后安装。",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.3-beta.1/Hongguo-iOS-0.2.3-beta.1-unsigned.ipa",
+          "size": 4953094,
+          "sha256": "f0f100a9225128295ef25a4f5918b2f90e80196b05890a2592b97a1b30e1e818",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.2.3-beta.1",
+      "versionDate": "2026-12-18T09:05:37Z",
+      "versionDescription": "测试版 v0.2.3-beta.1，供手动安装验证。\n支持下载选集、管理离线剧集、切换剧季、预约待上线作品和本机上线提醒。\n新增 AirPlay 入口和 DLNA 电视投屏，支持手动添加电视。自动发现需要签名具备组播权限。\n精简竖屏播放控件，增加模糊背景和拉伸填充。首页三个频道分别去重。\n优化账号恢复和联网重试，观看进度同步开关按账号保存。\n未签名 IPA，需使用本人的证书签名后安装。",
+      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.3-beta.1/Hongguo-iOS-0.2.3-beta.1-unsigned.ipa",
+      "size": 4953094,
+      "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
+      "subtitle": "红果短剧原生 SwiftUI 客户端"
+    },
+    {
+      "name": "Account Atlas",
+      "bundleIdentifier": "dev.huichen.atlas",
+      "developerName": "Ckxkx",
+      "localizedDescription": "记录邮箱和手机号绑定的各类账号 — 支持卡包视图、关系图与可选的端到端加密同步，数据仅存本地。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/ckxkx-account-atlas.png",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "buildVersion": "1208",
+          "date": "2026-12-18T08:16:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+          "size": 8885860,
+          "sha256": "206259b899f40514cf2fbbf3a0480ee011bdab59bb61be368ace533135cdc0fb",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.0.1",
+      "versionDate": "2026-12-18T08:16:07Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+      "size": 8885860,
+      "subtitle": "记录邮箱和手机号绑定的各类账号 — 支持卡包视图"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.0.5",
+          "buildVersion": "157",
+          "date": "2026-12-18T07:54:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
+          "size": 22991448,
+          "sha256": "99bb78392263fadea3a0c8c339ddb0242d33f1ef03306d389e62bfd60eec2376",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.0.5",
+      "versionDate": "2026-12-18T07:54:37Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
+      "size": 22991448,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "GlassForSlabs",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "localizedDescription": "直板也要玻璃：为直板 iPhone 单独或批量开启微信、QQ、小红书、B 站等应用的液态玻璃效果，支持状态检查与还原；基于 hotd0g，需 iOS 26.0+。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vincentgan260-glassforslabs.png",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "22",
+          "date": "2026-12-18T07:47:44Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
+          "size": 7873312,
+          "sha256": "3b3d5882ab7f750982b0841b618cb6cc9271bf0311f4b745c4a0d3ac4fd5fb37",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.1.1",
+      "versionDate": "2026-12-18T07:47:44Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
+      "size": 7873312,
+      "subtitle": "直板也要玻璃"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
+      "tintColor": "#EE3B45",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-18T06:19:07+00:00",
+          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
+          "size": 11228658
+        }
+      ],
+      "version": "1.3.2",
+      "versionDate": "2026-12-18T06:19:07+00:00",
+      "versionDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
+      "size": 11228658
+    },
+    {
+      "name": "VeneraNext",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/cyrilpeng-venera-next.png",
+      "versions": [
+        {
+          "version": "1.20.2",
+          "buildVersion": "259",
+          "date": "2026-12-18T04:50:27Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa",
+          "size": 22168163,
+          "sha256": "7d2396728ec0fb7b23eeaddc83d69a233d25615456d3beb63cf1446a00731d9e",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.20.2",
+      "versionDate": "2026-12-18T04:50:27Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa",
+      "size": 22168163,
+      "subtitle": "基于 Flutter 的跨平台漫画阅读器"
+    },
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.animeflow",
+      "developerName": "openAnimeFlow",
+      "localizedDescription": "跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率、Bangumi 同步与弹幕。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/openanimeflow-animeflow.png",
+      "versions": [
+        {
+          "version": "2.8.1",
+          "buildVersion": "2.8.1",
+          "date": "2026-12-18T04:09:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+          "size": 40083240,
+          "sha256": "c23e37a5c658deae276a6272668218164d8531849b909aecd0120849fd17adac",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.8.1",
+      "versionDate": "2026-12-18T04:09:18Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+      "size": 40083240,
+      "subtitle": "跨平台动漫视频播放器"
+    },
+    {
+      "name": "VortX",
+      "bundleIdentifier": "com.stremiox.app.native",
+      "developerName": "VortXTV",
+      "localizedDescription": "GPL-3.0 开源原生 Stremio 客户端，基于 stremio-core 与 libmpv。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vortxtv-vortx.png",
+      "versions": [
+        {
+          "version": "0.5.8",
+          "buildVersion": "307",
+          "date": "2026-12-18T00:36:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-iOS-v0.5.8-beta.3-ci.ipa",
+          "size": 79813865,
+          "sha256": "d809385ac4d1905bbfc20f4cc6d9317fffa1d2c11570b2c59e9ef3cd66490091",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.5.8",
+      "versionDate": "2026-12-18T00:36:11Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-iOS-v0.5.8-beta.3-ci.ipa",
+      "size": 79813865,
+      "subtitle": "GPL-3.0 开源原生 Stremio 客户端"
     },
     {
       "name": "BitChord",
@@ -85,29 +409,28 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/twilitrealm-dusklight.png"
     },
     {
-      "name": "GlassForSlabs",
-      "bundleIdentifier": "com.vct.glassforslabs",
-      "developerName": "VincentGan260",
-      "localizedDescription": "直板也要玻璃：为直板 iPhone 单独或批量开启微信、QQ、小红书、B 站等应用的液态玻璃效果，支持状态检查与还原；基于 hotd0g，需 iOS 26.0+。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vincentgan260-glassforslabs.png",
+      "name": "音多",
+      "bundleIdentifier": "me.rrmm.yinduo",
+      "developerName": "OneDuo",
+      "subtitle": "音多 · 音乐本无门户",
+      "localizedDescription": "音多 — 音乐本无门户。多平台音乐聚合播放器，歌词落进鱼池，适配 iPhone Duo 折叠屏与普通 iPhone。安装包为未签名 IPA，需要自行签名安装。",
+      "iconURL": "https://dl.oneduo.app/yinduo/app-icon.png",
+      "tintColor": "#E8553D",
       "versions": [
         {
-          "version": "2.1",
-          "buildVersion": "21",
-          "date": "2026-12-17T17:05:17Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
-          "size": 7861500,
-          "sha256": "19eff49c21c865ad68e1af9270b6aa93e386b5f49aeeccde1c5c66bcea5dbbba",
-          "minOSVersion": "26.0"
+          "version": "2.3",
+          "buildVersion": "346",
+          "date": "2026-12-18",
+          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.3/YinDuo-2.3-unsigned.ipa",
+          "size": 67719796
         }
       ],
-      "version": "2.1",
-      "versionDate": "2026-12-17T17:05:17Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
-      "size": 7861500,
-      "subtitle": "直板也要玻璃"
+      "version": "2.3",
+      "versionDate": "2026-12-18",
+      "versionDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.3/YinDuo-2.3-unsigned.ipa",
+      "size": 67719796
     },
     {
       "name": "Opaline",
@@ -133,104 +456,6 @@
       "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
       "size": 6760457,
       "subtitle": "面向 iOS 12+ 的轻量 YouTube 客户端"
-    },
-    {
-      "name": "XeniOS",
-      "bundleIdentifier": "com.xenios.jp",
-      "developerName": "xenios-jp",
-      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
-      "versions": [
-        {
-          "version": "2.4.0",
-          "buildVersion": "12434",
-          "date": "2026-12-17T12:40:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12434/xenios_ios_iphone_ipad.ipa",
-          "size": 46116535,
-          "sha256": "dbd5c090f014c2d64adf4586d6356a5a9b519961ad3bbda209f47df5d102e833",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.0",
-      "versionDate": "2026-12-17T12:40:14Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12434/xenios_ios_iphone_ipad.ipa",
-      "size": 46116535,
-      "subtitle": "Xenia 的 Apple 向分支"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
-      "versions": [
-        {
-          "version": "0.9.74",
-          "buildVersion": "140",
-          "date": "2026-12-17T12:20:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-          "size": 4032978,
-          "sha256": "91cbc99f016d9cf517da5e872663a5d5619553c913e24e63da6f463cd9bc6ccf",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.9.74",
-      "versionDate": "2026-12-17T12:20:40Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-      "size": 4032978,
-      "subtitle": "iOS 26/27 文件管理器（worse_query）"
-    },
-    {
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
-      "tintColor": "#EE3B45",
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T12:13:42+00:00",
-          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.1/GuoDuo-1.3.1-unsigned.ipa",
-          "size": 11224717
-        }
-      ],
-      "version": "1.3.1",
-      "versionDate": "2026-12-17T12:13:42+00:00",
-      "versionDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.1/GuoDuo-1.3.1-unsigned.ipa",
-      "size": 11224717
-    },
-    {
-      "name": "iBuilder",
-      "bundleIdentifier": "dev.ibuilder.app",
-      "developerName": "Absenti",
-      "localizedDescription": "在 iPhone 上把 Switch 游戏构建成原生 iOS 应用——用你自己的游戏转储在手机上完成打包。需要 A14 或更新芯片、iOS 26。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
-      "versions": [
-        {
-          "version": "0.2.5",
-          "buildVersion": "202612171115",
-          "date": "2026-12-17T11:46:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.5/iBuilder-0.2.5.ipa",
-          "size": 112600837,
-          "sha256": "8ab133a155b3852aa31a59f663a15965028da1c5c7fcfc2b776f4dce12f8f367",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.2.5",
-      "versionDate": "2026-12-17T11:46:52Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.5/iBuilder-0.2.5.ipa",
-      "size": 112600837,
-      "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
     },
     {
       "name": "PortQuarry",
@@ -281,31 +506,6 @@
       "downloadURL": "https://github.com/LinkPass888/placard/releases/download/v2.1.0/placard-v2.1.0-unsigned.ipa",
       "size": 4168095,
       "subtitle": "PosterBoard 壁纸工具"
-    },
-    {
-      "name": "VeneraNext",
-      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
-      "developerName": "CyrilPeng",
-      "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/cyrilpeng-venera-next.png",
-      "versions": [
-        {
-          "version": "1.20.1",
-          "buildVersion": "258",
-          "date": "2026-12-17T07:20:16Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.1/VeneraNext-ios-1.20.1+258.ipa",
-          "size": 22140462,
-          "sha256": "0c439a8d6234bc807bc38538eb1a5520ca16c16c5ebb585bfecf13d04fa62333",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "version": "1.20.1",
-      "versionDate": "2026-12-17T07:20:16Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.1/VeneraNext-ios-1.20.1+258.ipa",
-      "size": 22140462,
-      "subtitle": "基于 Flutter 的跨平台漫画阅读器"
     },
     {
       "name": "MoviePilot",
@@ -431,57 +631,6 @@
       "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
       "size": 7457780,
       "subtitle": "在另一台 iGhostVT 设备上打开终端"
-    },
-    {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
-      "versions": [
-        {
-          "version": "2.2.2",
-          "buildVersion": "1023",
-          "date": "2026-12-16T16:51:21Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
-          "size": 24729521,
-          "sha256": "bd57fff242e6ccbfbdfeaf17c4c42a68b0be59c174cf4068da3db01e7808c825",
-          "minOSVersion": "26.1"
-        }
-      ],
-      "version": "2.2.2",
-      "versionDate": "2026-12-16T16:51:21Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
-      "size": 24729521,
-      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
-    },
-    {
-      "name": "红果独立版",
-      "bundleIdentifier": "com.ooiua.hongguo.ios",
-      "developerName": "",
-      "iconURL": "https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.2/distribution/icon.png",
-      "tintColor": "#E8463F",
-      "versions": [
-        {
-          "version": "0.2.2",
-          "buildVersion": "43",
-          "date": "2026-12-16T15:31:49Z",
-          "localizedDescription": "修复部分剧集无法开始播放、声音偏小以及返回首页后试看进度丢失的问题。\n首页新增「真人剧」，发现页支持左右滑动切换频道。片单新增「概览」和「追更」，可在「我的」查看观看统计。\n支持 0.5× 至 3× 无级调速、画面比例切换、横屏调节亮度和音量，以及边看边读评论。\n优化首页续播、推荐预加载、云端收藏和真人剧预约，支持境外手机号验证码登录。\n未签名 IPA，需使用本人的证书签名后安装。",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
-          "size": 4545893,
-          "sha256": "f2f6452256669cf830c9efafc8aaa4d1b26b719da561c2f6a98e976a29dad56c",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.2.2",
-      "versionDate": "2026-12-16T15:31:49Z",
-      "versionDescription": "修复部分剧集无法开始播放、声音偏小以及返回首页后试看进度丢失的问题。\n首页新增「真人剧」，发现页支持左右滑动切换频道。片单新增「概览」和「追更」，可在「我的」查看观看统计。\n支持 0.5× 至 3× 无级调速、画面比例切换、横屏调节亮度和音量，以及边看边读评论。\n优化首页续播、推荐预加载、云端收藏和真人剧预约，支持境外手机号验证码登录。\n未签名 IPA，需使用本人的证书签名后安装。",
-      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
-      "size": 4545893,
-      "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
-      "subtitle": "红果短剧原生 SwiftUI 客户端"
     },
     {
       "name": "ZhihuMinusMinus",
@@ -734,31 +883,6 @@
       "subtitle": "支持超分辨率的在线动漫弹幕播放器"
     },
     {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.0.4",
-          "buildVersion": "156",
-          "date": "2026-12-16T05:03:28Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
-          "size": 22993980,
-          "sha256": "0bdc2bcd6bbe5640d99b14a583b05b47475579d022a3850d87ee8ec71d9c43cc",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.0.4",
-      "versionDate": "2026-12-16T05:03:28Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
-      "size": 22993980,
-      "subtitle": "开源第三方抖音客户端"
-    },
-    {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -894,31 +1018,6 @@
       "subtitle": "实验性 Gecko 内核 iOS 浏览器"
     },
     {
-      "name": "VortX",
-      "bundleIdentifier": "com.stremiox.app.native",
-      "developerName": "VortXTV",
-      "localizedDescription": "GPL-3.0 开源原生 Stremio 客户端，基于 stremio-core 与 libmpv。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vortxtv-vortx.png",
-      "versions": [
-        {
-          "version": "0.5.8",
-          "buildVersion": "306",
-          "date": "2026-12-15T09:37:20Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-iOS-v0.5.8-beta.2-ci.ipa",
-          "size": 76425520,
-          "sha256": "b74b2a4ab0fa80f758f6a897dea4229a044903403cac270ed3d67847f1771cc1",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.5.8",
-      "versionDate": "2026-12-15T09:37:20Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-iOS-v0.5.8-beta.2-ci.ipa",
-      "size": 76425520,
-      "subtitle": "GPL-3.0 开源原生 Stremio 客户端"
-    },
-    {
       "name": "TwinDesk",
       "bundleIdentifier": "com.twindesk.ios",
       "developerName": "InukaAsith",
@@ -992,30 +1091,6 @@
       "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
       "size": 255858,
       "subtitle": "一键静音系统通话录音提示音"
-    },
-    {
-      "name": "音多",
-      "bundleIdentifier": "me.rrmm.yinduo",
-      "developerName": "OneDuo",
-      "subtitle": "音多 · 音乐本无门户",
-      "localizedDescription": "音多 — 音乐本无门户。多平台音乐聚合播放器，歌词落进鱼池，适配 iPhone Duo 折叠屏与普通 iPhone。安装包为未签名 IPA，需要自行签名安装。",
-      "iconURL": "https://dl.oneduo.app/yinduo/app-icon.png",
-      "tintColor": "#E8553D",
-      "versions": [
-        {
-          "version": "2.2",
-          "buildVersion": "338",
-          "date": "2026-12-15",
-          "localizedDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v2.2/YinDuo-2.2-unsigned.ipa",
-          "size": 67620373
-        }
-      ],
-      "version": "2.2",
-      "versionDate": "2026-12-15",
-      "versionDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://dl.oneduo.app/yinduo/v2.2/YinDuo-2.2-unsigned.ipa",
-      "size": 67620373
     },
     {
       "name": "WQGuard",
@@ -1526,31 +1601,6 @@
       "size": 8061957
     },
     {
-      "name": "AnimeFlow",
-      "bundleIdentifier": "com.ligg.animeflow",
-      "developerName": "openAnimeFlow",
-      "localizedDescription": "跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率、Bangumi 同步与弹幕。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/openanimeflow-animeflow.png",
-      "versions": [
-        {
-          "version": "2.8.0",
-          "buildVersion": "2.8.0",
-          "date": "2026-12-11T15:18:56Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
-          "size": 40010764,
-          "sha256": "a59ebea6cee17af839d7501738d39bb0027914ace4c7ed8544fa76b9a3941844",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.8.0",
-      "versionDate": "2026-12-11T15:18:56Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
-      "size": 40010764,
-      "subtitle": "跨平台动漫视频播放器"
-    },
-    {
       "name": "iReloc",
       "bundleIdentifier": "com.ireloc.ios",
       "developerName": "copymuse",
@@ -1826,31 +1876,6 @@
       "subtitle": "还是熟悉的味道"
     },
     {
-      "name": "Account Atlas",
-      "bundleIdentifier": "dev.huichen.atlas",
-      "developerName": "Ckxkx",
-      "localizedDescription": "记录邮箱和手机号绑定的各类账号 — 支持卡包视图、关系图与可选的端到端加密同步，数据仅存本地。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/ckxkx-account-atlas.png",
-      "versions": [
-        {
-          "version": "2.9",
-          "buildVersion": "1194",
-          "date": "2026-12-07T08:20:35Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
-          "size": 4960117,
-          "sha256": "cdd368ddadf59930ff5fb302057bdd4917f66c1d087ce0982a4d9a27a3208d56",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "2.9",
-      "versionDate": "2026-12-07T08:20:35Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
-      "size": 4960117,
-      "subtitle": "记录邮箱和手机号绑定的各类账号 — 支持卡包视图"
-    },
-    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -1874,31 +1899,6 @@
       "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
       "size": 3381818,
       "subtitle": "基于私有 API 的 iPhone 电池与充电监测"
-    },
-    {
-      "name": "Mornye",
-      "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "mornyeapp",
-      "localizedDescription": "Flutter + Rust 音乐应用，支持高解析播放、逐字歌词、下载扩展，以及 SMB / WebDAV / Subsonic 串流。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mornyeapp-mornye.png",
-      "versions": [
-        {
-          "version": "5.5.1",
-          "buildVersion": "182",
-          "date": "2026-12-05T19:55:03Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
-          "size": 36222344,
-          "sha256": "88fa7b9e0444eaa576c76e1a86344890874ea62b937bb4742aa19a4830d4308b",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "5.5.1",
-      "versionDate": "2026-12-05T19:55:03Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
-      "size": 36222344,
-      "subtitle": "Flutter + Rust 音乐应用"
     },
     {
       "name": "MoviePilotLite",
@@ -2074,6 +2074,31 @@
       "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
       "size": 15039389,
       "subtitle": "免费开源的 iOS 漫画阅读器"
+    },
+    {
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "developerName": "taijiu",
+      "localizedDescription": "iOS 配件级虚拟定位工具（iAP2 / MFi-v3 / NMEA），经本地回环模拟配件下发位置，无需电脑。官方仓库 Reukix/Reloc 未提供 IPA，安装包来自社区 fork taijiu/Reloc。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/taijiu-reloc.png",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "8",
+          "date": "2026-11-30T16:23:52Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/taijiu/Reloc/releases/download/v1.0.7/Reloc-1.0.7.ipa",
+          "size": 4749498,
+          "sha256": "8282897c8a3053e326fb21c1cf577fd6463b49a71abd6b1bea8676b38f2aa775",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.7",
+      "versionDate": "2026-11-30T16:23:52Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/taijiu/Reloc/releases/download/v1.0.7/Reloc-1.0.7.ipa",
+      "size": 4749498,
+      "subtitle": "iOS 配件级虚拟定位工具（iAP2 /"
     },
     {
       "name": "HermesEnabler",
