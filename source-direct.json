@@ -85,6 +85,31 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/twilitrealm-dusklight.png"
     },
     {
+      "name": "GlassForSlabs",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "localizedDescription": "直板也要玻璃：为直板 iPhone 单独或批量开启微信、QQ、小红书、B 站等应用的液态玻璃效果，支持状态检查与还原；基于 hotd0g，需 iOS 26.0+。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vincentgan260-glassforslabs.png",
+      "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "21",
+          "date": "2026-12-17T17:05:17Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
+          "size": 7861500,
+          "sha256": "19eff49c21c865ad68e1af9270b6aa93e386b5f49aeeccde1c5c66bcea5dbbba",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.1",
+      "versionDate": "2026-12-17T17:05:17Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
+      "size": 7861500,
+      "subtitle": "直板也要玻璃"
+    },
+    {
       "name": "Opaline",
       "bundleIdentifier": "com.verback.YTLite",
       "developerName": "verback2308",
@@ -231,6 +256,31 @@
       "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.7.1/PortQuarry-0.7.1-iOS-arm64-unsigned.ipa",
       "size": 3417674,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
+    },
+    {
+      "name": "Placard",
+      "bundleIdentifier": "me.ssus.placard",
+      "developerName": "LinkPass888",
+      "localizedDescription": "PosterBoard 壁纸工具：浏览社区壁纸、导入 .tendies 包、用视频制作动态壁纸并管理已装壁纸；默认 hotd0g（iOS 15.0–27.3），可切换 worse_query，需 iOS 18+，简体中文界面。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-placard.png",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-17T08:21:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/LinkPass888/placard/releases/download/v2.1.0/placard-v2.1.0-unsigned.ipa",
+          "size": 4168095,
+          "sha256": "645da0cf0826f9019d4834ae63eb86723d8d9d282ad3f9ae090c38c834b23583",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "2.1.0",
+      "versionDate": "2026-12-17T08:21:38Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/LinkPass888/placard/releases/download/v2.1.0/placard-v2.1.0-unsigned.ipa",
+      "size": 4168095,
+      "subtitle": "PosterBoard 壁纸工具"
     },
     {
       "name": "VeneraNext",
