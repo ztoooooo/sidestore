@@ -1,5 +1,71 @@
 [
   {
+    "date": "2026-12-18",
+    "syncedAt": "2026-12-18T09:12:44+08:00",
+    "appsTotal": 147,
+    "updated": [
+      {
+        "name": "VeneraNext",
+        "from": "1.20.0",
+        "to": "1.20.1"
+      },
+      {
+        "name": "MoviePilot",
+        "from": "2.1.3",
+        "to": "2.1.4"
+      },
+      {
+        "name": "BitChord",
+        "from": "1.0.2",
+        "to": "1.3"
+      },
+      {
+        "name": "APP",
+        "from": "3.2.0",
+        "to": "3.2.2"
+      },
+      {
+        "name": "Opaline",
+        "from": "1.12.0",
+        "to": "1.13.0"
+      },
+      {
+        "name": "XeniOS",
+        "from": "2.3.5",
+        "to": "2.4.0"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.73",
+        "to": "0.9.74"
+      },
+      {
+        "name": "iBuilder",
+        "from": "0.2.4",
+        "to": "0.2.5"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.6.11",
+        "to": "0.7.1"
+      },
+      {
+        "name": "Dusklight",
+        "from": "2.0.3",
+        "to": "2.0.4"
+      },
+      {
+        "name": "果多",
+        "from": "1.3.0",
+        "to": "1.3.1"
+      }
+    ],
+    "failed": [
+      "BiliSponsorBlock"
+    ],
+    "pushed": true
+  },
+  {
     "date": "2026-12-17",
     "syncedAt": "2026-12-17T09:31:24+08:00",
     "appsTotal": 147,
