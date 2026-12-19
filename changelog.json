@@ -1,6 +1,33 @@
 [
  {
   "date": "2026-12-19",
+  "syncedAt": "2026-12-19T11:00:35+08:00",
+  "appsTotal": 154,
+  "updated": [
+   {
+    "name": "ResSet27",
+    "from": null,
+    "to": "1.0"
+   },
+   {
+    "name": "Samae",
+    "from": null,
+    "to": "2.5"
+   },
+   {
+    "name": "Flake",
+    "from": null,
+    "to": "1.2.3"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "新增 ResSet27、Samae、Flake 三个 hotd0g 应用"
+ },
+ {
+  "date": "2026-12-19",
   "syncedAt": "2026-12-19T07:11:49+08:00",
   "appsTotal": 151,
   "updated": [
