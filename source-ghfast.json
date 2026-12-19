@@ -10,6 +10,156 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "Flake",
+      "bundleIdentifier": "xyz.squair.Flake",
+      "developerName": "squairdev",
+      "localizedDescription": "blobswap/hotd0g 壁纸应用器：浏览并应用 PosterBoard 壁纸，支持 iOS 17.0–27.3；作者建议用免费证书或 LiveContainer 安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/squairdev-flake.png",
+      "versions": [
+        {
+          "version": "1.2.5",
+          "buildVersion": "1",
+          "date": "2026-12-19T20:33:33Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/squairdev/Flake/releases/download/v1.2.5/Flake.ipa",
+          "size": 3053125,
+          "sha256": "8d61d5b54b8bece6521041fdfc6589e0c11d301b2e0aef0b8c8802926a8d491c",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.2.5",
+      "versionDate": "2026-12-19T20:33:33Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/squairdev/Flake/releases/download/v1.2.5/Flake.ipa",
+      "size": 3053125,
+      "subtitle": "blobswap/hotd0g 壁纸应用器"
+    },
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
+      "versions": [
+        {
+          "version": "2.4.2",
+          "buildVersion": "12542",
+          "date": "2026-12-19T16:40:45Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.2-build-12542/xenios_ios_iphone_ipad.ipa",
+          "size": 46409091,
+          "sha256": "0bce818378d06359e1c8a756e9885431d81a4c3b846308aad23759bc748baf46",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.4.2",
+      "versionDate": "2026-12-19T16:40:45Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.2-build-12542/xenios_ios_iphone_ipad.ipa",
+      "size": 46409091,
+      "subtitle": "Xenia 的 Apple 向分支"
+    },
+    {
+      "name": "AniCh",
+      "bundleIdentifier": "app.anich",
+      "developerName": "Sle2p",
+      "localizedDescription": "支持超分辨率的在线动漫弹幕播放器，多平台、多番剧源，提供倍速播放、追番管理、弹幕过滤与离线缓存。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/sle2p-anich.png",
+      "versions": [
+        {
+          "version": "1.5.32",
+          "buildVersion": "1",
+          "date": "2026-12-19T13:42:45Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
+          "sha256": "8b53edf9e817a23e4c0007747b5a348b93ad2629cf54080e91150b4178c95efb",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "1.5.32",
+      "versionDate": "2026-12-19T13:42:45Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+      "size": 41738581,
+      "subtitle": "支持超分辨率的在线动漫弹幕播放器"
+    },
+    {
+      "name": "BCD",
+      "bundleIdentifier": "com.thebcd69.bcd",
+      "developerName": "thebcd69",
+      "localizedDescription": "在 iPhone 和 iPad 上运行 Windows 游戏，内置 Steam / GOG，基于 Wine、FEX 与 Metal。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/thebcd69-bcd-games.png",
+      "versions": [
+        {
+          "version": "0.1.1023",
+          "buildVersion": "1023",
+          "date": "2026-12-19T12:40:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+          "size": 266956739,
+          "sha256": "1526944023f800c0ab8663c8cb4bfab2bc77e097cddb430fcb8793fc1f0cf9e2",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "0.1.1023",
+      "versionDate": "2026-12-19T12:40:38Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+      "size": 266956739,
+      "subtitle": "在 iPhone 和 iPad 上运行"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.0.6",
+          "buildVersion": "158",
+          "date": "2026-12-19T04:20:14Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+          "size": 24494370,
+          "sha256": "eb3e2d703fa6fa366736c14a0a0a2b9b204d7df9a5a425302f5ca6eacb2a54a6",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.0.6",
+      "versionDate": "2026-12-19T04:20:14Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+      "size": 24494370,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.2.4",
+          "buildVersion": "1",
+          "date": "2026-12-19T03:56:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
+          "size": 70320106,
+          "sha256": "156bb49974c024080a8c292ced2134de876a0a7f960d3d79db65d8cabb0209e0",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.2.4",
+      "versionDate": "2026-12-19T03:56:37Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
+      "size": 70320106,
+      "subtitle": "开源侧载工具"
+    },
+    {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
       "developerName": "mornyeapp",
@@ -60,31 +210,6 @@
       "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.2.3",
-          "buildVersion": "1",
-          "date": "2026-12-18T14:55:37Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
-          "size": 75418082,
-          "sha256": "2e645bf8305f54e9c03bf2a4b12cc79e28a4e27a9acad29d66fa0dabbf7d53ad",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.2.3",
-      "versionDate": "2026-12-18T14:55:37Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
-      "size": 75418082,
-      "subtitle": "开源侧载工具"
-    },
-    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
@@ -108,31 +233,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
       "size": 25320689,
       "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
-    },
-    {
-      "name": "XeniOS",
-      "bundleIdentifier": "com.xenios.jp",
-      "developerName": "xenios-jp",
-      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
-      "versions": [
-        {
-          "version": "2.4.1",
-          "buildVersion": "12502",
-          "date": "2026-12-18T13:12:50Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.1-build-12502/xenios_ios_iphone_ipad.ipa",
-          "size": 46291771,
-          "sha256": "82df54a4e47a8036da7ce8e6dc08f1d83c0305513747a27089de0db5acb596e2",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.1",
-      "versionDate": "2026-12-18T13:12:50Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.1-build-12502/xenios_ios_iphone_ipad.ipa",
-      "size": 46291771,
-      "subtitle": "Xenia 的 Apple 向分支"
     },
     {
       "name": "iBuilder",
@@ -234,31 +334,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
       "size": 8885860,
       "subtitle": "记录邮箱和手机号绑定的各类账号 — 支持卡包视图"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.0.5",
-          "buildVersion": "157",
-          "date": "2026-12-18T07:54:37Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-          "size": 22991448,
-          "sha256": "99bb78392263fadea3a0c8c339ddb0242d33f1ef03306d389e62bfd60eec2376",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.0.5",
-      "versionDate": "2026-12-18T07:54:37Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-      "size": 22991448,
-      "subtitle": "开源第三方抖音客户端"
     },
     {
       "name": "GlassForSlabs",
@@ -583,31 +658,6 @@
       "subtitle": "YouTube 增强版"
     },
     {
-      "name": "Flake",
-      "bundleIdentifier": "xyz.squair.Flake",
-      "developerName": "squairdev",
-      "localizedDescription": "blobswap/hotd0g 壁纸应用器：浏览并应用 PosterBoard 壁纸，支持 iOS 17.0–27.3；作者建议用免费证书或 LiveContainer 安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/squairdev-flake.png",
-      "versions": [
-        {
-          "version": "1.2.3",
-          "buildVersion": "1",
-          "date": "2026-12-17T00:45:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/squairdev/Flake/releases/download/v1.2.3/Flake.ipa",
-          "size": 2690309,
-          "sha256": "e580b4c471d6bb4e9adbfb40f83d0e9214507861fd17f7be4be5c589afbb2b1d",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "1.2.3",
-      "versionDate": "2026-12-17T00:45:33Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/squairdev/Flake/releases/download/v1.2.3/Flake.ipa",
-      "size": 2690309,
-      "subtitle": "blobswap/hotd0g 壁纸应用器"
-    },
-    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -858,31 +908,6 @@
       "subtitle": "用自己的照片替换 CarPlay 壁纸"
     },
     {
-      "name": "BCD",
-      "bundleIdentifier": "com.thebcd69.bcd",
-      "developerName": "thebcd69",
-      "localizedDescription": "在 iPhone 和 iPad 上运行 Windows 游戏，内置 Steam / GOG，基于 Wine、FEX 与 Metal。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/thebcd69-bcd-games.png",
-      "versions": [
-        {
-          "version": "0.1.1014",
-          "buildVersion": "1014",
-          "date": "2026-12-16T07:59:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
-          "size": 240701010,
-          "sha256": "a42aff559b049ba549add00d3d217f434c0b69888064e5fb4d6406ace3818e29",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "0.1.1014",
-      "versionDate": "2026-12-16T07:59:10Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
-      "size": 240701010,
-      "subtitle": "在 iPhone 和 iPad 上运行"
-    },
-    {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
@@ -906,31 +931,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
       "size": 17399661,
       "subtitle": "基于 idevice 的本机 JIT 开启器与开发者工具"
-    },
-    {
-      "name": "AniCh",
-      "bundleIdentifier": "app.anich",
-      "developerName": "Sle2p",
-      "localizedDescription": "支持超分辨率的在线动漫弹幕播放器，多平台、多番剧源，提供倍速播放、追番管理、弹幕过滤与离线缓存。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/sle2p-anich.png",
-      "versions": [
-        {
-          "version": "1.5.31",
-          "buildVersion": "1",
-          "date": "2026-12-16T05:56:05Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
-          "size": 41666992,
-          "sha256": "a77f0fa95c8916a7df1f3c5dfb05541c4b74d5e8284768be35606b74c460af57",
-          "minOSVersion": "12.0"
-        }
-      ],
-      "version": "1.5.31",
-      "versionDate": "2026-12-16T05:56:05Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
-      "size": 41666992,
-      "subtitle": "支持超分辨率的在线动漫弹幕播放器"
     },
     {
       "name": "Erosion-CN",
