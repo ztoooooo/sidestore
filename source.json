@@ -186,6 +186,31 @@
       "subtitle": "红果短剧原生 SwiftUI 客户端"
     },
     {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
+      "versions": [
+        {
+          "version": "2.5",
+          "buildVersion": "1",
+          "date": "2026-12-18T08:35:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
+          "size": 7212513,
+          "sha256": "d04392d2148d4776b0da952e89e97efad0e060ac9ba6404cbb0f92dc16a0c769",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.5",
+      "versionDate": "2026-12-18T08:35:49Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
+      "size": 7212513,
+      "subtitle": "iOS 26.0+ 美化工具箱"
+    },
+    {
       "name": "Account Atlas",
       "bundleIdentifier": "dev.huichen.atlas",
       "developerName": "Ckxkx",
@@ -556,6 +581,31 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
       "size": 157818098,
       "subtitle": "YouTube 增强版"
+    },
+    {
+      "name": "Flake",
+      "bundleIdentifier": "xyz.squair.Flake",
+      "developerName": "squairdev",
+      "localizedDescription": "blobswap/hotd0g 壁纸应用器：浏览并应用 PosterBoard 壁纸，支持 iOS 17.0–27.3；作者建议用免费证书或 LiveContainer 安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/squairdev-flake.png",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "buildVersion": "1",
+          "date": "2026-12-17T00:45:33Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/squairdev/Flake/releases/download/v1.2.3/Flake.ipa",
+          "size": 2690309,
+          "sha256": "e580b4c471d6bb4e9adbfb40f83d0e9214507861fd17f7be4be5c589afbb2b1d",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.2.3",
+      "versionDate": "2026-12-17T00:45:33Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/squairdev/Flake/releases/download/v1.2.3/Flake.ipa",
+      "size": 2690309,
+      "subtitle": "blobswap/hotd0g 壁纸应用器"
     },
     {
       "name": "Mori",
@@ -1091,6 +1141,31 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
       "size": 255858,
       "subtitle": "一键静音系统通话录音提示音"
+    },
+    {
+      "name": "ResSet27",
+      "bundleIdentifier": "com.jondie.resset27",
+      "developerName": "Jond-ie",
+      "localizedDescription": "基于 hotd0g 修改 iOS 27 显示分辨率：预设或自定义宽高、应用后 respring、一键重置；实验性工具，仅在 iPhone 17e / iOS 27.0.1 上测试。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jond-ie-resset27.png",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-14T22:15:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Jond-ie/ResSet27/releases/download/v0.1.0/ResSet27-unsigned.ipa",
+          "size": 161911,
+          "sha256": "6f4488578af7591e5a121f0b43000fa849f17d1f3430cbe7e52abfe444b1f75a",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-14T22:15:10Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Jond-ie/ResSet27/releases/download/v0.1.0/ResSet27-unsigned.ipa",
+      "size": 161911,
+      "subtitle": "基于 hotd0g 修改 iOS 27 显示分辨率"
     },
     {
       "name": "WQGuard",
