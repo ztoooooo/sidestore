@@ -10,6 +10,331 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "PortQuarry",
+      "bundleIdentifier": "dev.portquarry.ios",
+      "developerName": "atomsprout",
+      "localizedDescription": "用 ARMv7 解释器在现代 iPhone / iPad 上运行原版 iOS 6，无需 JIT。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "buildVersion": "85",
+          "date": "2026-12-20T22:42:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.8.0/PortQuarry-0.8.0-iOS-arm64-unsigned.ipa",
+          "size": 3527303,
+          "sha256": "b4e4286d5526ffa8567a35f7001306991628c320b3a6ac973d37986627c9090e",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.8.0",
+      "versionDate": "2026-12-20T22:42:32Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.8.0/PortQuarry-0.8.0-iOS-arm64-unsigned.ipa",
+      "size": 3527303,
+      "subtitle": "用 ARMv7 解释器在现代 iPhone /"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
+      "versions": [
+        {
+          "version": "1.0.37",
+          "buildVersion": "38",
+          "date": "2026-12-20T19:11:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "size": 55802529,
+          "sha256": "81548833ff840128ddef6304b6f858861acd4a33a81f4e7a22abf0b09492ef47",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.37",
+      "versionDate": "2026-12-20T19:11:12Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+      "size": 55802529,
+      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
+    },
+    {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.ryan.anymex",
+      "developerName": "RyanYuuki",
+      "localizedDescription": "开源跨平台动漫 / 漫画追踪客户端，支持 AniList、MyAnimeList 与 Simkl。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/ryanyuuki-anymex.png",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "buildVersion": "45",
+          "date": "2026-12-20T18:53:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+          "size": 91007343,
+          "sha256": "13af49187ffedd3781bc800ad0ed95d0457bf6da0caf34e217817b0e63e7945a",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.2.3",
+      "versionDate": "2026-12-20T18:53:13Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+      "size": 91007343,
+      "subtitle": "开源跨平台动漫 / 漫画追踪客户端"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑；需 iOS 27+（低版本需配对文件），配合 WireGuard Loopback 使用。作者提醒仅从官方渠道安装、勿用来源不明的副本。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/frizzlem-sideinstaller.png",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T18:52:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "size": 13030842,
+          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "version": "2.6.0",
+      "versionDate": "2026-12-20T18:52:22Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+      "size": 13030842,
+      "subtitle": "在 iPhone 上直接安装 SideStore 与"
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "基于 hotd0g 沙盒逃逸的系统外观定制工具：改 Wallet 卡面、主屏图标、角标、状态栏文字、相机开关与通话录音提示音，带自动备份一键还原；支持 iOS 16.0–27.3，无需 App Group 与配对文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-facet.png",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20T17:15:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.2.6",
+      "versionDate": "2026-12-20T17:15:54Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
+      "subtitle": "基于 hotd0g 沙盒逃逸的系统外观定制工具"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
+      "versions": [
+        {
+          "version": "2.6.2",
+          "buildVersion": "1",
+          "date": "2026-12-20T16:20:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "size": 8206274,
+          "sha256": "531925688785d4709693d50b35969cb69576b8e1bdee61e095a25020fe2d7c08",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.6.2",
+      "versionDate": "2026-12-20T16:20:07Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+      "size": 8206274,
+      "subtitle": "iOS 26.0+ 美化工具箱"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
+      "versions": [
+        {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20T15:32:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
+          "sha256": "426153a269666d9209240994b8edf4e5ac6aa1824dea0a3a1adbb053257d20ff",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.9.80",
+      "versionDate": "2026-12-20T15:32:46Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+      "size": 4250537,
+      "subtitle": "iOS 26/27 文件管理器（worse_query）"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20T14:50:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "size": 70396121,
+          "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.2.6",
+      "versionDate": "2026-12-20T14:50:23Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+      "size": 70396121,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
+      "versions": [
+        {
+          "version": "2.4.5",
+          "buildVersion": "12570",
+          "date": "2026-12-20T11:23:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
+          "size": 46836401,
+          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.4.5",
+      "versionDate": "2026-12-20T11:23:09Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
+      "size": 46836401,
+      "subtitle": "Xenia 的 Apple 向分支"
+    },
+    {
+      "name": "BiliFast",
+      "bundleIdentifier": "com.kaichuan.bilifast",
+      "developerName": "KaiC5504",
+      "localizedDescription": "还是熟悉的味道，就是快了亿点点 — 从零写的第三方 B 站客户端，内置 BTR 引擎同时从多个 CDN 节点拉取视频。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kaic5504-bilifast.png",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "buildVersion": "1",
+          "date": "2026-12-20T10:01:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
+          "size": 19785700,
+          "sha256": "b5950a206ae5750bb27d8045e8619cf6c762de5f6315de67a711ee621a474c6e",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.6.2",
+      "versionDate": "2026-12-20T10:01:04Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
+      "size": 19785700,
+      "subtitle": "还是熟悉的味道"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "buildVersion": "159",
+          "date": "2026-12-20T07:19:57Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+          "size": 24535315,
+          "sha256": "8d9c8bb3e60015c245a4c9ebd8350af89b02a5159c5ab7b5d81dff475045212e",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.1.0",
+      "versionDate": "2026-12-20T07:19:57Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+      "size": 24535315,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "CarCanvas",
+      "bundleIdentifier": "com.carcanvas.wq",
+      "developerName": "LinkPass888",
+      "localizedDescription": "用自己的照片替换 CarPlay 壁纸，支持原始缓存备份与恢复。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-carcanvas.png",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "buildVersion": "12",
+          "date": "2026-12-20T06:20:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+          "size": 890438,
+          "sha256": "d3579dd38396eee3e7d5185b85fb0081f35e002eeb2d80a0a3c018dd0b872020",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "3.0.4",
+      "versionDate": "2026-12-20T06:20:23Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+      "size": 890438,
+      "subtitle": "用自己的照片替换 CarPlay 壁纸"
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "developerName": "Eslzzyl",
+      "localizedDescription": "基于 SwiftUI 的 Pixiv 第三方客户端，支持插画、漫画与小说。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/eslzzyl-pixiv-swiftui.png",
+      "versions": [
+        {
+          "version": "0.17.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T05:46:45Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
+          "size": 10578078,
+          "sha256": "03619912509d77237c662f5d74505a6d1f7a0f076d9558f2abc76b5d1a85b023",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.17.0",
+      "versionDate": "2026-12-20T05:46:45Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
+      "size": 10578078,
+      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
+    },
+    {
       "name": "Flake",
       "bundleIdentifier": "xyz.squair.Flake",
       "developerName": "squairdev",
@@ -33,31 +358,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/squairdev/Flake/releases/download/v1.2.5/Flake.ipa",
       "size": 3053125,
       "subtitle": "blobswap/hotd0g 壁纸应用器"
-    },
-    {
-      "name": "XeniOS",
-      "bundleIdentifier": "com.xenios.jp",
-      "developerName": "xenios-jp",
-      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
-      "versions": [
-        {
-          "version": "2.4.2",
-          "buildVersion": "12542",
-          "date": "2026-12-19T16:40:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.2-build-12542/xenios_ios_iphone_ipad.ipa",
-          "size": 46409091,
-          "sha256": "0bce818378d06359e1c8a756e9885431d81a4c3b846308aad23759bc748baf46",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.2",
-      "versionDate": "2026-12-19T16:40:45Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.2-build-12542/xenios_ios_iphone_ipad.ipa",
-      "size": 46409091,
-      "subtitle": "Xenia 的 Apple 向分支"
     },
     {
       "name": "AniCh",
@@ -110,56 +410,6 @@
       "subtitle": "在 iPhone 和 iPad 上运行"
     },
     {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.0.6",
-          "buildVersion": "158",
-          "date": "2026-12-19T04:20:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
-          "size": 24494370,
-          "sha256": "eb3e2d703fa6fa366736c14a0a0a2b9b204d7df9a5a425302f5ca6eacb2a54a6",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.0.6",
-      "versionDate": "2026-12-19T04:20:14Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
-      "size": 24494370,
-      "subtitle": "开源第三方抖音客户端"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.2.4",
-          "buildVersion": "1",
-          "date": "2026-12-19T03:56:37Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
-          "size": 70320106,
-          "sha256": "156bb49974c024080a8c292ced2134de876a0a7f960d3d79db65d8cabb0209e0",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.2.4",
-      "versionDate": "2026-12-19T03:56:37Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
-      "size": 70320106,
-      "subtitle": "开源侧载工具"
-    },
-    {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
       "developerName": "mornyeapp",
@@ -183,31 +433,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
       "size": 39977719,
       "subtitle": "Flutter + Rust 音乐应用"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
-      "versions": [
-        {
-          "version": "0.9.75",
-          "buildVersion": "141",
-          "date": "2026-12-18T17:00:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
-          "size": 4056626,
-          "sha256": "8046962eaa844c6ebf930c0c147364bff81204a03ab9c153ca024e3c6a551f4b",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.9.75",
-      "versionDate": "2026-12-18T17:00:09Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
-      "size": 4056626,
-      "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
       "name": "cilicili",
@@ -260,7 +485,7 @@
       "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
     },
     {
-      "name": "红果独立版（测试版 v0.2.3-beta.1）",
+      "name": "有个果（测试版 v0.2.3-beta.1）",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "",
       "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.3-beta.1/distribution/icon.png",
@@ -284,31 +509,6 @@
       "size": 4953094,
       "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
       "subtitle": "红果短剧原生 SwiftUI 客户端"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
-      "versions": [
-        {
-          "version": "2.5",
-          "buildVersion": "1",
-          "date": "2026-12-18T08:35:49Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
-          "size": 7212513,
-          "sha256": "d04392d2148d4776b0da952e89e97efad0e060ac9ba6404cbb0f92dc16a0c769",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.5",
-      "versionDate": "2026-12-18T08:35:49Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
-      "size": 7212513,
-      "subtitle": "iOS 26.0+ 美化工具箱"
     },
     {
       "name": "Account Atlas",
@@ -558,31 +758,6 @@
       "subtitle": "面向 iOS 12+ 的轻量 YouTube 客户端"
     },
     {
-      "name": "PortQuarry",
-      "bundleIdentifier": "dev.portquarry.ios",
-      "developerName": "atomsprout",
-      "localizedDescription": "用 ARMv7 解释器在现代 iPhone / iPad 上运行原版 iOS 6，无需 JIT。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
-      "versions": [
-        {
-          "version": "0.7.1",
-          "buildVersion": "84",
-          "date": "2026-12-17T09:41:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.7.1/PortQuarry-0.7.1-iOS-arm64-unsigned.ipa",
-          "size": 3417674,
-          "sha256": "dbf164b0511dfc6461fbd41dfd1d7fa4de753087b83548fc6111ab8ee4fd9206",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.7.1",
-      "versionDate": "2026-12-17T09:41:39Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/atomsprout/portquarry/releases/download/v0.7.1/PortQuarry-0.7.1-iOS-arm64-unsigned.ipa",
-      "size": 3417674,
-      "subtitle": "用 ARMv7 解释器在现代 iPhone /"
-    },
-    {
       "name": "Placard",
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "LinkPass888",
@@ -758,31 +933,6 @@
       "subtitle": "纯净的第三方知乎客户端"
     },
     {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
-      "versions": [
-        {
-          "version": "1.0.36",
-          "buildVersion": "37",
-          "date": "2026-12-16T11:47:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135,
-          "sha256": "2bdcc829f0577cc16ffdbb128891f8a24fbe0a36f5c5858f8d91fdf09bd762b4",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.0.36",
-      "versionDate": "2026-12-16T11:47:10Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-      "size": 55789135,
-      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
-    },
-    {
       "name": "Kazumi-Swift",
       "bundleIdentifier": "com.linkpass.kazumi",
       "developerName": "LinkPass888",
@@ -833,31 +983,6 @@
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "developerName": "huami1314",
-      "localizedDescription": "基于 hotd0g 沙盒逃逸的系统外观定制工具：改 Wallet 卡面、主屏图标、角标、状态栏文字、相机开关与通话录音提示音，带自动备份一键还原；支持 iOS 16.0–27.3，无需 App Group 与配对文件。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-facet.png",
-      "versions": [
-        {
-          "version": "0.2.5",
-          "buildVersion": "1",
-          "date": "2026-12-16T08:44:08Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341,
-          "sha256": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.2.5",
-      "versionDate": "2026-12-16T08:44:08Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-      "size": 1621341,
-      "subtitle": "基于 hotd0g 沙盒逃逸的系统外观定制工具"
-    },
-    {
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
@@ -881,31 +1006,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
       "size": 1152643,
       "subtitle": "微信实验室"
-    },
-    {
-      "name": "CarCanvas",
-      "bundleIdentifier": "com.carcanvas.wq",
-      "developerName": "LinkPass888",
-      "localizedDescription": "用自己的照片替换 CarPlay 壁纸，支持原始缓存备份与恢复。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-carcanvas.png",
-      "versions": [
-        {
-          "version": "3.0.3",
-          "buildVersion": "11",
-          "date": "2026-12-16T08:42:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.3/CarCanvas-v3.0.3-unsigned.ipa",
-          "size": 871922,
-          "sha256": "08d6b76a1e1d98d53a8bed3019262e85a84cd32482b2002527f23d410c76e19f",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "3.0.3",
-      "versionDate": "2026-12-16T08:42:45Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.3/CarCanvas-v3.0.3-unsigned.ipa",
-      "size": 871922,
-      "subtitle": "用自己的照片替换 CarPlay 壁纸"
     },
     {
       "name": "StikDebug",
@@ -1701,31 +1801,6 @@
       "subtitle": "虚拟配件定位模拟器 — 在 iPhone 上模拟"
     },
     {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑；需 iOS 27+（低版本需配对文件），配合 WireGuard Loopback 使用。作者提醒仅从官方渠道安装、勿用来源不明的副本。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/frizzlem-sideinstaller.png",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "buildVersion": "1",
-          "date": "2026-12-10T11:15:15Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-          "size": 12088921,
-          "sha256": "0f684287ff18635673c1df88bc355944ca88edf0ed62703b099b386f402b24bf",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "version": "2.5.0",
-      "versionDate": "2026-12-10T11:15:15Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-      "size": 12088921,
-      "subtitle": "在 iPhone 上直接安装 SideStore 与"
-    },
-    {
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
@@ -1926,31 +2001,6 @@
       "subtitle": "跨平台开源音乐流媒体应用"
     },
     {
-      "name": "BiliFast",
-      "bundleIdentifier": "com.kaichuan.bilifast",
-      "developerName": "KaiC5504",
-      "localizedDescription": "还是熟悉的味道，就是快了亿点点 — 从零写的第三方 B 站客户端，内置 BTR 引擎同时从多个 CDN 节点拉取视频。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kaic5504-bilifast.png",
-      "versions": [
-        {
-          "version": "1.6.1",
-          "buildVersion": "1",
-          "date": "2026-12-07T09:18:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
-          "size": 19772825,
-          "sha256": "8df99d35b25278e0eff5fca5c792d26a1a096684673984b07cef73ae8f2e45fc",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "1.6.1",
-      "versionDate": "2026-12-07T09:18:13Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
-      "size": 19772825,
-      "subtitle": "还是熟悉的味道"
-    },
-    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -2099,31 +2149,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "size": 25073464,
       "subtitle": "iOS 种子下载客户端"
-    },
-    {
-      "name": "AnymeX",
-      "bundleIdentifier": "com.ryan.anymex",
-      "developerName": "RyanYuuki",
-      "localizedDescription": "开源跨平台动漫 / 漫画追踪客户端，支持 AniList、MyAnimeList 与 Simkl。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/ryanyuuki-anymex.png",
-      "versions": [
-        {
-          "version": "3.2.2",
-          "buildVersion": "44",
-          "date": "2026-11-30T20:03:43Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
-          "size": 88779730,
-          "sha256": "66529b3023e4d2995974da5878b109f5566c67a2f2457240874e3edf81b8e4a3",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "3.2.2",
-      "versionDate": "2026-11-30T20:03:43Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
-      "size": 88779730,
-      "subtitle": "开源跨平台动漫 / 漫画追踪客户端"
     },
     {
       "name": "Aidoku",
@@ -3125,31 +3150,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
       "size": 16458246,
       "subtitle": "多区 App Store 管理工具"
-    },
-    {
-      "name": "Pixiv-SwiftUI",
-      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
-      "developerName": "Eslzzyl",
-      "localizedDescription": "基于 SwiftUI 的 Pixiv 第三方客户端，支持插画、漫画与小说。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/eslzzyl-pixiv-swiftui.png",
-      "versions": [
-        {
-          "version": "0.16.3",
-          "buildVersion": "1",
-          "date": "2026-10-19T14:07:18Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
-          "size": 10379203,
-          "sha256": "8da30168148c9a1e4a1a2eeb53329653f897ec92fe50ef6267845f05ad2907eb",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.16.3",
-      "versionDate": "2026-10-19T14:07:18Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
-      "size": 10379203,
-      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
     },
     {
       "name": "VVebo",
