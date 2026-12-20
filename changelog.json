@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-21",
+    "syncedAt": "2026-12-21T06:59:09+08:00",
+    "appsTotal": 154,
+    "updated": [
+      {
+        "name": "CarCanvas",
+        "from": "3.0.3",
+        "to": "3.0.4"
+      },
+      {
+        "name": "SideInstaller",
+        "from": "2.5.0",
+        "to": "2.6.0"
+      },
+      {
+        "name": "Samae",
+        "from": "2.5",
+        "to": "2.6.2"
+      },
+      {
+        "name": "Facet",
+        "from": "0.2.5",
+        "to": "0.2.6"
+      },
+      {
+        "name": "BiliFast",
+        "from": "1.6.1",
+        "to": "1.6.2"
+      },
+      {
+        "name": "i短剧",
+        "from": "1.0.36",
+        "to": "1.0.37"
+      },
+      {
+        "name": "APP",
+        "from": "3.2.4",
+        "to": "3.2.6"
+      },
+      {
+        "name": "AnymeX",
+        "from": "3.2.2",
+        "to": "3.2.3"
+      },
+      {
+        "name": "XeniOS",
+        "from": "2.4.2",
+        "to": "2.4.5"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.75",
+        "to": "0.9.80"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.7.1",
+        "to": "0.8.0"
+      },
+      {
+        "name": "DouDuo",
+        "from": "3.0.6",
+        "to": "3.1.0"
+      },
+      {
+        "name": "Pixiv-SwiftUI",
+        "from": "0.16.3",
+        "to": "0.17.0"
+      }
+    ],
+    "failed": [
+      "BiliSponsorBlock"
+    ],
+    "pushed": true
+  },
+  {
     "date": "2026-12-20",
     "syncedAt": "2026-12-20T06:59:15+08:00",
     "appsTotal": 154,
