@@ -10,6 +10,31 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "Melee-PC",
+      "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
+      "developerName": "999sian",
+      "localizedDescription": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原版游戏光盘的转储才能游玩。",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "13",
+          "date": "2026-12-21T22:39:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa",
+          "size": 10361784,
+          "sha256": "7efa751ac699b26ee55ba3d24d35e5e404ae8323ae25c749bbe3000f55d08cb0",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "0.5.0",
+      "versionDate": "2026-12-21T22:39:21Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa",
+      "size": 10361784,
+      "subtitle": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/999sian-melee-pc.png"
+    },
+    {
       "name": "PortQuarry",
       "bundleIdentifier": "dev.portquarry.ios",
       "developerName": "atomsprout",
@@ -17,22 +42,271 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
       "versions": [
         {
-          "version": "0.8.0",
-          "buildVersion": "85",
-          "date": "2026-12-20T22:42:32Z",
+          "version": "0.8.1",
+          "buildVersion": "86",
+          "date": "2026-12-21T22:14:10Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.0/PortQuarry-0.8.0-iOS-arm64-unsigned.ipa",
-          "size": 3527303,
-          "sha256": "b4e4286d5526ffa8567a35f7001306991628c320b3a6ac973d37986627c9090e",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.1/PortQuarry-0.8.1-iOS-arm64-unsigned.ipa",
+          "size": 3529205,
+          "sha256": "2ea020d030011b1c2befec36506e140b5e90f4af7c949208d858d22645252e90",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.8.0",
-      "versionDate": "2026-12-20T22:42:32Z",
+      "version": "0.8.1",
+      "versionDate": "2026-12-21T22:14:10Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.0/PortQuarry-0.8.0-iOS-arm64-unsigned.ipa",
-      "size": 3527303,
+      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.1/PortQuarry-0.8.1-iOS-arm64-unsigned.ipa",
+      "size": 3529205,
       "subtitle": "用 ARMv7 解释器在现代 iPhone /"
+    },
+    {
+      "name": "YouProEXTRA",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "mrdrvt99",
+      "localizedDescription": "YouTube 增强版：去广告、后台播放、视频下载，以及大量可自定义的调整选项。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mrdrvt99-youproextra.png",
+      "versions": [
+        {
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-21T19:12:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
+          "size": 158453359,
+          "sha256": "d1e71774db4e5ae87f80fa0926ccebf82524c0b118e3d3302a1a74006c77e889",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "21.51.1",
+      "versionDate": "2026-12-21T19:12:09Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
+      "size": 158453359,
+      "subtitle": "YouTube 增强版"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.2.8",
+          "buildVersion": "1",
+          "date": "2026-12-21T17:31:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+          "size": 70067686,
+          "sha256": "a7eb8f81541d040cc50712bf929a571a40329fdaff9a9d75f223cca7e9853811",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.2.8",
+      "versionDate": "2026-12-21T17:31:01Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+      "size": 70067686,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
+      "versions": [
+        {
+          "version": "2.4.6",
+          "buildVersion": "12579",
+          "date": "2026-12-21T16:38:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.6-build-12579/xenios_ios_iphone_ipad.ipa",
+          "size": 46913181,
+          "sha256": "35da51dfcfe0ba4e0a0c12b2a985e075466132e389abbe6d3f49a1f752bc84e6",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.4.6",
+      "versionDate": "2026-12-21T16:38:32Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.6-build-12579/xenios_ios_iphone_ipad.ipa",
+      "size": 46913181,
+      "subtitle": "Xenia 的 Apple 向分支"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
+      "tintColor": "#EE3B45",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-21T16:10:10+00:00",
+          "localizedDescription": "果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n首页\n- 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n- 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n- 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n离线\n- 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n- 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n播放页\n- 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n- 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n- 环境光改为封面模糊铺底，更省电。\n\n适配\n- Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v2.0/GuoDuo-2.0-unsigned.ipa",
+          "size": 15618057
+        }
+      ],
+      "version": "2.0",
+      "versionDate": "2026-12-21T16:10:10+00:00",
+      "versionDescription": "果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n首页\n- 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n- 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n- 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n离线\n- 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n- 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n播放页\n- 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n- 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n- 环境光改为封面模糊铺底，更省电。\n\n适配\n- Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://dl.oneduo.app/guoduo/v2.0/GuoDuo-2.0-unsigned.ipa",
+      "size": 15618057
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "30201",
+          "date": "2026-12-21T16:04:47Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+          "size": 21056800,
+          "sha256": "d28307c0ad43339dfcfff815735e8f4979948b2a02e1eebb8664696f4fa75a56",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.2.1",
+      "versionDate": "2026-12-21T16:04:47Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+      "size": 21056800,
+      "subtitle": "基于自定义规则的番剧采集APP"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "buildVersion": "160",
+          "date": "2026-12-21T13:07:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+          "size": 24542189,
+          "sha256": "0115f7e0c4d0595de6c18a8c7d433a4f65b49ff6f52b62798947ef0e464a02af",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.1.1",
+      "versionDate": "2026-12-21T13:07:22Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+      "size": 24542189,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "跨平台短剧客户端",
+      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
+      "tintColor": "#0E7490",
+      "versions": [
+        {
+          "version": "3.9.2",
+          "buildVersion": "3.9.2",
+          "date": "2026-12-21T13:01:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+          "size": 8202814,
+          "sha256": "3d05fc0649b1f85145d90c5830edeeb1727c3066d5ebbc4575cf2e5692025211",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.9.2",
+      "versionDate": "2026-12-21T13:01:23Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+      "size": 8202814
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/predidit-kazumi.png",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "buildVersion": "20501",
+          "date": "2026-12-21T12:39:03Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.5.1",
+      "versionDate": "2026-12-21T12:39:03Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+      "size": 31561544,
+      "subtitle": "基于自定义规则的番剧采集APP"
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "developerName": "June6699",
+      "localizedDescription": "支持弹幕与 IPTV 的开源多平台直播聚合播放器——基于 Flutter，同一套代码覆盖手机、桌面与电视端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/june6699-dart-simple-live.png",
+      "versions": [
+        {
+          "version": "1.13.5",
+          "buildVersion": "11305",
+          "date": "2026-12-21T07:04:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+          "size": 35420463,
+          "sha256": "88945116beaa6e9d569a491291c64c7c30ba03f4ff6539328f3ff9cae174461d",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.13.5",
+      "versionDate": "2026-12-21T07:04:05Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+      "size": 35420463,
+      "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器"
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "developerName": "Eslzzyl",
+      "localizedDescription": "基于 SwiftUI 的 Pixiv 第三方客户端，支持插画、漫画与小说。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/eslzzyl-pixiv-swiftui.png",
+      "versions": [
+        {
+          "version": "0.17.1",
+          "buildVersion": "1",
+          "date": "2026-12-21T02:55:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+          "size": 13400842,
+          "sha256": "505576d82d23dea35e3c388a6f06b6c969147ef108499e70a3f4e1d3067d1f72",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.17.1",
+      "versionDate": "2026-12-21T02:55:32Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+      "size": 13400842,
+      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
     },
     {
       "name": "i短剧",
@@ -185,56 +459,6 @@
       "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.2.6",
-          "buildVersion": "1",
-          "date": "2026-12-20T14:50:23Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-          "size": 70396121,
-          "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.2.6",
-      "versionDate": "2026-12-20T14:50:23Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-      "size": 70396121,
-      "subtitle": "开源侧载工具"
-    },
-    {
-      "name": "XeniOS",
-      "bundleIdentifier": "com.xenios.jp",
-      "developerName": "xenios-jp",
-      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
-      "versions": [
-        {
-          "version": "2.4.5",
-          "buildVersion": "12570",
-          "date": "2026-12-20T11:23:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
-          "size": 46836401,
-          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.5",
-      "versionDate": "2026-12-20T11:23:09Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
-      "size": 46836401,
-      "subtitle": "Xenia 的 Apple 向分支"
-    },
-    {
       "name": "BiliFast",
       "bundleIdentifier": "com.kaichuan.bilifast",
       "developerName": "KaiC5504",
@@ -260,31 +484,6 @@
       "subtitle": "还是熟悉的味道"
     },
     {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "buildVersion": "159",
-          "date": "2026-12-20T07:19:57Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-          "size": 24535315,
-          "sha256": "8d9c8bb3e60015c245a4c9ebd8350af89b02a5159c5ab7b5d81dff475045212e",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.1.0",
-      "versionDate": "2026-12-20T07:19:57Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-      "size": 24535315,
-      "subtitle": "开源第三方抖音客户端"
-    },
-    {
       "name": "CarCanvas",
       "bundleIdentifier": "com.carcanvas.wq",
       "developerName": "LinkPass888",
@@ -308,31 +507,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
       "size": 890438,
       "subtitle": "用自己的照片替换 CarPlay 壁纸"
-    },
-    {
-      "name": "Pixiv-SwiftUI",
-      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
-      "developerName": "Eslzzyl",
-      "localizedDescription": "基于 SwiftUI 的 Pixiv 第三方客户端，支持插画、漫画与小说。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/eslzzyl-pixiv-swiftui.png",
-      "versions": [
-        {
-          "version": "0.17.0",
-          "buildVersion": "1",
-          "date": "2026-12-20T05:46:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
-          "size": 10578078,
-          "sha256": "03619912509d77237c662f5d74505a6d1f7a0f076d9558f2abc76b5d1a85b023",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.17.0",
-      "versionDate": "2026-12-20T05:46:45Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
-      "size": 10578078,
-      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
     },
     {
       "name": "Flake",
@@ -383,31 +557,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
       "size": 41738581,
       "subtitle": "支持超分辨率的在线动漫弹幕播放器"
-    },
-    {
-      "name": "BCD",
-      "bundleIdentifier": "com.thebcd69.bcd",
-      "developerName": "thebcd69",
-      "localizedDescription": "在 iPhone 和 iPad 上运行 Windows 游戏，内置 Steam / GOG，基于 Wine、FEX 与 Metal。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/thebcd69-bcd-games.png",
-      "versions": [
-        {
-          "version": "0.1.1023",
-          "buildVersion": "1023",
-          "date": "2026-12-19T12:40:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
-          "size": 266956739,
-          "sha256": "1526944023f800c0ab8663c8cb4bfab2bc77e097cddb430fcb8793fc1f0cf9e2",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "0.1.1023",
-      "versionDate": "2026-12-19T12:40:38Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
-      "size": 266956739,
-      "subtitle": "在 iPhone 和 iPad 上运行"
     },
     {
       "name": "Mornye",
@@ -559,29 +708,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
       "size": 7873312,
       "subtitle": "直板也要玻璃"
-    },
-    {
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
-      "tintColor": "#EE3B45",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "date": "2026-12-18T06:19:07+00:00",
-          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
-          "size": 11228658
-        }
-      ],
-      "version": "1.3.2",
-      "versionDate": "2026-12-18T06:19:07+00:00",
-      "versionDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
-      "size": 11228658
     },
     {
       "name": "VeneraNext",
@@ -808,31 +934,6 @@
       "subtitle": "MoviePilot 的 iOS 原生客户端"
     },
     {
-      "name": "YouProEXTRA",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "mrdrvt99",
-      "localizedDescription": "YouTube 增强版：去广告、后台播放、视频下载，以及大量可自定义的调整选项。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mrdrvt99-youproextra.png",
-      "versions": [
-        {
-          "version": "21.50.4",
-          "buildVersion": "21.50.4",
-          "date": "2026-12-17T02:05:44Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
-          "size": 157818098,
-          "sha256": "a14c147c4be616e40b7ca5a132678bb4d632456380f7a4f4d43aa1d0e005f3b0",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "21.50.4",
-      "versionDate": "2026-12-17T02:05:44Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
-      "size": 157818098,
-      "subtitle": "YouTube 增强版"
-    },
-    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -931,31 +1032,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
       "size": 15361147,
       "subtitle": "纯净的第三方知乎客户端"
-    },
-    {
-      "name": "Kazumi-Swift",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
-      "versions": [
-        {
-          "version": "3.2.0",
-          "buildVersion": "30200",
-          "date": "2026-12-16T09:38:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
-          "size": 20629713,
-          "sha256": "fb9ef50b906c636dc4e39d1263f18b85772fdef31963fa88a06178c53a2a1ed6",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.2.0",
-      "versionDate": "2026-12-16T09:38:22Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
-      "size": 20629713,
-      "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
       "name": "LiLite",
@@ -1442,31 +1518,6 @@
       "subtitle": "开源 Apple VNC 屏幕共享客户端与服务器"
     },
     {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/predidit-kazumi.png",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "buildVersion": "20500",
-          "date": "2026-12-13T11:51:25Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.5.0",
-      "versionDate": "2026-12-13T11:51:25Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-      "size": 30666036,
-      "subtitle": "基于自定义规则的番剧采集APP"
-    },
-    {
       "name": "IPA Decrypt",
       "bundleIdentifier": "local.ipalab.app",
       "developerName": "Re13orn",
@@ -1654,31 +1705,6 @@
       "subtitle": "原生 SwiftUI 第三方网易云音乐客户端"
     },
     {
-      "name": "CoolapkDesktop",
-      "bundleIdentifier": "com.coolapk.desktop",
-      "developerName": "coolapk-desktop",
-      "localizedDescription": "非官方酷安第三方客户端 — 基于 Tauri 2、Vue 3 和 Rust，支持浏览动态、搜索、收藏与私信。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coolapk-desktop-coolapk-desktop.png",
-      "versions": [
-        {
-          "version": "1.51.2",
-          "buildVersion": "151.29.99",
-          "date": "2026-12-12T03:08:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
-          "size": 9382083,
-          "sha256": "986df81bb72a6c3696ae2291b3e5efeee45e1e7b5dc78941a4335ab4f4552e3e",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "version": "1.51.2",
-      "versionDate": "2026-12-12T03:08:55Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
-      "size": 9382083,
-      "subtitle": "非官方酷安第三方客户端 — 基于 Tauri 2"
-    },
-    {
       "id": "IG-SL-Duplicate",
       "developerName": "Fouad Raheb",
       "sortId": 17,
@@ -1748,32 +1774,6 @@
       "versionDescription": "This update contains the following changes:\n\n- Fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top).\n- Feature Flags: fixed Try These picks missing on Instagram 458 (Instants, Friends Row, Custom Chat Themes and more), and picks turning on the wrong flags.\n- Fixed Instagram crashing a few seconds after launch on some accounts.\n\nBased on base app 458.0.0.",
       "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
       "size": 344646764
-    },
-    {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "跨平台短剧客户端",
-      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
-      "tintColor": "#0E7490",
-      "versions": [
-        {
-          "version": "3.8.2",
-          "buildVersion": "3.8.2",
-          "date": "2026-12-11T17:11:25Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-          "size": 8061957,
-          "sha256": "07ed18e13960488e50c148e7da4502e4356d6d76b55eb98e64fee00455a73adb",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "3.8.2",
-      "versionDate": "2026-12-11T17:11:25Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-      "size": 8061957
     },
     {
       "name": "iReloc",
@@ -2299,31 +2299,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
       "size": 31815793,
       "subtitle": "在 iOS 上运行 ARM64 Linux 应用和桌面环"
-    },
-    {
-      "name": "Simple Live",
-      "bundleIdentifier": "com.xycz.simple-live",
-      "developerName": "June6699",
-      "localizedDescription": "支持弹幕与 IPTV 的开源多平台直播聚合播放器——基于 Flutter，同一套代码覆盖手机、桌面与电视端。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/june6699-dart-simple-live.png",
-      "versions": [
-        {
-          "version": "1.13.4",
-          "buildVersion": "11304",
-          "date": "2026-11-29T09:34:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
-          "size": 31996317,
-          "sha256": "3845b1a451e8f240428a58e9766c918c01c25bda5c6ab8a5c15d7451887879b8",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "version": "1.13.4",
-      "versionDate": "2026-11-29T09:34:13Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
-      "size": 31996317,
-      "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器"
     },
     {
       "name": "Ruby",
@@ -3075,31 +3050,6 @@
       "size": 36249723,
       "subtitle": "把 Telegram 私人存储变成云盘",
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/ndgthuan-tdrive.png"
-    },
-    {
-      "name": "Melee-PC",
-      "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
-      "developerName": "999sian",
-      "localizedDescription": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原版游戏光盘的转储才能游玩。",
-      "versions": [
-        {
-          "version": "0.4.2",
-          "buildVersion": "13",
-          "date": "2026-10-21T00:08:51Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-iOS-arm64.ipa",
-          "size": 10181174,
-          "sha256": "48606074e4cc4874bb5186acb84a6bbdf30c206dd1bcfecffbdcd02819b5c275",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "version": "0.4.2",
-      "versionDate": "2026-10-21T00:08:51Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-iOS-arm64.ipa",
-      "size": 10181174,
-      "subtitle": "《任天堂明星大乱斗DX》的原生移植版 — 需要自行提供原",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/999sian-melee-pc.png"
     },
     {
       "name": "Roam Control",
