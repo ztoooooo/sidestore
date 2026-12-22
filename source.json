@@ -10,6 +10,431 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "VRCM",
+      "bundleIdentifier": "io.github.vrcmteam.vrcm",
+      "developerName": "vrcm-team",
+      "localizedDescription": "把 VRChat 社交带到手机上：好友网络、共同游玩记录、双向相册与见面名片。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vrcm-team-vrcm.png",
+      "versions": [
+        {
+          "version": "1.1.7",
+          "buildVersion": "12",
+          "date": "2026-12-22T22:26:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa",
+          "size": 27135355,
+          "sha256": "ee0e5f472a285f28ae10487c4468586f3d16180e75d714c8cc486a3a89ae41e5",
+          "minOSVersion": "15.3"
+        }
+      ],
+      "version": "1.1.7",
+      "versionDate": "2026-12-22T22:26:39Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa",
+      "size": 27135355,
+      "subtitle": "把 VRChat 社交带到手机上"
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "localizedDescription": "iOS 沙盒越权检测与侧载 IPA 审查工具，面向 iOS 26.2+ / 27.x。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kianuni-wqguard.png",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "29",
+          "date": "2026-12-22T18:52:31Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
+          "size": 2952060,
+          "sha256": "d690adafc19aab24b450c11d53c49d027344b9c25089366055a2f0c013835e4d",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.4.0",
+      "versionDate": "2026-12-22T18:52:31Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
+      "size": 2952060,
+      "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具"
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "hrydgard",
+      "localizedDescription": "开源 PSP 模拟器，在 iPhone 与 iPad 上运行 PlayStation Portable 游戏。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hrydgard-ppsspp.png",
+      "versions": [
+        {
+          "version": "20000.2.0",
+          "buildVersion": "20000.2.0",
+          "date": "2026-12-22T18:07:30Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "size": 20556282,
+          "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "20000.2.0",
+      "versionDate": "2026-12-22T18:07:30Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+      "size": 20556282,
+      "subtitle": "开源 PSP 模拟器"
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "localizedDescription": "iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huamidev-gestaltx.png",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
+      "subtitle": "iOS 27 MobileGestalt 编辑器"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
+      "versions": [
+        {
+          "version": "2.7.1",
+          "buildVersion": "1",
+          "date": "2026-12-22T15:27:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961,
+          "sha256": "f3e3098cd18e2fc76214b44b404f73164474fda0fd3a7e850b6cec2acf9aa375",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.7.1",
+      "versionDate": "2026-12-22T15:27:07Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+      "size": 8638961,
+      "subtitle": "iOS 26.0+ 美化工具箱"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
+      "versions": [
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22T12:24:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
+          "sha256": "b7ea6801a788bc3c912b222abfe83194766fa65a2137135dfda799ed5993e386",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.9.90",
+      "versionDate": "2026-12-22T12:24:13Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "size": 4304521,
+      "subtitle": "iOS 26/27 文件管理器（worse_query）"
+    },
+    {
+      "name": "VeneraNext",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/cyrilpeng-venera-next.png",
+      "versions": [
+        {
+          "version": "1.21.0",
+          "buildVersion": "260",
+          "date": "2026-12-22T12:14:47Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0+260.ipa",
+          "size": 22276471,
+          "sha256": "d4a51c0d8f45a74828362796a48b0c1a144bcadf04a744d15c8232c2c1805125",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.21.0",
+      "versionDate": "2026-12-22T12:14:47Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0+260.ipa",
+      "size": 22276471,
+      "subtitle": "基于 Flutter 的跨平台漫画阅读器"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
+      "versions": [
+        {
+          "version": "2.2.4",
+          "buildVersion": "1127",
+          "date": "2026-12-22T12:01:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+          "size": 26321235,
+          "sha256": "b1ec0f44052968781d659041951e242ebdf2eeca7156ee4f241a0b4a6428747e",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "version": "2.2.4",
+      "versionDate": "2026-12-22T12:01:28Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+      "size": 26321235,
+      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.1.2",
+          "buildVersion": "161",
+          "date": "2026-12-22T10:39:03Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+          "size": 24562638,
+          "sha256": "f899a7b0424d3b8c86f2290a61da018a04b9e5172a3837bb5cf0e580d29b8e9d",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.1.2",
+      "versionDate": "2026-12-22T10:39:03Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+      "size": 24562638,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T09:21:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "size": 70074513,
+          "sha256": "0f5143f8e3851acb8c3150dbfea957ace0531e30198ab297bc0a7571a36490e3",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.3.0",
+      "versionDate": "2026-12-22T09:21:21Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+      "size": 70074513,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "localizedDescription": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导出为 `.wqbackup` 包，恢复写前自动安全备份、写后哈希校验与失败回滚，清理只动所选 App 的缓存与临时目录。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hseons-wqmanager.png",
+      "versions": [
+        {
+          "version": "0.7.2",
+          "buildVersion": "14",
+          "date": "2026-12-22T04:30:47Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+          "size": 1878423,
+          "sha256": "48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.7.2",
+      "versionDate": "2026-12-22T04:30:47Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+      "size": 1878423,
+      "subtitle": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导"
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "developerName": "Eslzzyl",
+      "localizedDescription": "基于 SwiftUI 的 Pixiv 第三方客户端，支持插画、漫画与小说。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/eslzzyl-pixiv-swiftui.png",
+      "versions": [
+        {
+          "version": "0.17.2",
+          "buildVersion": "1",
+          "date": "2026-12-22T03:33:47Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "size": 13402745,
+          "sha256": "ad51e61287e57f7d1adf9e9a40e25dd96d81dd54c57f8af4c0800c7b644752af",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.17.2",
+      "versionDate": "2026-12-22T03:33:47Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+      "size": 13402745,
+      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "com.moviepilot.app",
+      "developerName": "jxxghp",
+      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
+      "versions": [
+        {
+          "version": "2.1.5",
+          "buildVersion": "51",
+          "date": "2026-12-22T02:16:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
+          "size": 31067285,
+          "sha256": "560c7ebdb6e02183c273eef0ab90eee6a29d79710a62bfb136f7bd4e09b4ed99",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.1.5",
+      "versionDate": "2026-12-22T02:16:07Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
+      "size": 31067285,
+      "subtitle": "MoviePilot 的 iOS 原生客户端"
+    },
+    {
+      "name": "Swift C001APK",
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "developerName": "AsrielXuwu",
+      "localizedDescription": "原生 SwiftUI 第三方酷安客户端，支持液态玻璃界面与收藏夹同步。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/asrielxuwu-swift-c001apk.png",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T02:08:57Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
+          "size": 11329022,
+          "sha256": "981885ae2415a81db58b46e4a6e13fd2b90b766bd594c56c50d5c62eb1ce29a7",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T02:08:57Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
+      "size": 11329022,
+      "subtitle": "原生 SwiftUI 第三方酷安客户端"
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "developerName": "owngoal-dev",
+      "localizedDescription": "在另一台 iGhostVT 设备上打开终端——用六位数字代码配对，通过局域网或自建中继访问。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "buildVersion": "465",
+          "date": "2026-12-22T01:39:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
+          "size": 7459039,
+          "sha256": "34d846e99b13a85904c5f4f1df99182d3fdf0ca770ea89c182d937fe7a329e86",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.7.4",
+      "versionDate": "2026-12-22T01:39:55Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
+      "size": 7459039,
+      "subtitle": "在另一台 iGhostVT 设备上打开终端"
+    },
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
+      "versions": [
+        {
+          "version": "2.4.7",
+          "buildVersion": "12582",
+          "date": "2026-12-22T01:27:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
+          "size": 46913203,
+          "sha256": "7204609608cb495a11f509747de499becf08e1b48a4950f18c6fa4e33b0b0f8d",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.4.7",
+      "versionDate": "2026-12-22T01:27:04Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
+      "size": 46913203,
+      "subtitle": "Xenia 的 Apple 向分支"
+    },
+    {
+      "name": "PortQuarry",
+      "bundleIdentifier": "dev.portquarry.ios",
+      "developerName": "atomsprout",
+      "localizedDescription": "用 ARMv7 解释器在现代 iPhone / iPad 上运行原版 iOS 6，无需 JIT。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
+      "versions": [
+        {
+          "version": "0.8.2",
+          "buildVersion": "87",
+          "date": "2026-12-21T23:04:40Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.2/PortQuarry-0.8.2-iOS-arm64-unsigned.ipa",
+          "size": 3529916,
+          "sha256": "be9bdcc71bb6c58f7f150210bd83cfd90c468dccb3119ce9360ec6f0089d64d7",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.8.2",
+      "versionDate": "2026-12-21T23:04:40Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.2/PortQuarry-0.8.2-iOS-arm64-unsigned.ipa",
+      "size": 3529916,
+      "subtitle": "用 ARMv7 解释器在现代 iPhone /"
+    },
+    {
       "name": "Melee-PC",
       "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
       "developerName": "999sian",
@@ -35,31 +460,6 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/999sian-melee-pc.png"
     },
     {
-      "name": "PortQuarry",
-      "bundleIdentifier": "dev.portquarry.ios",
-      "developerName": "atomsprout",
-      "localizedDescription": "用 ARMv7 解释器在现代 iPhone / iPad 上运行原版 iOS 6，无需 JIT。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/atomsprout-portquarry.png",
-      "versions": [
-        {
-          "version": "0.8.1",
-          "buildVersion": "86",
-          "date": "2026-12-21T22:14:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.1/PortQuarry-0.8.1-iOS-arm64-unsigned.ipa",
-          "size": 3529205,
-          "sha256": "2ea020d030011b1c2befec36506e140b5e90f4af7c949208d858d22645252e90",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.8.1",
-      "versionDate": "2026-12-21T22:14:10Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.1/PortQuarry-0.8.1-iOS-arm64-unsigned.ipa",
-      "size": 3529205,
-      "subtitle": "用 ARMv7 解释器在现代 iPhone /"
-    },
-    {
       "name": "YouProEXTRA",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "mrdrvt99",
@@ -83,56 +483,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
       "size": 158453359,
       "subtitle": "YouTube 增强版"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.2.8",
-          "buildVersion": "1",
-          "date": "2026-12-21T17:31:01Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-          "size": 70067686,
-          "sha256": "a7eb8f81541d040cc50712bf929a571a40329fdaff9a9d75f223cca7e9853811",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.2.8",
-      "versionDate": "2026-12-21T17:31:01Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-      "size": 70067686,
-      "subtitle": "开源侧载工具"
-    },
-    {
-      "name": "XeniOS",
-      "bundleIdentifier": "com.xenios.jp",
-      "developerName": "xenios-jp",
-      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
-      "versions": [
-        {
-          "version": "2.4.6",
-          "buildVersion": "12579",
-          "date": "2026-12-21T16:38:32Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.6-build-12579/xenios_ios_iphone_ipad.ipa",
-          "size": 46913181,
-          "sha256": "35da51dfcfe0ba4e0a0c12b2a985e075466132e389abbe6d3f49a1f752bc84e6",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.6",
-      "versionDate": "2026-12-21T16:38:32Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.6-build-12579/xenios_ios_iphone_ipad.ipa",
-      "size": 46913181,
-      "subtitle": "Xenia 的 Apple 向分支"
     },
     {
       "name": "果多",
@@ -181,31 +531,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
       "size": 21056800,
       "subtitle": "基于自定义规则的番剧采集APP"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.1.1",
-          "buildVersion": "160",
-          "date": "2026-12-21T13:07:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-          "size": 24542189,
-          "sha256": "0115f7e0c4d0595de6c18a8c7d433a4f65b49ff6f52b62798947ef0e464a02af",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.1.1",
-      "versionDate": "2026-12-21T13:07:22Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-      "size": 24542189,
-      "subtitle": "开源第三方抖音客户端"
     },
     {
       "name": "HGhubX",
@@ -282,31 +607,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
       "size": 35420463,
       "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器"
-    },
-    {
-      "name": "Pixiv-SwiftUI",
-      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
-      "developerName": "Eslzzyl",
-      "localizedDescription": "基于 SwiftUI 的 Pixiv 第三方客户端，支持插画、漫画与小说。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/eslzzyl-pixiv-swiftui.png",
-      "versions": [
-        {
-          "version": "0.17.1",
-          "buildVersion": "1",
-          "date": "2026-12-21T02:55:32Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
-          "size": 13400842,
-          "sha256": "505576d82d23dea35e3c388a6f06b6c969147ef108499e70a3f4e1d3067d1f72",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.17.1",
-      "versionDate": "2026-12-21T02:55:32Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
-      "size": 13400842,
-      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
     },
     {
       "name": "i短剧",
@@ -407,56 +707,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
       "size": 2621336,
       "subtitle": "基于 hotd0g 沙盒逃逸的系统外观定制工具"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
-      "versions": [
-        {
-          "version": "2.6.2",
-          "buildVersion": "1",
-          "date": "2026-12-20T16:20:07Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-          "size": 8206274,
-          "sha256": "531925688785d4709693d50b35969cb69576b8e1bdee61e095a25020fe2d7c08",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.6.2",
-      "versionDate": "2026-12-20T16:20:07Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-      "size": 8206274,
-      "subtitle": "iOS 26.0+ 美化工具箱"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
-      "versions": [
-        {
-          "version": "0.9.80",
-          "buildVersion": "143",
-          "date": "2026-12-20T15:32:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "size": 4250537,
-          "sha256": "426153a269666d9209240994b8edf4e5ac6aa1824dea0a3a1adbb053257d20ff",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.9.80",
-      "versionDate": "2026-12-20T15:32:46Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-      "size": 4250537,
-      "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
       "name": "BiliFast",
@@ -584,31 +834,6 @@
       "subtitle": "Flutter + Rust 音乐应用"
     },
     {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
-      "versions": [
-        {
-          "version": "2.2.3",
-          "buildVersion": "1040",
-          "date": "2026-12-18T13:23:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-          "size": 25320689,
-          "sha256": "482b62ebe6569c1cba7b6ac7633729d641bce306ae8a77e8f9dbd914ea6cff86",
-          "minOSVersion": "26.1"
-        }
-      ],
-      "version": "2.2.3",
-      "versionDate": "2026-12-18T13:23:52Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-      "size": 25320689,
-      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
-    },
-    {
       "name": "iBuilder",
       "bundleIdentifier": "dev.ibuilder.app",
       "developerName": "Absenti",
@@ -708,31 +933,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
       "size": 7873312,
       "subtitle": "直板也要玻璃"
-    },
-    {
-      "name": "VeneraNext",
-      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
-      "developerName": "CyrilPeng",
-      "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/cyrilpeng-venera-next.png",
-      "versions": [
-        {
-          "version": "1.20.2",
-          "buildVersion": "259",
-          "date": "2026-12-18T04:50:27Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa",
-          "size": 22168163,
-          "sha256": "7d2396728ec0fb7b23eeaddc83d69a233d25615456d3beb63cf1446a00731d9e",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "version": "1.20.2",
-      "versionDate": "2026-12-18T04:50:27Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa",
-      "size": 22168163,
-      "subtitle": "基于 Flutter 的跨平台漫画阅读器"
     },
     {
       "name": "AnimeFlow",
@@ -909,31 +1109,6 @@
       "subtitle": "PosterBoard 壁纸工具"
     },
     {
-      "name": "MoviePilot",
-      "bundleIdentifier": "com.moviepilot.app",
-      "developerName": "jxxghp",
-      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
-      "versions": [
-        {
-          "version": "2.1.4",
-          "buildVersion": "50",
-          "date": "2026-12-17T05:52:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-legacy-unsigned.ipa",
-          "size": 30537621,
-          "sha256": "5c5c359595f6d28b1a0c68409c1cd54f5b95a48733dccadcf161075a4b55972e",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "2.1.4",
-      "versionDate": "2026-12-17T05:52:12Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-legacy-unsigned.ipa",
-      "size": 30537621,
-      "subtitle": "MoviePilot 的 iOS 原生客户端"
-    },
-    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -957,56 +1132,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
       "size": 2293453,
       "subtitle": "支持 16 个平台的本地媒体下载器"
-    },
-    {
-      "name": "PPSSPP",
-      "bundleIdentifier": "org.ppsspp.ppsspp",
-      "developerName": "hrydgard",
-      "localizedDescription": "开源 PSP 模拟器，在 iPhone 与 iPad 上运行 PlayStation Portable 游戏。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hrydgard-ppsspp.png",
-      "versions": [
-        {
-          "version": "20000.1.0",
-          "buildVersion": "20000.1.0",
-          "date": "2026-12-16T20:55:29Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-          "size": 20507061,
-          "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "20000.1.0",
-      "versionDate": "2026-12-16T20:55:29Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-      "size": 20507061,
-      "subtitle": "开源 PSP 模拟器"
-    },
-    {
-      "name": "Ghost Remote",
-      "bundleIdentifier": "wiki.qaq.GhostRemote",
-      "developerName": "owngoal-dev",
-      "localizedDescription": "在另一台 iGhostVT 设备上打开终端——用六位数字代码配对，通过局域网或自建中继访问。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
-      "versions": [
-        {
-          "version": "1.7.3",
-          "buildVersion": "464",
-          "date": "2026-12-16T19:00:49Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
-          "size": 7457780,
-          "sha256": "95abd3269b5f8619fe178192054c7171acbe933a6b415d8da20d93ad0b05dba9",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.7.3",
-      "versionDate": "2026-12-16T19:00:49Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
-      "size": 7457780,
-      "subtitle": "在另一台 iGhostVT 设备上打开终端"
     },
     {
       "name": "ZhihuMinusMinus",
@@ -1344,31 +1469,6 @@
       "subtitle": "基于 hotd0g 修改 iOS 27 显示分辨率"
     },
     {
-      "name": "WQGuard",
-      "bundleIdentifier": "com.wqguard.app",
-      "developerName": "Kianuni",
-      "localizedDescription": "iOS 沙盒越权检测与侧载 IPA 审查工具，面向 iOS 26.2+ / 27.x。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kianuni-wqguard.png",
-      "versions": [
-        {
-          "version": "1.3.7",
-          "buildVersion": "28",
-          "date": "2026-12-14T06:27:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
-          "size": 2790172,
-          "sha256": "6c06e737535171ab0ae7d6c5ff18bfd814bf01db9d28cf4c3e097c086a8a1e20",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.3.7",
-      "versionDate": "2026-12-14T06:27:38Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
-      "size": 2790172,
-      "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具"
-    },
-    {
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
@@ -1630,31 +1730,6 @@
       "subtitle": "跨平台番剧聚合与弹幕客户端"
     },
     {
-      "name": "Swift C001APK",
-      "bundleIdentifier": "app.asxw.s001.ios",
-      "developerName": "AsrielXuwu",
-      "localizedDescription": "原生 SwiftUI 第三方酷安客户端，支持液态玻璃界面与收藏夹同步。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/asrielxuwu-swift-c001apk.png",
-      "versions": [
-        {
-          "version": "2.5.2",
-          "buildVersion": "1",
-          "date": "2026-12-12T09:51:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
-          "size": 10450528,
-          "sha256": "1821436285a171c98667a94adb7b22d0037e64eebfe839076bdd01095162bbd3",
-          "minOSVersion": "26.1"
-        }
-      ],
-      "version": "2.5.2",
-      "versionDate": "2026-12-12T09:51:33Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
-      "size": 10450528,
-      "subtitle": "原生 SwiftUI 第三方酷安客户端"
-    },
-    {
       "name": "Kumone",
       "bundleIdentifier": "sb.moe.kumone-ios",
       "developerName": "missuo",
@@ -1799,31 +1874,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
       "size": 6845016,
       "subtitle": "虚拟配件定位模拟器 — 在 iPhone 上模拟"
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "localizedDescription": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导出为 `.wqbackup` 包，恢复写前自动安全备份、写后哈希校验与失败回滚，清理只动所选 App 的缓存与临时目录。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hseons-wqmanager.png",
-      "versions": [
-        {
-          "version": "0.7.1",
-          "buildVersion": "10",
-          "date": "2026-12-10T10:02:06Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-          "size": 1725248,
-          "sha256": "30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.7.1",
-      "versionDate": "2026-12-10T10:02:06Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-      "size": 1725248,
-      "subtitle": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导"
     },
     {
       "name": "LSX4",
@@ -2677,31 +2727,6 @@
       "subtitle": "原生 iOS Linux.do 客户端"
     },
     {
-      "name": "VRCM",
-      "bundleIdentifier": "io.github.vrcmteam.vrcm",
-      "developerName": "vrcm-team",
-      "localizedDescription": "把 VRChat 社交带到手机上：好友网络、共同游玩记录、双向相册与见面名片。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vrcm-team-vrcm.png",
-      "versions": [
-        {
-          "version": "1.1.6",
-          "buildVersion": "11",
-          "date": "2026-11-16T13:50:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
-          "size": 23232985,
-          "sha256": "af87c1b41f05a3262f6f6200a5b774930aa3e784cbe85f1f12070ba7b6c009a8",
-          "minOSVersion": "15.3"
-        }
-      ],
-      "version": "1.1.6",
-      "versionDate": "2026-11-16T13:50:14Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
-      "size": 23232985,
-      "subtitle": "把 VRChat 社交带到手机上"
-    },
-    {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "developerName": "bggRGjQaUbCoE",
@@ -2750,31 +2775,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
       "size": 9034290,
       "subtitle": "开源网盘与短视频解析下载器"
-    },
-    {
-      "name": "GestaltX",
-      "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huamidev",
-      "localizedDescription": "iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huamidev-gestaltx.png",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "buildVersion": "11140102",
-          "date": "2026-11-13T16:46:05Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794,
-          "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "1.1.1",
-      "versionDate": "2026-11-13T16:46:05Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794,
-      "subtitle": "iOS 27 MobileGestalt 编辑器"
     },
     {
       "name": "OpenParsec",
