@@ -1,5 +1,104 @@
 [
   {
+    "date": "2026-12-23",
+    "syncedAt": "2026-12-23T06:59:24+08:00",
+    "appsTotal": 152,
+    "updated": [
+      {
+        "name": "VRCM",
+        "from": "1.1.6",
+        "to": "1.1.7"
+      },
+      {
+        "name": "WQGuard",
+        "from": "1.3.7",
+        "to": "1.4.0"
+      },
+      {
+        "name": "PPSSPP",
+        "from": "20000.1.0",
+        "to": "20000.2.0"
+      },
+      {
+        "name": "GestaltX",
+        "from": "1.1.1",
+        "to": "1.2.4"
+      },
+      {
+        "name": "Samae",
+        "from": "2.6.2",
+        "to": "2.7.1"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.80",
+        "to": "0.9.90"
+      },
+      {
+        "name": "VeneraNext",
+        "from": "1.20.2",
+        "to": "1.21.0"
+      },
+      {
+        "name": "cilicili",
+        "from": "2.2.3",
+        "to": "2.2.4"
+      },
+      {
+        "name": "DouDuo",
+        "from": "3.1.1",
+        "to": "3.1.2"
+      },
+      {
+        "name": "APP",
+        "from": "3.2.8",
+        "to": "3.3.0"
+      },
+      {
+        "name": "WQManager",
+        "from": "0.7.1",
+        "to": "0.7.2"
+      },
+      {
+        "name": "Pixiv-SwiftUI",
+        "from": "0.17.1",
+        "to": "0.17.2"
+      },
+      {
+        "name": "MoviePilot",
+        "from": "2.1.4",
+        "to": "2.1.5"
+      },
+      {
+        "name": "Swift C001APK",
+        "from": "2.5.2",
+        "to": "3.0.0"
+      },
+      {
+        "name": "Ghost Remote",
+        "from": "1.7.3",
+        "to": "1.7.4"
+      },
+      {
+        "name": "XeniOS",
+        "from": "2.4.6",
+        "to": "2.4.7"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.8.1",
+        "to": "0.8.2"
+      }
+    ],
+    "failed": [
+      "BCD",
+      "BiliSponsorBlock",
+      "CoolapkDesktop"
+    ],
+    "pushed": true,
+    "note": "无 open issue。WQManager 0.7.2 包名由 mumu.pduola.WQManager 变为 mumu.pduola.HDManager、最低 iOS 由 26.0 降至 16.0。BCD 上游仓库仍返回 404，CoolapkDesktop 最新 v1.51.3 仍无 IPA，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，三者均未在源内；应用总数保持 152。"
+  },
+  {
     "date": "2026-12-22",
     "syncedAt": "2026-12-22T06:59:04+08:00",
     "appsTotal": 152,
