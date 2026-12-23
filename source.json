@@ -10,6 +10,342 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "localizedDescription": "实验性 Gecko 内核 iOS 浏览器，不走 WebKit。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/minh-ton-reynard-browser.png",
+      "versions": [
+        {
+          "version": "0.26.1",
+          "buildVersion": "53bdb20",
+          "date": "2026-12-23T20:09:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+          "size": 111471940,
+          "sha256": "7dd76e4dbf43e80953e1e966b32f90511a39031e3fe5a912736d17c58949bede",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "version": "0.26.1",
+      "versionDate": "2026-12-23T20:09:29Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+      "size": 111471940,
+      "subtitle": "实验性 Gecko 内核 iOS 浏览器"
+    },
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "localizedDescription": "在 iPhone 上把 Switch 游戏构建成原生 iOS 应用——用你自己的游戏转储在手机上完成打包。需要 A14 或更新芯片、iOS 26。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
+      "versions": [
+        {
+          "version": "0.2.7",
+          "buildVersion": "202612231818",
+          "date": "2026-12-23T18:20:36Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+          "size": 113509728,
+          "sha256": "4dd725b27e9344a95a64fc6ca1393da8e86c95606bd31105849dce08769d7f90",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.2.7",
+      "versionDate": "2026-12-23T18:20:36Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+      "size": 113509728,
+      "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
+      "versions": [
+        {
+          "version": "0.9.91",
+          "buildVersion": "160",
+          "date": "2026-12-23T14:59:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774,
+          "sha256": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.9.91",
+      "versionDate": "2026-12-23T14:59:39Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+      "size": 4370774,
+      "subtitle": "iOS 26/27 文件管理器（worse_query）"
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语）",
+      "localizedDescription": "Erosion-CN 是面向 iOS / iPadOS 26.0 ~ 27.4 beta 的中英双语系统配置与 MobileGestalt 工具箱（防白苹果安全加固版）。\n\n• 原位覆盖写入（pwrite + F_FULLFSYNC）与写后读回校验，防止重启反弹与 0 字节损坏\n• 无损 CoreFoundation 类型直通，避免编辑后相机取景黑屏\n• 运行时动态解析 libMobileGestalt.dylib 槽位，双金库 SHA-256 备份一键恢复原厂\n• 支持国行 Apple 智能解锁、海外 eSIM 与 FaceTime 音频开启、应用存档备份、开屏广告缓存锁死、缓存清理与电池/崩溃诊断\n\n签名要求：安装时需保留 App Group 权限（SideStore / AltStore / Feather 默认支持；若在 27.3+ 的 LiveContainer 内运行，需额外配置一个空备用 App Group）。\n\nBilingual (English + Simplified Chinese) bootloop-hardened MobileGestalt & cross-container toolkit for iOS/iPadOS 26.0 - 27.4 beta. Requires at least one App Group entitlement when signing.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "tintColor": "#CF7D46",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "buildVersion": "38",
+      "versions": [
+        {
+          "version": "1.0.13",
+          "buildVersion": "38",
+          "date": "2026-12-23T14:54:03Z",
+          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步内置 `AppleFlow v1.0.5` 分流规则，兼容 `< 27.3` 与 `27.3+`。\n\n#### English\n- Fixed a `-[__NSArray0 addObject:]` crash when opening `MobileGestalt` on `iOS 27.3 / 27.3.1 / 27.4 beta` without a usable `App Group` container, replacing the crash with a pre-flight check and clear resigning instructions.\n- Moved initial `MobileGestalt` sandbox authorization off the main thread with an inline progress indicator (#121), and displayed the backed-up OS build number (e.g. `24C101`) in the Factory Backup row.\n- Added Cainiao (`com.cainiao.cnwireless`) video splash-ad cache blocking rule (#120).\n- Synced built-in `AppleFlow v1.0.5` routing rules across `< 27.3` and `27.3+`.\n\n### 构建校验 / Checksum\n- File: `Erosion_v1.0.13_Bilingual.ipa` (`7195573` bytes)\n- SHA-256: `015f6af2783d0b82c895d01058bff4332be1438d890722b4dce3f3871cf3d477`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+          "size": 7195573,
+          "sha256": "015f6af2783d0b82c895d01058bff4332be1438d890722b4dce3f3871cf3d477",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.13",
+      "versionDate": "2026-12-23T14:54:03Z",
+      "versionDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步内置 `AppleFlow v1.0.5` 分流规则，兼容 `< 27.3` 与 `27.3+`。\n\n#### English\n- Fixed a `-[__NSArray0 addObject:]` crash when opening `MobileGestalt` on `iOS 27.3 / 27.3.1 / 27.4 beta` without a usable `App Group` container, replacing the crash with a pre-flight check and clear resigning instructions.\n- Moved initial `MobileGestalt` sandbox authorization off the main thread with an inline progress indicator (#121), and displayed the backed-up OS build number (e.g. `24C101`) in the Factory Backup row.\n- Added Cainiao (`com.cainiao.cnwireless`) video splash-ad cache blocking rule (#120).\n- Synced built-in `AppleFlow v1.0.5` routing rules across `< 27.3` and `27.3+`.\n\n### 构建校验 / Checksum\n- File: `Erosion_v1.0.13_Bilingual.ipa` (`7195573` bytes)\n- SHA-256: `015f6af2783d0b82c895d01058bff4332be1438d890722b4dce3f3871cf3d477`",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+      "size": 7195573
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "localizedDescription": "iOS 沙盒越权检测与侧载 IPA 审查工具，面向 iOS 26.2+ / 27.x。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kianuni-wqguard.png",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "31",
+          "date": "2026-12-23T14:39:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+          "size": 3027285,
+          "sha256": "7e1e7f160a45b4e9a5153053ff30a229f1d77ab043c102165b7e98c9dc356ba3",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.4.2",
+      "versionDate": "2026-12-23T14:39:25Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+      "size": 3027285,
+      "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "localizedDescription": "把 iPhone 与你的电脑合为一台工作台——共享屏幕、文件、剪贴板、通知与摄像头，一套鼠标键盘通用，支持 Wi-Fi、USB 与蓝牙连接。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/inukaasith-twindesk.png",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "154",
+          "date": "2026-12-23T14:10:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
+          "size": 5707204,
+          "sha256": "16ded6d1732fc26e9f13f1d7352a57889da874206a58e19378f57708a3e78280",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "3.4.0",
+      "versionDate": "2026-12-23T14:10:53Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
+      "size": 5707204,
+      "subtitle": "把 iPhone 与你的电脑合为一台工作台"
+    },
+    {
+      "name": "NusaNX",
+      "bundleIdentifier": "com.nusanx.studio",
+      "developerName": "optimalabsistem",
+      "localizedDescription": "在设备上把 Switch 游戏容器转换为原生 iOS/iPadOS 应用——本地解密 .nsp/.xci 并打包成可安装的 .ipa，Switch 着色器直接翻译为 Apple Metal。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/optimalabsistem-nusanx.png",
+      "versions": [
+        {
+          "version": "0.5",
+          "buildVersion": "50",
+          "date": "2026-12-23T13:15:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
+          "size": 12739643,
+          "sha256": "ac3c869347907f7b6e09bab939de1a2c63f992cf68a54623f2bc5cc33fec48da",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.5",
+      "versionDate": "2026-12-23T13:15:07Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5/NusaNX.0.5.ipa",
+      "size": 12739643,
+      "subtitle": "在设备上把 Switch 游戏容器转换为原生"
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "breeze-project-org",
+      "localizedDescription": "使用 Flutter 构建的开源漫画阅读器，通过插件接入多个漫画源。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/breeze-project-org-breeze.png",
+      "versions": [
+        {
+          "version": "3.1.5",
+          "buildVersion": "2228",
+          "date": "2026-12-23T10:23:15Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872,
+          "sha256": "dd484cbef44a0af39f19c88235abdfff5f8d6567a3f1cbbc96a5f62922ca07da",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.1.5",
+      "versionDate": "2026-12-23T10:23:15Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+      "size": 29619872,
+      "subtitle": "使用 Flutter 构建的开源漫画阅读器"
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "localizedDescription": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导出为 `.wqbackup` 包，恢复写前自动安全备份、写后哈希校验与失败回滚，清理只动所选 App 的缓存与临时目录。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hseons-wqmanager.png",
+      "versions": [
+        {
+          "version": "0.7.3",
+          "buildVersion": "15",
+          "date": "2026-12-23T08:08:16Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+          "size": 1885247,
+          "sha256": "128e28e571e720069c0923f981f14e29a7a55b89c49b66806fb8858f394a867f",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.7.3",
+      "versionDate": "2026-12-23T08:08:16Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+      "size": 1885247,
+      "subtitle": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导"
+    },
+    {
+      "name": "GlassForSlabs",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "localizedDescription": "直板也要玻璃：为直板 iPhone 单独或批量开启微信、QQ、小红书、B 站等应用的液态玻璃效果，支持状态检查与还原；基于 hotd0g，需 iOS 26.0+。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vincentgan260-glassforslabs.png",
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "25",
+          "date": "2026-12-23T07:21:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+          "size": 8179061,
+          "sha256": "67e40555785efcc41fe964d4d1c5571c7539816148827184fff346591a05fc9f",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.2",
+      "versionDate": "2026-12-23T07:21:46Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+      "size": 8179061,
+      "subtitle": "直板也要玻璃"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
+      "versions": [
+        {
+          "version": "1.0.38",
+          "buildVersion": "39",
+          "date": "2026-12-23T06:35:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536,
+          "sha256": "3a575ecb4fc6d930bf17c12f4056520683f57c7ce15c2d9dc7db7c396487f41d",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.38",
+      "versionDate": "2026-12-23T06:35:37Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+      "size": 55813536,
+      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "跨平台短剧客户端",
+      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
+      "tintColor": "#0E7490",
+      "versions": [
+        {
+          "version": "3.9.3",
+          "buildVersion": "3.9.3",
+          "date": "2026-12-23T01:06:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "size": 8208212,
+          "sha256": "7ff4a70b43f8b90ffc56e003df85fb4e215f7d66f3340facc240328a0a1021a8",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.9.3",
+      "versionDate": "2026-12-23T01:06:10Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+      "size": 8208212
+    },
+    {
+      "name": "RewindBox",
+      "bundleIdentifier": "com.neogamelab.neostation",
+      "developerName": "TarbleFR",
+      "localizedDescription": "独立维护的 NeoStation iOS 分支，内嵌 Libretro、MeloNX、Dolphin、ARMSX2 与 RPCS3。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/tarblefr-rewindbox.png",
+      "versions": [
+        {
+          "version": "0.0.12",
+          "buildVersion": "968",
+          "date": "2026-12-23T00:07:43Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+          "size": 373145082,
+          "sha256": "64651bde7006b63d50312f549a23354c343b9bfb99b18d5e140525f4bfd7f11c",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "0.0.12",
+      "versionDate": "2026-12-23T00:07:43Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+      "size": 373145082,
+      "subtitle": "独立维护的 NeoStation iOS 分支"
+    },
+    {
       "name": "VRCM",
       "bundleIdentifier": "io.github.vrcmteam.vrcm",
       "developerName": "vrcm-team",
@@ -33,31 +369,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa",
       "size": 27135355,
       "subtitle": "把 VRChat 社交带到手机上"
-    },
-    {
-      "name": "WQGuard",
-      "bundleIdentifier": "com.wqguard.app",
-      "developerName": "Kianuni",
-      "localizedDescription": "iOS 沙盒越权检测与侧载 IPA 审查工具，面向 iOS 26.2+ / 27.x。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kianuni-wqguard.png",
-      "versions": [
-        {
-          "version": "1.4.0",
-          "buildVersion": "29",
-          "date": "2026-12-22T18:52:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
-          "size": 2952060,
-          "sha256": "d690adafc19aab24b450c11d53c49d027344b9c25089366055a2f0c013835e4d",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.4.0",
-      "versionDate": "2026-12-22T18:52:31Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
-      "size": 2952060,
-      "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具"
     },
     {
       "name": "PPSSPP",
@@ -133,31 +444,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
       "size": 8638961,
       "subtitle": "iOS 26.0+ 美化工具箱"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
-      "versions": [
-        {
-          "version": "0.9.90",
-          "buildVersion": "144",
-          "date": "2026-12-22T12:24:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-          "size": 4304521,
-          "sha256": "b7ea6801a788bc3c912b222abfe83194766fa65a2137135dfda799ed5993e386",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T12:24:13Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-      "size": 4304521,
-      "subtitle": "iOS 26/27 文件管理器（worse_query）"
     },
     {
       "name": "VeneraNext",
@@ -258,31 +544,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
       "size": 70074513,
       "subtitle": "开源侧载工具"
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.HDManager",
-      "developerName": "hseons",
-      "localizedDescription": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导出为 `.wqbackup` 包，恢复写前自动安全备份、写后哈希校验与失败回滚，清理只动所选 App 的缓存与临时目录。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hseons-wqmanager.png",
-      "versions": [
-        {
-          "version": "0.7.2",
-          "buildVersion": "14",
-          "date": "2026-12-22T04:30:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-          "size": 1878423,
-          "sha256": "48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.7.2",
-      "versionDate": "2026-12-22T04:30:47Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-      "size": 1878423,
-      "subtitle": "无需越狱的 App 数据备份与缓存清理工具 — 备份可导"
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -533,32 +794,6 @@
       "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "跨平台短剧客户端",
-      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
-      "tintColor": "#0E7490",
-      "versions": [
-        {
-          "version": "3.9.2",
-          "buildVersion": "3.9.2",
-          "date": "2026-12-21T13:01:23Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
-          "size": 8202814,
-          "sha256": "3d05fc0649b1f85145d90c5830edeeb1727c3066d5ebbc4575cf2e5692025211",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "3.9.2",
-      "versionDate": "2026-12-21T13:01:23Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
-      "size": 8202814
-    },
-    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -607,31 +842,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
       "size": 35420463,
       "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "localizedDescription": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/my-name-is-alan-iduanju.png",
-      "versions": [
-        {
-          "version": "1.0.37",
-          "buildVersion": "38",
-          "date": "2026-12-20T19:11:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "size": 55802529,
-          "sha256": "81548833ff840128ddef6304b6f858861acd4a33a81f4e7a22abf0b09492ef47",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.0.37",
-      "versionDate": "2026-12-20T19:11:12Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-      "size": 55802529,
-      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
       "name": "AnymeX",
@@ -834,31 +1044,6 @@
       "subtitle": "Flutter + Rust 音乐应用"
     },
     {
-      "name": "iBuilder",
-      "bundleIdentifier": "dev.ibuilder.app",
-      "developerName": "Absenti",
-      "localizedDescription": "在 iPhone 上把 Switch 游戏构建成原生 iOS 应用——用你自己的游戏转储在手机上完成打包。需要 A14 或更新芯片、iOS 26。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
-      "versions": [
-        {
-          "version": "0.2.6",
-          "buildVersion": "202612181150",
-          "date": "2026-12-18T12:34:56Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
-          "size": 112614912,
-          "sha256": "c2d4105a338a1bc3cdd1d042bd3346a7054ffce13980da4a5690c91e1c89a057",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.2.6",
-      "versionDate": "2026-12-18T12:34:56Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
-      "size": 112614912,
-      "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
-    },
-    {
       "name": "有个果（测试版 v0.2.3-beta.1）",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "",
@@ -908,31 +1093,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
       "size": 8885860,
       "subtitle": "记录邮箱和手机号绑定的各类账号 — 支持卡包视图"
-    },
-    {
-      "name": "GlassForSlabs",
-      "bundleIdentifier": "com.vct.glassforslabs",
-      "developerName": "VincentGan260",
-      "localizedDescription": "直板也要玻璃：为直板 iPhone 单独或批量开启微信、QQ、小红书、B 站等应用的液态玻璃效果，支持状态检查与还原；基于 hotd0g，需 iOS 26.0+。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vincentgan260-glassforslabs.png",
-      "versions": [
-        {
-          "version": "2.1.1",
-          "buildVersion": "22",
-          "date": "2026-12-18T07:47:44Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
-          "size": 7873312,
-          "sha256": "3b3d5882ab7f750982b0841b618cb6cc9271bf0311f4b745c4a0d3ac4fd5fb37",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.1.1",
-      "versionDate": "2026-12-18T07:47:44Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
-      "size": 7873312,
-      "subtitle": "直板也要玻璃"
     },
     {
       "name": "AnimeFlow",
@@ -1234,41 +1394,6 @@
       "subtitle": "基于 idevice 的本机 JIT 开启器与开发者工具"
     },
     {
-      "name": "Erosion-CN",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语）",
-      "localizedDescription": "Erosion-CN 是面向 iOS / iPadOS 27.0–27.2.1 & 27.3 beta 1（及 26.x 部分功能）的中英双语系统配置与 MobileGestalt 研究工具箱（防白苹果安全加固版）。\n\n• 原位覆盖写入（pwrite + F_FULLFSYNC）与写后全量读回校验，杜绝重启反弹与 0 字节白苹果\n• 无损 CoreFoundation 类型直通，根治相机取景黑屏\n• 运行时动态解析 libMobileGestalt.dylib 槽位 + 双金库 SHA-256 备份一键恢复原厂\n• 支持国行 Apple 智能解锁、海外 eSIM 与 FaceTime 音频开启、应用存档备份、缓存清理与电池/崩溃诊断\n\n⚠️ 签名要求：安装时请务必保留 App Group 权限（SideStore / AltStore / Feather 默认支持）。\n\nBilingual (English + Simplified Chinese) bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "tintColor": "#CF7D46",
-      "category": "utilities",
-      "screenshots": [],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      },
-      "buildVersion": "36",
-      "versions": [
-        {
-          "version": "1.0.11",
-          "buildVersion": "36",
-          "date": "2026-12-16T03:08:01Z",
-          "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed Verbose Section Footers & Internal Key Subtitles / 移除长段原理脚注与内部键名副标题**：Cleaned up multi-line technical essays and internal symbol/flag names across Home, Tweaks, Settings, MobileGestalt, Lock-Screen Config, Splash Ad Blocker, Cache Cleaner, and Diagnostics views; detailed notes remain accessible on demand via each item's `(i)` info popup.\n   - **Removed `[Beta]` Prefix Clutter & Redundant Healthy-State Rows / 去除常驻测试标签与无异常占位行**：Stripped repetitive `[测试特性]` / `[测试]` prefixes across feature lists, and collapsed healthy dynamic-offset rows and permanently guarded high-risk experimental toggles from the main list by default (auto-surfacing on conflicts or when *Show Hidden Tweaks* is enabled; full offset calibration report moved to *Gestalt Settings → View Dynamic Cache Offsets*), while preserving 100% of hardware guardrails and bilingual EN/ZH support.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.11_Bilingual.ipa` (`7,104,594` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "size": 7104594,
-          "sha256": "9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "1.0.11",
-      "versionDate": "2026-12-16T03:08:01Z",
-      "versionDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed Verbose Section Footers & Internal Key Subtitles / 移除长段原理脚注与内部键名副标题**：Cleaned up multi-line technical essays and internal symbol/flag names across Home, Tweaks, Settings, MobileGestalt, Lock-Screen Config, Splash Ad Blocker, Cache Cleaner, and Diagnostics views; detailed notes remain accessible on demand via each item's `(i)` info popup.\n   - **Removed `[Beta]` Prefix Clutter & Redundant Healthy-State Rows / 去除常驻测试标签与无异常占位行**：Stripped repetitive `[测试特性]` / `[测试]` prefixes across feature lists, and collapsed healthy dynamic-offset rows and permanently guarded high-risk experimental toggles from the main list by default (auto-surfacing on conflicts or when *Show Hidden Tweaks* is enabled; full offset calibration report moved to *Gestalt Settings → View Dynamic Cache Offsets*), while preserving 100% of hardware guardrails and bilingual EN/ZH support.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.11_Bilingual.ipa` (`7,104,594` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c`",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-      "size": 7104594
-    },
-    {
       "name": "iRAM+",
       "bundleIdentifier": "novadev.iram-plus",
       "developerName": "NexSideloading",
@@ -1342,56 +1467,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
       "size": 22798634,
       "subtitle": "iOS 端本地应用签名与安装工具 — Feather 分"
-    },
-    {
-      "name": "Reynard Browser",
-      "bundleIdentifier": "com.minh-ton.Reynard",
-      "developerName": "minh-ton",
-      "localizedDescription": "实验性 Gecko 内核 iOS 浏览器，不走 WebKit。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/minh-ton-reynard-browser.png",
-      "versions": [
-        {
-          "version": "0.25.1",
-          "buildVersion": "b23e5be",
-          "date": "2026-12-15T15:21:21Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
-          "size": 111193083,
-          "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "version": "0.25.1",
-      "versionDate": "2026-12-15T15:21:21Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
-      "size": 111193083,
-      "subtitle": "实验性 Gecko 内核 iOS 浏览器"
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "InukaAsith",
-      "localizedDescription": "把 iPhone 与你的电脑合为一台工作台——共享屏幕、文件、剪贴板、通知与摄像头，一套鼠标键盘通用，支持 Wi-Fi、USB 与蓝牙连接。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/inukaasith-twindesk.png",
-      "versions": [
-        {
-          "version": "3.3.5",
-          "buildVersion": "132",
-          "date": "2026-12-15T04:14:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-          "size": 4517062,
-          "sha256": "7d65403c7529bd1ceac6c7db5d92696d9a0351109ba390cf3066b37b5f615abb",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "3.3.5",
-      "versionDate": "2026-12-15T04:14:39Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-      "size": 4517062,
-      "subtitle": "把 iPhone 与你的电脑合为一台工作台"
     },
     {
       "name": "JoyComic",
@@ -1493,31 +1568,6 @@
       "versionDescription": "",
       "downloadURL": "https://gh-proxy.com/https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
       "size": 11253583
-    },
-    {
-      "name": "Breeze",
-      "bundleIdentifier": "com.zephyr.breeze",
-      "developerName": "breeze-project-org",
-      "localizedDescription": "使用 Flutter 构建的开源漫画阅读器，通过插件接入多个漫画源。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/breeze-project-org-breeze.png",
-      "versions": [
-        {
-          "version": "3.1.4",
-          "buildVersion": "2227",
-          "date": "2026-12-14T03:13:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-          "size": 29177806,
-          "sha256": "c39629475018685e1100ba2c4ae430728ce85b554d644e116426412306551dba",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "3.1.4",
-      "versionDate": "2026-12-14T03:13:46Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-      "size": 29177806,
-      "subtitle": "使用 Flutter 构建的开源漫画阅读器"
     },
     {
       "name": "iap2loc",
@@ -1641,31 +1691,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.7/IPA-Decrypt-iOS-1.1.5-unsigned.ipa",
       "size": 100203661,
       "subtitle": "开源工具"
-    },
-    {
-      "name": "NusaNX",
-      "bundleIdentifier": "com.nusanx.studio",
-      "developerName": "optimalabsistem",
-      "localizedDescription": "在设备上把 Switch 游戏容器转换为原生 iOS/iPadOS 应用——本地解密 .nsp/.xci 并打包成可安装的 .ipa，Switch 着色器直接翻译为 Apple Metal。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/optimalabsistem-nusanx.png",
-      "versions": [
-        {
-          "version": "0.4",
-          "buildVersion": "40",
-          "date": "2026-12-13T03:28:35Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
-          "size": 12293158,
-          "sha256": "ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.4",
-      "versionDate": "2026-12-13T03:28:35Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
-      "size": 12293158,
-      "subtitle": "在设备上把 Switch 游戏容器转换为原生"
     },
     {
       "name": "Camlo",
@@ -2850,31 +2875,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.2/EscapeOS-0.3.2.ipa",
       "size": 7683406,
       "subtitle": "设备端浏览与备份其他应用 Data 容器的工具"
-    },
-    {
-      "name": "RewindBox",
-      "bundleIdentifier": "com.neogamelab.neostation",
-      "developerName": "TarbleFR",
-      "localizedDescription": "独立维护的 NeoStation iOS 分支，内嵌 Libretro、MeloNX、Dolphin、ARMSX2 与 RPCS3。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/tarblefr-rewindbox.png",
-      "versions": [
-        {
-          "version": "0.0.8",
-          "buildVersion": "721",
-          "date": "2026-11-10T19:41:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-          "size": 267033667,
-          "sha256": "bc640a83a01de8a623c16fb0b5977edf16ac6010b61c9c2489ae334d3db3c0d7",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "0.0.8",
-      "versionDate": "2026-11-10T19:41:55Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-      "size": 267033667,
-      "subtitle": "独立维护的 NeoStation iOS 分支"
     },
     {
       "name": "Rush Hours",
