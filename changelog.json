@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-25",
+    "syncedAt": "2026-12-25T06:59:33+08:00",
+    "appsTotal": 153,
+    "updated": [
+      {
+        "name": "Apollo Reborn",
+        "from": "4.2.1",
+        "to": "4.3.0"
+      },
+      {
+        "name": "CoolapkDesktop",
+        "from": null,
+        "to": "1.51.3"
+      },
+      {
+        "name": "Erosion-CN",
+        "from": "1.0.13",
+        "to": "1.0.19"
+      },
+      {
+        "name": "Mori",
+        "from": "4.9.0",
+        "to": "4.10.0"
+      },
+      {
+        "name": "NusaNX",
+        "from": "0.5",
+        "to": "0.5.1"
+      },
+      {
+        "name": "有个果（测试版 v0.2.3-beta.2）",
+        "from": "0.2.3-beta.1",
+        "to": "0.2.3-beta.2"
+      },
+      {
+        "name": "APP",
+        "from": "3.3.0",
+        "to": "3.3.1"
+      },
+      {
+        "name": "Tsumiru",
+        "from": "1.7.0",
+        "to": "1.8.0"
+      },
+      {
+        "name": "TwinDesk",
+        "from": "3.4.0",
+        "to": "3.4.1"
+      },
+      {
+        "name": "Madeira",
+        "from": "0.2.0",
+        "to": "0.3.4"
+      },
+      {
+        "name": "Mornye",
+        "from": "5.5.5",
+        "to": "5.6.0"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.91",
+        "to": "0.9.92"
+      },
+      {
+        "name": "VCMI",
+        "from": "1.7.5",
+        "to": "1.8"
+      },
+      {
+        "name": "IPA Decrypt",
+        "from": "1.1.5",
+        "to": "1.1.6"
+      },
+      {
+        "name": "DouDuo",
+        "from": "3.1.2",
+        "to": "3.2.0"
+      },
+      {
+        "name": "果多",
+        "from": "2.0",
+        "to": "2.1"
+      },
+      {
+        "name": "RyukSign",
+        "from": "4.5.0",
+        "to": "4.8.0"
+      },
+      {
+        "name": "Ghost Remote",
+        "from": "1.7.4 (build 465)",
+        "to": "1.7.4 (build 467)"
+      }
+    ],
+    "failed": [
+      "BCD",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "无 open issue。CoolapkDesktop v1.51.3 已提供 IPA，重新加入源内，应用总数 152 → 153。Ghost Remote 版本仍为 1.7.4，build 由 465 更新为 467。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内。"
+  },
+  {
     "date": "2026-12-24",
     "syncedAt": "2026-12-24T07:09:03+08:00",
     "appsTotal": 152,
