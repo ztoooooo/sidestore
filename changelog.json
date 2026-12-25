@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-26",
+    "syncedAt": "2026-12-26T07:06:37+08:00",
+    "appsTotal": 153,
+    "updated": [
+      {
+        "name": "TwinDesk",
+        "from": "3.4.1",
+        "to": "3.5.0"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.92",
+        "to": "0.9.93"
+      },
+      {
+        "name": "Ghost Remote",
+        "from": "1.7.4",
+        "to": "1.7.5"
+      },
+      {
+        "name": "SideInstaller",
+        "from": "2.6.0",
+        "to": "2.7.1"
+      },
+      {
+        "name": "APP",
+        "from": "3.3.1",
+        "to": "3.3.2"
+      },
+      {
+        "name": "DouDuo",
+        "from": "3.2.0",
+        "to": "3.3.0"
+      },
+      {
+        "name": "果多",
+        "from": "2.1",
+        "to": "2.2"
+      },
+      {
+        "name": "MoviePilot",
+        "from": "2.1.5",
+        "to": "2.1.6"
+      },
+      {
+        "name": "MD3Music",
+        "from": "6.2.0",
+        "to": "6.4.1"
+      },
+      {
+        "name": "Orca",
+        "from": "0.1.10",
+        "to": "0.2.0"
+      },
+      {
+        "name": "MiniWatts",
+        "from": "1.7.1",
+        "to": "1.8.0"
+      },
+      {
+        "name": "Madeira",
+        "from": "0.3.4",
+        "to": "0.3.6"
+      }
+    ],
+    "failed": [
+      "BCD",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "无 open issue。Spotube 上游标签由 v6.2.0 更新为 v6.3.0，下载包已更新，但包内版本仍显示 1.0。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153。"
+  },
+  {
     "date": "2026-12-25",
     "syncedAt": "2026-12-25T06:59:33+08:00",
     "appsTotal": 153,
