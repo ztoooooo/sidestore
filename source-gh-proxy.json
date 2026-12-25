@@ -10,6 +10,329 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "localizedDescription": "把 iPhone 与你的电脑合为一台工作台——共享屏幕、文件、剪贴板、通知与摄像头，一套鼠标键盘通用，支持 Wi-Fi、USB 与蓝牙连接。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/inukaasith-twindesk.png",
+      "versions": [
+        {
+          "version": "3.5.0",
+          "buildVersion": "170",
+          "date": "2026-12-25T22:52:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.0/TwinDesk.ipa",
+          "size": 6285117,
+          "sha256": "0495e6e26473afee91d306ded49b954df63acd67288af5be7d9f8550d703f138",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "3.5.0",
+      "versionDate": "2026-12-25T22:52:10Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.0/TwinDesk.ipa",
+      "size": 6285117,
+      "subtitle": "把 iPhone 与你的电脑合为一台工作台"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
+      "versions": [
+        {
+          "version": "0.9.93",
+          "buildVersion": "162",
+          "date": "2026-12-25T22:20:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "size": 4409193,
+          "sha256": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.9.93",
+      "versionDate": "2026-12-25T22:20:46Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+      "size": 4409193,
+      "subtitle": "iOS 26/27 文件管理器（worse_query）"
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "developerName": "owngoal-dev",
+      "localizedDescription": "在另一台 iGhostVT 设备上打开终端——用六位数字代码配对，通过局域网或自建中继访问。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "buildVersion": "475",
+          "date": "2026-12-25T19:43:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
+          "size": 7140067,
+          "sha256": "38668c92f02d5fcacc24a312edf4b7278fcc849eff87b23577c9df3c2cca46b8",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.7.5",
+      "versionDate": "2026-12-25T19:43:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
+      "size": 7140067,
+      "subtitle": "在另一台 iGhostVT 设备上打开终端"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑；需 iOS 27+（低版本需配对文件），配合 WireGuard Loopback 使用。作者提醒仅从官方渠道安装、勿用来源不明的副本。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/frizzlem-sideinstaller.png",
+      "versions": [
+        {
+          "version": "2.7.1",
+          "buildVersion": "1",
+          "date": "2026-12-25T19:20:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+          "size": 13495981,
+          "sha256": "f4028906f73fd996b7d0741d7302df80cd80fd1089fd11036f2953344b3ef366",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "version": "2.7.1",
+      "versionDate": "2026-12-25T19:20:21Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+      "size": 13495981,
+      "subtitle": "在 iPhone 上直接安装 SideStore 与"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.3.2",
+          "buildVersion": "1",
+          "date": "2026-12-25T17:39:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "size": 70257601,
+          "sha256": "b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.3.2",
+      "versionDate": "2026-12-25T17:39:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+      "size": 70257601,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "localizedDescription": "跨平台开源音乐流媒体应用——通过插件接入你自己的音乐源，支持时间同步歌词与离线下载。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/team-spotube-spotube.png",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-25T16:44:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+          "size": 49096748,
+          "sha256": "d29ae30ff4cbb7953b2b8c9a6605fe22e3bb99b33569978e8d685d38dffc47cd",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-25T16:44:32Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+      "size": 49096748,
+      "subtitle": "跨平台开源音乐流媒体应用"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "163",
+          "date": "2026-12-25T12:07:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "size": 25364557,
+          "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.3.0",
+      "versionDate": "2026-12-25T12:07:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+      "size": 25364557,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
+      "tintColor": "#EE3B45",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-25T12:05:24+00:00",
+          "localizedDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v2.2/GuoDuo-2.2-unsigned.ipa",
+          "size": 16519079
+        }
+      ],
+      "version": "2.2",
+      "versionDate": "2026-12-25T12:05:24+00:00",
+      "versionDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://dl.oneduo.app/guoduo/v2.2/GuoDuo-2.2-unsigned.ipa",
+      "size": 16519079
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "com.moviepilot.app",
+      "developerName": "jxxghp",
+      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
+      "versions": [
+        {
+          "version": "2.1.6",
+          "buildVersion": "52",
+          "date": "2026-12-25T09:51:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
+          "size": 31195254,
+          "sha256": "ddd71e7fc2a2a147bc67bf085e5a730cf4d200ab99822f799417735dbc3d7101",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.1.6",
+      "versionDate": "2026-12-25T09:51:54Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
+      "size": 31195254,
+      "subtitle": "MoviePilot 的 iOS 原生客户端"
+    },
+    {
+      "name": "MD3Music",
+      "bundleIdentifier": "com.md3music.md3music",
+      "developerName": "EPXiaohua",
+      "localizedDescription": "基于酷狗音乐 API 的 Material 3 音乐播放器 — 内置嵌入式 Rust API 服务器，支持逐字歌词与多种音频输出。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/epxiaohua-md3music-ios.png",
+      "versions": [
+        {
+          "version": "6.4.1",
+          "buildVersion": "56",
+          "date": "2026-12-25T08:27:27Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1%2B56/MD3Music-3D-unsigned.ipa",
+          "size": 59313371,
+          "sha256": "7b97d839c60db4e95274696a14db466af154891326e63af9f682480e2752187c",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "6.4.1",
+      "versionDate": "2026-12-25T08:27:27Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1%2B56/MD3Music-3D-unsigned.ipa",
+      "size": 59313371,
+      "subtitle": "基于酷狗音乐 API 的 Material 3 音乐播放"
+    },
+    {
+      "name": "Orca",
+      "bundleIdentifier": "com.thm.orcaios",
+      "developerName": "huami1314",
+      "localizedDescription": "Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、在内置 Ghostty 终端里跟踪工具调用，并用画中画保持会话，配对 Mac 上的 Orca 即可使用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-orca-ios.png",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "12",
+          "date": "2026-12-25T04:51:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
+          "size": 20685408,
+          "sha256": "0c01ef8d91a56a3ff61059136d3857453e794d580a27ae3620e615e7180da09f",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-12-25T04:51:23Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
+      "size": 20685408,
+      "subtitle": "Orca（智能体开发环境）的 iPhone 客户端"
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "localizedDescription": "基于私有 API 的 iPhone 电池与充电监测，显示充电器功率、电芯功率、发热与各温度传感器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/resistanceto-miniwatts.png",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "buildVersion": "30",
+          "date": "2026-12-25T03:29:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
+          "sha256": "c76bd0c4edb6bda2fc60618c57a413b0ae74f37826804bed22b2e7d7b0c42fcb",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.8.0",
+      "versionDate": "2026-12-25T03:29:55Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+      "size": 3533319,
+      "subtitle": "基于私有 API 的 iPhone 电池与充电监测"
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "在 iPhone 上通过 Wine、FEX-Emu 与 Metal 运行未修改的 x86-64 Windows 游戏。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/willfaust-madeira.png",
+      "versions": [
+        {
+          "version": "0.3.6",
+          "buildVersion": "306",
+          "date": "2026-12-24T23:35:44Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
+          "sha256": "3e086fa239eae50a995959fbfabc762adc77a18142a05e3238857fe928cf64f6",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "0.3.6",
+      "versionDate": "2026-12-24T23:35:44Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+      "size": 426678915,
+      "subtitle": "在 iPhone 上通过 Wine"
+    },
+    {
       "name": "RyukSign",
       "bundleIdentifier": "ryuk2.anoxclan.com",
       "developerName": "faroukbmiled",
@@ -85,104 +408,6 @@
       "subtitle": "开源《英雄无敌 III》引擎"
     },
     {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "在 iPhone 上通过 Wine、FEX-Emu 与 Metal 运行未修改的 x86-64 Windows 游戏。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/willfaust-madeira.png",
-      "versions": [
-        {
-          "version": "0.3.4",
-          "buildVersion": "304",
-          "date": "2026-12-24T16:41:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
-          "size": 426374210,
-          "sha256": "39d468d67f649e9dbd72eb35de9958154dd29ce4a80a83b3acb4debe211c6839",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "0.3.4",
-      "versionDate": "2026-12-24T16:41:45Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
-      "size": 426374210,
-      "subtitle": "在 iPhone 上通过 Wine"
-    },
-    {
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
-      "tintColor": "#EE3B45",
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-24T15:38:25+00:00",
-          "localizedDescription": "果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://dl.oneduo.app/guoduo/v2.1/GuoDuo-2.1-unsigned.ipa",
-          "size": 16441690
-        }
-      ],
-      "version": "2.1",
-      "versionDate": "2026-12-24T15:38:25+00:00",
-      "versionDescription": "果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://dl.oneduo.app/guoduo/v2.1/GuoDuo-2.1-unsigned.ipa",
-      "size": 16441690
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.2.0",
-          "buildVersion": "162",
-          "date": "2026-12-24T15:18:04Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-          "size": 25280361,
-          "sha256": "50b66ea9f3c0d163d9b2a8bf9ca9eb0be914e75b86b2f8704b8707e6f4e729b1",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.2.0",
-      "versionDate": "2026-12-24T15:18:04Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-      "size": 25280361,
-      "subtitle": "开源第三方抖音客户端"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kolbicz-wqfiles.png",
-      "versions": [
-        {
-          "version": "0.9.92",
-          "buildVersion": "161",
-          "date": "2026-12-24T13:22:11Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-          "size": 4390961,
-          "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.9.92",
-      "versionDate": "2026-12-24T13:22:11Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-      "size": 4390961,
-      "subtitle": "iOS 26/27 文件管理器（worse_query）"
-    },
-    {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
       "developerName": "mornyeapp",
@@ -232,56 +457,6 @@
       "size": 5112965,
       "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
       "subtitle": "红果短剧原生 SwiftUI 客户端"
-    },
-    {
-      "name": "Ghost Remote",
-      "bundleIdentifier": "wiki.qaq.GhostRemote",
-      "developerName": "owngoal-dev",
-      "localizedDescription": "在另一台 iGhostVT 设备上打开终端——用六位数字代码配对，通过局域网或自建中继访问。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
-      "versions": [
-        {
-          "version": "1.7.4",
-          "buildVersion": "467",
-          "date": "2026-12-24T10:43:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
-          "size": 7554963,
-          "sha256": "f6d98b7db2cddc629ebfae139bcfdc1b7fcba182519a6a9aac97356a8c8de36a",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.7.4",
-      "versionDate": "2026-12-24T10:43:09Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
-      "size": 7554963,
-      "subtitle": "在另一台 iGhostVT 设备上打开终端"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.3.1",
-          "buildVersion": "1",
-          "date": "2026-12-24T08:52:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-          "size": 70117452,
-          "sha256": "947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.3.1",
-      "versionDate": "2026-12-24T08:52:22Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-      "size": 70117452,
-      "subtitle": "开源侧载工具"
     },
     {
       "name": "Erosion-CN",
@@ -417,31 +592,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.8/IPA-Decrypt-iOS-1.1.6-unsigned.ipa",
       "size": 100289966,
       "subtitle": "开源工具"
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "InukaAsith",
-      "localizedDescription": "把 iPhone 与你的电脑合为一台工作台——共享屏幕、文件、剪贴板、通知与摄像头，一套鼠标键盘通用，支持 Wi-Fi、USB 与蓝牙连接。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/inukaasith-twindesk.png",
-      "versions": [
-        {
-          "version": "3.4.1",
-          "buildVersion": "159",
-          "date": "2026-12-24T02:10:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "size": 5708407,
-          "sha256": "56e74775d88c6820bcaefb787b110d63e66ac7f1982902a4b7f81072f35ae064",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "3.4.1",
-      "versionDate": "2026-12-24T02:10:38Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-      "size": 5708407,
-      "subtitle": "把 iPhone 与你的电脑合为一台工作台"
     },
     {
       "name": "Mori",
@@ -870,31 +1020,6 @@
       "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端"
     },
     {
-      "name": "MoviePilot",
-      "bundleIdentifier": "com.moviepilot.app",
-      "developerName": "jxxghp",
-      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
-      "versions": [
-        {
-          "version": "2.1.5",
-          "buildVersion": "51",
-          "date": "2026-12-22T02:16:07Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
-          "size": 31067285,
-          "sha256": "560c7ebdb6e02183c273eef0ab90eee6a29d79710a62bfb136f7bd4e09b4ed99",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "2.1.5",
-      "versionDate": "2026-12-22T02:16:07Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
-      "size": 31067285,
-      "subtitle": "MoviePilot 的 iOS 原生客户端"
-    },
-    {
       "name": "Swift C001APK",
       "bundleIdentifier": "app.asxw.s001.ios",
       "developerName": "AsrielXuwu",
@@ -1118,31 +1243,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
       "size": 91007343,
       "subtitle": "开源跨平台动漫 / 漫画追踪客户端"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑；需 iOS 27+（低版本需配对文件），配合 WireGuard Loopback 使用。作者提醒仅从官方渠道安装、勿用来源不明的副本。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/frizzlem-sideinstaller.png",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "buildVersion": "1",
-          "date": "2026-12-20T18:52:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-          "size": 13030842,
-          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T18:52:22Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
-      "subtitle": "在 iPhone 上直接安装 SideStore 与"
     },
     {
       "name": "Facet",
@@ -2051,31 +2151,6 @@
       "subtitle": "面向开发者证书的免费开源侧载工具"
     },
     {
-      "name": "Orca",
-      "bundleIdentifier": "com.thm.orcaios",
-      "developerName": "huami1314",
-      "localizedDescription": "Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、在内置 Ghostty 终端里跟踪工具调用，并用画中画保持会话，配对 Mac 上的 Orca 即可使用。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-orca-ios.png",
-      "versions": [
-        {
-          "version": "0.1.10",
-          "buildVersion": "11",
-          "date": "2026-12-08T17:12:32Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
-          "size": 15354937,
-          "sha256": "87219a03f3fccacebdcbbe7e331421c6cec58e696637446c3061a284655044b4",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.1.10",
-      "versionDate": "2026-12-08T17:12:32Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
-      "size": 15354937,
-      "subtitle": "Orca（智能体开发环境）的 iPhone 客户端"
-    },
-    {
       "name": "Musly",
       "bundleIdentifier": "com.dddevid.musly",
       "developerName": "dddevid",
@@ -2124,56 +2199,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
       "size": 1544522042,
       "subtitle": "大富翁4 高清重制版"
-    },
-    {
-      "name": "Spotube",
-      "bundleIdentifier": "org.spotube.spotube.Spotube",
-      "developerName": "team-spotube",
-      "localizedDescription": "跨平台开源音乐流媒体应用——通过插件接入你自己的音乐源，支持时间同步歌词与离线下载。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/team-spotube-spotube.png",
-      "versions": [
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-08T03:28:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
-          "size": 47659467,
-          "sha256": "a91e8c7bfbf1b9d6783829a765830a35eb74d35443c513d3f7e012729554089b",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.0",
-      "versionDate": "2026-12-08T03:28:41Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
-      "size": 47659467,
-      "subtitle": "跨平台开源音乐流媒体应用"
-    },
-    {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "localizedDescription": "基于私有 API 的 iPhone 电池与充电监测，显示充电器功率、电芯功率、发热与各温度传感器。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/resistanceto-miniwatts.png",
-      "versions": [
-        {
-          "version": "1.7.1",
-          "buildVersion": "23",
-          "date": "2026-12-06T05:02:49Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "size": 3381818,
-          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "1.7.1",
-      "versionDate": "2026-12-06T05:02:49Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-      "size": 3381818,
-      "subtitle": "基于私有 API 的 iPhone 电池与充电监测"
     },
     {
       "name": "MoviePilotLite",
@@ -3000,31 +3025,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/dododook/my-ipas/releases/download/Novella-2.7.0/Novella_2.7.0.ipa",
       "size": 29786138,
       "subtitle": "轻书架第三方客户端"
-    },
-    {
-      "name": "MD3Music",
-      "bundleIdentifier": "com.md3music.md3music",
-      "developerName": "EPXiaohua",
-      "localizedDescription": "基于酷狗音乐 API 的 Material 3 音乐播放器 — 内置嵌入式 Rust API 服务器，支持逐字歌词与多种音频输出。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/epxiaohua-md3music-ios.png",
-      "versions": [
-        {
-          "version": "6.2.0",
-          "buildVersion": "53",
-          "date": "2026-11-09T08:34:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
-          "size": 59561466,
-          "sha256": "87692dca37cf2716fb790986488b3c65b2e31c68446d1b0029324055aa711975",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "6.2.0",
-      "versionDate": "2026-11-09T08:34:00Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
-      "size": 59561466,
-      "subtitle": "基于酷狗音乐 API 的 Material 3 音乐播放"
     },
     {
       "name": "Husk",
