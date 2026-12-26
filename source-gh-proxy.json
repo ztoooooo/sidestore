@@ -10,6 +10,257 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "在 iPhone 上通过 Wine、FEX-Emu 与 Metal 运行未修改的 x86-64 Windows 游戏。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/willfaust-madeira.png",
+      "versions": [
+        {
+          "version": "0.3.19",
+          "buildVersion": "319",
+          "date": "2026-12-26T22:30:52Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+          "size": 437829083,
+          "sha256": "9a9fe8d870c0207148cbb59c0a7c5c34cf8f0eb70f018c8b9153d5bff4ff4d38",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "0.3.19",
+      "versionDate": "2026-12-26T22:30:52Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+      "size": 437829083,
+      "subtitle": "在 iPhone 上通过 Wine"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "跨平台短剧客户端",
+      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
+      "tintColor": "#0E7490",
+      "versions": [
+        {
+          "version": "3.10.0",
+          "buildVersion": "3.10.0",
+          "date": "2026-12-26T16:25:26Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643,
+          "sha256": "7d60e0966a84c06e5314efac433c526d6e8ba0f605c08fcbd990a0a99a73c393",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.10.0",
+      "versionDate": "2026-12-26T16:25:26Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+      "size": 8290643
+    },
+    {
+      "name": "Orca",
+      "bundleIdentifier": "com.thm.orcaios",
+      "developerName": "huami1314",
+      "localizedDescription": "Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、在内置 Ghostty 终端里跟踪工具调用，并用画中画保持会话，配对 Mac 上的 Orca 即可使用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-orca-ios.png",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "buildVersion": "13",
+          "date": "2026-12-26T16:23:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+          "size": 20966216,
+          "sha256": "28d6c14b1b4ad4575e42bf7e7920d313561b08a51f7a16478dbf58d31486979d",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.2.1",
+      "versionDate": "2026-12-26T16:23:01Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+      "size": 20966216,
+      "subtitle": "Orca（智能体开发环境）的 iPhone 客户端"
+    },
+    {
+      "name": "AniBaka",
+      "bundleIdentifier": "ani.baka",
+      "developerName": "AniBakaBaka",
+      "localizedDescription": "跨平台番剧聚合与弹幕客户端，多番剧源、多弹幕、高清无广告，支持动漫实时超分辨率。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/anibakabaka-anibaka.png",
+      "versions": [
+        {
+          "version": "5.3.1",
+          "buildVersion": "261226",
+          "date": "2026-12-26T12:26:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1+261226-ios-unsigned.ipa",
+          "size": 22595812,
+          "sha256": "f01b1060b3d84c20c439cf329b3e06b419afa5302593b3227226e7e22aa5a2a5",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "version": "5.3.1",
+      "versionDate": "2026-12-26T12:26:21Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1+261226-ios-unsigned.ipa",
+      "size": 22595812,
+      "subtitle": "跨平台番剧聚合与弹幕客户端"
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
+      "versions": [
+        {
+          "version": "3.2.2",
+          "buildVersion": "30202",
+          "date": "2026-12-26T10:47:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+          "size": 21073700,
+          "sha256": "81c7085f77f0e4f6c669480f9860d8d4746d8bc3fcf5642fb1c03e98d5bd9fc9",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.2.2",
+      "versionDate": "2026-12-26T10:47:22Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+      "size": 21073700,
+      "subtitle": "基于自定义规则的番剧采集APP"
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "使用Flutter开发的BiliBili第三方客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/bggrgjqaubcoe-piliplus.png",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "5717",
+          "date": "2026-12-26T10:43:06Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2+5717.ipa",
+          "size": 25152372,
+          "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.2.2",
+      "versionDate": "2026-12-26T10:43:06Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2+5717.ipa",
+      "size": 25152372,
+      "subtitle": "使用Flutter开发的BiliBili第三方客户端"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.3.4",
+          "buildVersion": "1",
+          "date": "2026-12-26T09:57:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+          "size": 70370411,
+          "sha256": "968ca5f93147fcc0047269d183a14772ee160ed0404401cf0b198c3fd2f901f8",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.3.4",
+      "versionDate": "2026-12-26T09:57:05Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+      "size": 70370411,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "com.moviepilot.app",
+      "developerName": "jxxghp",
+      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "53",
+          "date": "2026-12-26T08:22:48Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-legacy-unsigned.ipa",
+          "size": 31255484,
+          "sha256": "f1c952472e9a2a796408261c1cca1ef88773c4b21ed52b3f41377407ac1b2fdf",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.2.0",
+      "versionDate": "2026-12-26T08:22:48Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-legacy-unsigned.ipa",
+      "size": 31255484,
+      "subtitle": "MoviePilot 的 iOS 原生客户端"
+    },
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
+      "versions": [
+        {
+          "version": "2.4.8",
+          "buildVersion": "12689",
+          "date": "2026-12-26T05:52:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.8-build-12689/xenios_ios_iphone_ipad.ipa",
+          "size": 54802161,
+          "sha256": "ee8987c8fd21218fb4f3a7a979dd747e4472ddd6ca2c43d34396817a7b3b873e",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.4.8",
+      "versionDate": "2026-12-26T05:52:37Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.8-build-12689/xenios_ios_iphone_ipad.ipa",
+      "size": 54802161,
+      "subtitle": "Xenia 的 Apple 向分支"
+    },
+    {
+      "name": "Open Screen Sharing",
+      "bundleIdentifier": "io.nekohasekai.screensharing",
+      "developerName": "nekohasekai",
+      "localizedDescription": "开源 Apple VNC 屏幕共享客户端与服务器，针对局域网与公网优化。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/nekohasekai-open-screen-sharing.png",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "109",
+          "date": "2026-12-26T03:46:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+          "size": 12191235,
+          "sha256": "82bf7337a15848d3def309439c9818f0b84f67bea45f56fefa18155dc6fc4a10",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1.1",
+      "versionDate": "2026-12-26T03:46:00Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+      "size": 12191235,
+      "subtitle": "开源 Apple VNC 屏幕共享客户端与服务器"
+    },
+    {
       "name": "TwinDesk",
       "bundleIdentifier": "com.twindesk.ios",
       "developerName": "InukaAsith",
@@ -17,21 +268,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/inukaasith-twindesk.png",
       "versions": [
         {
-          "version": "3.5.0",
-          "buildVersion": "170",
-          "date": "2026-12-25T22:52:10Z",
+          "version": "3.5.1",
+          "buildVersion": "177",
+          "date": "2026-12-26T00:15:36Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.0/TwinDesk.ipa",
-          "size": 6285117,
-          "sha256": "0495e6e26473afee91d306ded49b954df63acd67288af5be7d9f8550d703f138",
+          "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+          "size": 6294852,
+          "sha256": "54400db3ec031f790c75e006eb8bf5c9e38518107a0157f1b229783ccfb1b18f",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "3.5.0",
-      "versionDate": "2026-12-25T22:52:10Z",
+      "version": "3.5.1",
+      "versionDate": "2026-12-26T00:15:36Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.0/TwinDesk.ipa",
-      "size": 6285117,
+      "downloadURL": "https://gh-proxy.com/https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+      "size": 6294852,
       "subtitle": "把 iPhone 与你的电脑合为一台工作台"
     },
     {
@@ -110,31 +361,6 @@
       "subtitle": "在 iPhone 上直接安装 SideStore 与"
     },
     {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.3.2",
-          "buildVersion": "1",
-          "date": "2026-12-25T17:39:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
-          "size": 70257601,
-          "sha256": "b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.3.2",
-      "versionDate": "2026-12-25T17:39:02Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
-      "size": 70257601,
-      "subtitle": "开源侧载工具"
-    },
-    {
       "name": "Spotube",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
@@ -208,31 +434,6 @@
       "size": 16519079
     },
     {
-      "name": "MoviePilot",
-      "bundleIdentifier": "com.moviepilot.app",
-      "developerName": "jxxghp",
-      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
-      "versions": [
-        {
-          "version": "2.1.6",
-          "buildVersion": "52",
-          "date": "2026-12-25T09:51:54Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
-          "size": 31195254,
-          "sha256": "ddd71e7fc2a2a147bc67bf085e5a730cf4d200ab99822f799417735dbc3d7101",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "2.1.6",
-      "versionDate": "2026-12-25T09:51:54Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
-      "size": 31195254,
-      "subtitle": "MoviePilot 的 iOS 原生客户端"
-    },
-    {
       "name": "MD3Music",
       "bundleIdentifier": "com.md3music.md3music",
       "developerName": "EPXiaohua",
@@ -258,31 +459,6 @@
       "subtitle": "基于酷狗音乐 API 的 Material 3 音乐播放"
     },
     {
-      "name": "Orca",
-      "bundleIdentifier": "com.thm.orcaios",
-      "developerName": "huami1314",
-      "localizedDescription": "Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、在内置 Ghostty 终端里跟踪工具调用，并用画中画保持会话，配对 Mac 上的 Orca 即可使用。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-orca-ios.png",
-      "versions": [
-        {
-          "version": "0.2.0",
-          "buildVersion": "12",
-          "date": "2026-12-25T04:51:23Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
-          "size": 20685408,
-          "sha256": "0c01ef8d91a56a3ff61059136d3857453e794d580a27ae3620e615e7180da09f",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.2.0",
-      "versionDate": "2026-12-25T04:51:23Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
-      "size": 20685408,
-      "subtitle": "Orca（智能体开发环境）的 iPhone 客户端"
-    },
-    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -306,31 +482,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
       "size": 3533319,
       "subtitle": "基于私有 API 的 iPhone 电池与充电监测"
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
-      "localizedDescription": "在 iPhone 上通过 Wine、FEX-Emu 与 Metal 运行未修改的 x86-64 Windows 游戏。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/willfaust-madeira.png",
-      "versions": [
-        {
-          "version": "0.3.6",
-          "buildVersion": "306",
-          "date": "2026-12-24T23:35:44Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
-          "size": 426678915,
-          "sha256": "3e086fa239eae50a995959fbfabc762adc77a18142a05e3238857fe928cf64f6",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "0.3.6",
-      "versionDate": "2026-12-24T23:35:44Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
-      "size": 426678915,
-      "subtitle": "在 iPhone 上通过 Wine"
     },
     {
       "name": "RyukSign",
@@ -794,32 +945,6 @@
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播"
     },
     {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "跨平台短剧客户端",
-      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
-      "tintColor": "#0E7490",
-      "versions": [
-        {
-          "version": "3.9.3",
-          "buildVersion": "3.9.3",
-          "date": "2026-12-23T01:06:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-          "size": 8208212,
-          "sha256": "7ff4a70b43f8b90ffc56e003df85fb4e215f7d66f3340facc240328a0a1021a8",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "3.9.3",
-      "versionDate": "2026-12-23T01:06:10Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-      "size": 8208212
-    },
-    {
       "name": "RewindBox",
       "bundleIdentifier": "com.neogamelab.neostation",
       "developerName": "TarbleFR",
@@ -1045,31 +1170,6 @@
       "subtitle": "原生 SwiftUI 第三方酷安客户端"
     },
     {
-      "name": "XeniOS",
-      "bundleIdentifier": "com.xenios.jp",
-      "developerName": "xenios-jp",
-      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
-      "versions": [
-        {
-          "version": "2.4.7",
-          "buildVersion": "12582",
-          "date": "2026-12-22T01:27:04Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
-          "size": 46913203,
-          "sha256": "7204609608cb495a11f509747de499becf08e1b48a4950f18c6fa4e33b0b0f8d",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.7",
-      "versionDate": "2026-12-22T01:27:04Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
-      "size": 46913203,
-      "subtitle": "Xenia 的 Apple 向分支"
-    },
-    {
       "name": "PortQuarry",
       "bundleIdentifier": "dev.portquarry.ios",
       "developerName": "atomsprout",
@@ -1143,31 +1243,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
       "size": 158453359,
       "subtitle": "YouTube 增强版"
-    },
-    {
-      "name": "Kazumi-Swift",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
-      "versions": [
-        {
-          "version": "3.2.1",
-          "buildVersion": "30201",
-          "date": "2026-12-21T16:04:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
-          "size": 21056800,
-          "sha256": "d28307c0ad43339dfcfff815735e8f4979948b2a02e1eebb8664696f4fa75a56",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.2.1",
-      "versionDate": "2026-12-21T16:04:47Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
-      "size": 21056800,
-      "subtitle": "基于自定义规则的番剧采集APP"
     },
     {
       "name": "Kazumi",
@@ -1868,31 +1943,6 @@
       "size": 534724
     },
     {
-      "name": "Open Screen Sharing",
-      "bundleIdentifier": "io.nekohasekai.screensharing",
-      "developerName": "nekohasekai",
-      "localizedDescription": "开源 Apple VNC 屏幕共享客户端与服务器，针对局域网与公网优化。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/nekohasekai-open-screen-sharing.png",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "buildVersion": "105",
-          "date": "2026-12-13T16:22:29Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
-          "size": 12223656,
-          "sha256": "fd3560f04380727fb50d64e0e0c2e68779b978cc73345aecbd3f951f1e4c53a6",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.1.0",
-      "versionDate": "2026-12-13T16:22:29Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
-      "size": 12223656,
-      "subtitle": "开源 Apple VNC 屏幕共享客户端与服务器"
-    },
-    {
       "name": "Camlo",
       "bundleIdentifier": "com.kianuni.Camlo",
       "developerName": "Kianuni",
@@ -1928,31 +1978,6 @@
       "versionDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n- **Unified In-Bundle `Light / Dark` State Trees** *(Special thanks to [@skyblue-girl](https://github.com/skyblue-girl) in [#10](https://github.com/Kianuni/Camlo/issues/10) for the on-device investigation and reference patch)*: Because `PosterBoard / CollectionsPoster` drives appearance inside a single `.ca` set rather than swapping to a separate `7401` bundle on the Lock Screen, `LayeredAnimation` Day and Night layer trees are now compiled together inside `7400.WWDC_2022_*` using native `<Stage> Light` / `<Stage> Dark` states (automatically zeroing hidden `CAEmitterLayer` `birthRate` to save battery).\n- **Clean Mutual Exclusion with 3D Gyroscope (`ParameterizedCA`)**: Since `ParameterizedCA` `<wallpaperPropertyGroups>` only interpolates `v_sleep` / `v_lock` / `v_home` without an appearance axis, Studio now cleanly toggles between Day/Night (`LayeredAnimation`) and 3D Gyro (`ParameterizedCA`) with inline guidance and drops unused duplicate dark `.ca` bundles.\n- **Studio Swap Fix & 120Hz Stage / X-Ray Upgrade**: Swapping Lock and Unlock media in Slide-to-Morph Studio now swaps paired Night images and Night cutouts in lockstep; `LiveCAPreviewView` animates `Light ↔ Dark` states seamlessly in-memory at 120Hz, and X-Ray reports `Light` / `Dark` state coverage.\n\n---\n\n### Install & Checksum / 下载安装与校验\n- **SideStore / AltStore / Feather Source / 官方软件源**：`https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json`\n- **IPA Asset / 安装包**：`Camlo_v1.3.5_Bilingual.ipa` (`9,566,762` bytes; preserve `App Group` entitlements when signing for direct on-device apply)\n- **SHA-256**：`69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d`\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
       "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
       "size": 9566762
-    },
-    {
-      "name": "AniBaka",
-      "bundleIdentifier": "ani.baka",
-      "developerName": "AniBakaBaka",
-      "localizedDescription": "跨平台番剧聚合与弹幕客户端，多番剧源、多弹幕、高清无广告，支持动漫实时超分辨率。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/anibakabaka-anibaka.png",
-      "versions": [
-        {
-          "version": "5.3.0",
-          "buildVersion": "261211",
-          "date": "2026-12-12T12:32:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0+261211-ios-unsigned.ipa",
-          "size": 23663604,
-          "sha256": "2e87159a81fd1185219917bf9a24c4afb3c0b9c91ddad186f2bb5f4991d38e3d",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "version": "5.3.0",
-      "versionDate": "2026-12-12T12:32:00Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0+261211-ios-unsigned.ipa",
-      "size": 23663604,
-      "subtitle": "跨平台番剧聚合与弹幕客户端"
     },
     {
       "name": "Kumone",
@@ -2850,31 +2875,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
       "size": 28504713,
       "subtitle": "原生 iOS Linux.do 客户端"
-    },
-    {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "localizedDescription": "使用Flutter开发的BiliBili第三方客户端。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/bggrgjqaubcoe-piliplus.png",
-      "versions": [
-        {
-          "version": "2.2.1",
-          "buildVersion": "5655",
-          "date": "2026-11-14T08:11:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
-          "size": 25053075,
-          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.2.1",
-      "versionDate": "2026-11-14T08:11:53Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
-      "size": 25053075,
-      "subtitle": "使用Flutter开发的BiliBili第三方客户端"
     },
     {
       "name": "Cloudn",
