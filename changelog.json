@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-27",
+    "syncedAt": "2026-12-27T07:11:50+08:00",
+    "appsTotal": 153,
+    "updated": [
+      {
+        "name": "AniBaka",
+        "from": "5.3.0",
+        "to": "5.3.1"
+      },
+      {
+        "name": "PiliPlus",
+        "from": "2.2.1",
+        "to": "2.2.2"
+      },
+      {
+        "name": "HGhubX",
+        "from": "3.9.3",
+        "to": "3.10.0"
+      },
+      {
+        "name": "Kazumi-Swift",
+        "from": "3.2.1",
+        "to": "3.2.2"
+      },
+      {
+        "name": "MoviePilot",
+        "from": "2.1.6",
+        "to": "2.2.0"
+      },
+      {
+        "name": "APP",
+        "from": "3.3.2",
+        "to": "3.3.4"
+      },
+      {
+        "name": "Orca",
+        "from": "0.2.0",
+        "to": "0.2.1"
+      },
+      {
+        "name": "TwinDesk",
+        "from": "3.5.0",
+        "to": "3.5.1"
+      },
+      {
+        "name": "Madeira",
+        "from": "0.3.6",
+        "to": "0.3.19"
+      },
+      {
+        "name": "XeniOS",
+        "from": "2.4.7",
+        "to": "2.4.8"
+      },
+      {
+        "name": "Open Screen Sharing",
+        "from": "1.1.0",
+        "to": "1.1.1"
+      }
+    ],
+    "failed": [
+      "BCD",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "无 open issue。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153，无新增/移除，更新应用包名与最低 iOS 均未变。"
+  },
+  {
     "date": "2026-12-26",
     "syncedAt": "2026-12-26T07:06:37+08:00",
     "appsTotal": 153,
