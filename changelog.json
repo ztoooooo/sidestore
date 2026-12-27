@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-28",
+    "syncedAt": "2026-12-28T07:07:00+08:00",
+    "appsTotal": 153,
+    "updated": [
+      {
+        "name": "OpenParsec",
+        "from": "2.0.0",
+        "to": "2.1.0"
+      },
+      {
+        "name": "SideInstaller",
+        "from": "2.7.1",
+        "to": "2.7.2"
+      },
+      {
+        "name": "Samae",
+        "from": "2.7.1",
+        "to": "3.0.2"
+      },
+      {
+        "name": "Husk",
+        "from": "3.4",
+        "to": "3.5.1"
+      },
+      {
+        "name": "AnimeFlow",
+        "from": "2.8.1",
+        "to": "2.8.2"
+      },
+      {
+        "name": "MoviePilot",
+        "from": "2.2.0",
+        "to": "2.2.1"
+      },
+      {
+        "name": "有个果（测试版 v0.2.3-beta.3）",
+        "from": "0.2.3-beta.2",
+        "to": "0.2.3-beta.3"
+      },
+      {
+        "name": "cilicili",
+        "from": "2.2.4",
+        "to": "2.3.1"
+      },
+      {
+        "name": "AnymeX",
+        "from": "3.2.3",
+        "to": "3.2.4"
+      },
+      {
+        "name": "Madeira",
+        "from": "0.3.19",
+        "to": "0.3.23"
+      },
+      {
+        "name": "XeniOS",
+        "from": "2.4.8",
+        "to": "2.4.9"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.93",
+        "to": "0.9.94"
+      },
+      {
+        "name": "PortQuarry",
+        "from": "0.8.2",
+        "to": "0.9.0"
+      },
+      {
+        "name": "IPA Decrypt",
+        "from": "1.1.6",
+        "to": "1.1.7"
+      },
+      {
+        "name": "果多",
+        "from": "2.2",
+        "to": "2.3"
+      },
+      {
+        "name": "PiliPlus",
+        "from": "2.2.2 (5717)",
+        "to": "2.2.2 (5726)"
+      }
+    ],
+    "failed": [
+      "BCD",
+      "BiliSponsorBlock"
+    ],
+    "pushed": true,
+    "note": "无 open issue。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153，无新增/移除，更新应用包名均未变，OpenParsec 最低 iOS 由 14.0 升至 15.0，其余最低 iOS 未变；PiliPlus 同为 2.2.2 但测试构建由 5717 换为 5726（2.2.2-pre2），大小与哈希已更新；Madeira 图标有变更。"
+  },
+  {
     "date": "2026-12-27",
     "syncedAt": "2026-12-27T07:11:50+08:00",
     "appsTotal": 153,
