@@ -1,5 +1,74 @@
 [
   {
+    "date": "2026-12-29",
+    "syncedAt": "2026-12-29T07:09:33+08:00",
+    "appsTotal": 152,
+    "updated": [
+      {
+        "name": "Kazumi",
+        "from": "2.5.1",
+        "to": "2.5.2"
+      },
+      {
+        "name": "SideInstaller",
+        "from": "2.7.2",
+        "to": "2.7.3"
+      },
+      {
+        "name": "APP",
+        "from": "3.3.4",
+        "to": "3.3.6"
+      },
+      {
+        "name": "WrapPin",
+        "from": "1.0.29",
+        "to": "1.0.30"
+      },
+      {
+        "name": "TwinDesk",
+        "from": "3.5.1",
+        "to": "3.6.3"
+      },
+      {
+        "name": "Madeira",
+        "from": "0.3.23",
+        "to": "0.3.30"
+      },
+      {
+        "name": "XeniOS",
+        "from": "2.4.9",
+        "to": "2.4.10"
+      },
+      {
+        "name": "Mornye",
+        "from": "5.6.0",
+        "to": "5.6.1"
+      },
+      {
+        "name": "WQ Files",
+        "from": "0.9.94",
+        "to": "0.9.95"
+      },
+      {
+        "name": "TiebaPure",
+        "from": "1.4.15",
+        "to": "1.5.0"
+      },
+      {
+        "name": "Ghost Remote",
+        "from": "1.7.5",
+        "to": "1.7.7"
+      }
+    ],
+    "failed": [
+      "BCD",
+      "BiliSponsorBlock",
+      "LSX4"
+    ],
+    "pushed": true,
+    "note": "无 open issue。LSX4 上游最新正式版变为 android-v0.1.18（只有 APK、无 IPA），iOS 版 ios-jit-128.9956/128.9957 均为 prerelease，上一正式 iOS 版 128.9955 因此掉出源，应用总数 153 → 152，无新增；BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；更新应用包名与最低 iOS 均未变，TiebaPure、Mornye 图标有变更。"
+  },
+  {
     "date": "2026-12-28",
     "syncedAt": "2026-12-28T07:07:00+08:00",
     "appsTotal": 153,
