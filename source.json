@@ -10,6 +10,31 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/infinityf4p-tiebapure-ios.png",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "buildVersion": "65",
+          "date": "2026-12-30T22:47:47Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
+          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.5.1",
+      "versionDate": "2026-12-30T22:47:47Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+      "size": 9595357,
+      "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端"
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
@@ -17,22 +42,324 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-facet.png",
       "versions": [
         {
-          "version": "0.4.5",
-          "buildVersion": "7",
-          "date": "2026-12-29T18:09:42Z",
+          "version": "0.4.8",
+          "buildVersion": "9",
+          "date": "2026-12-30T20:09:16Z",
           "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
-          "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
+          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.4.5",
-      "versionDate": "2026-12-29T18:09:42Z",
+      "version": "0.4.8",
+      "versionDate": "2026-12-30T20:09:16Z",
       "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "size": 4176267,
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "size": 4244344,
       "subtitle": "基于 hotd0g 沙盒逃逸的系统外观定制工具"
+    },
+    {
+      "name": "GlobalRefresh",
+      "bundleIdentifier": "com.yoroin.globalrefresh",
+      "developerName": "Yoroin",
+      "localizedDescription": "基于 iOS 画中画的悬浮窗高刷辅助工具——后台保活与完全隐藏，适配 iOS 15–27。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/yoroin-globalrefresh-pip.png",
+      "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "2026123106",
+          "date": "2026-12-30T18:14:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
+          "size": 8216036,
+          "sha256": "e966c7e6ff3c9fa226816d9e36d46ae350cfcb649d10e2831ee08b6fe3bddf66",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1.3",
+      "versionDate": "2026-12-30T18:14:01Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
+      "size": 8216036,
+      "subtitle": "基于 iOS 画中画的悬浮窗高刷辅助工具"
+    },
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "localizedDescription": "在 iPhone 上把 Switch 游戏构建成原生 iOS 应用——用你自己的游戏转储在手机上完成打包。需要 A14 或更新芯片、iOS 26。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
+      "versions": [
+        {
+          "version": "0.2.8",
+          "buildVersion": "202612301618",
+          "date": "2026-12-30T17:51:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.8/iBuilder-0.2.8.ipa",
+          "size": 114520261,
+          "sha256": "c37106164e9d9643f01c7f36778489ce313d232cd32fad5f23011da4cebb5f42",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.2.8",
+      "versionDate": "2026-12-30T17:51:55Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.8/iBuilder-0.2.8.ipa",
+      "size": 114520261,
+      "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
+    },
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
+      "versions": [
+        {
+          "version": "2.4.12",
+          "buildVersion": "12763",
+          "date": "2026-12-30T15:29:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.12-build-12763/xenios_ios_iphone_ipad.ipa",
+          "size": 54221174,
+          "sha256": "5d40d72c3e9dbd9e53b03e07dea981dbc3b2dfcff31f974b782f0c897fd1f744",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.4.12",
+      "versionDate": "2026-12-30T15:29:38Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.12-build-12763/xenios_ios_iphone_ipad.ipa",
+      "size": 54221174,
+      "subtitle": "Xenia 的 Apple 向分支"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
+      "versions": [
+        {
+          "version": "3.7.1",
+          "buildVersion": "22",
+          "date": "2026-12-30T13:25:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+          "size": 20912520,
+          "sha256": "2ed5a57ec3d251de9742b33d107405dd8137c36b5e1df4b834a97a2d33cae2c0",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.7.1",
+      "versionDate": "2026-12-30T13:25:12Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+      "size": 20912520,
+      "subtitle": "iOS 26.0+ 美化工具箱"
+    },
+    {
+      "name": "有个果（测试版 v0.2.3-beta.4）",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.3-beta.4/distribution/icon.png",
+      "tintColor": "#E8463F",
+      "versions": [
+        {
+          "version": "0.2.3-beta.4",
+          "buildVersion": "47",
+          "date": "2026-12-30T13:07:13Z",
+          "localizedDescription": "测试版 v0.2.3-beta.4，供手动安装验证。\n支持单剧追更同步到红果账号，选集面板会标记看过的分集。\n优化播放器底栏和弹幕分布，统一横竖屏进度条颜色，增加缓冲进度显示。\n修复榜单和详情页评分不一致、剧评数量偏少及续播时部分弹幕缺失的问题。\n修复画中画中断后下一集卡在开头、观看进度重复上报和账号读取异常的问题。\n未签名 IPA，需使用本人的证书签名后安装。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.3-beta.4/Hongguo-iOS-0.2.3-beta.4-unsigned.ipa",
+          "size": 5296634,
+          "sha256": "bdfbb590437827d1c5c5e62572a199866a85d0794a8c79bb0393c95fb990c13e",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.2.3-beta.4",
+      "versionDate": "2026-12-30T13:07:13Z",
+      "versionDescription": "测试版 v0.2.3-beta.4，供手动安装验证。\n支持单剧追更同步到红果账号，选集面板会标记看过的分集。\n优化播放器底栏和弹幕分布，统一横竖屏进度条颜色，增加缓冲进度显示。\n修复榜单和详情页评分不一致、剧评数量偏少及续播时部分弹幕缺失的问题。\n修复画中画中断后下一集卡在开头、观看进度重复上报和账号读取异常的问题。\n未签名 IPA，需使用本人的证书签名后安装。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.3-beta.4/Hongguo-iOS-0.2.3-beta.4-unsigned.ipa",
+      "size": 5296634,
+      "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
+      "subtitle": "红果短剧原生 SwiftUI 客户端"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.3.8",
+          "buildVersion": "1",
+          "date": "2026-12-30T12:09:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69218408,
+          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.3.8",
+      "versionDate": "2026-12-30T12:09:07Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+      "size": 69218408,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "跨平台短剧客户端",
+      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
+      "tintColor": "#0E7490",
+      "versions": [
+        {
+          "version": "3.10.4",
+          "buildVersion": "3.10.4",
+          "date": "2026-12-30T12:02:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+          "size": 21911095,
+          "sha256": "8995739d26c456cc5271bc61083d810b9dd73970e2c07d964a8ec60789b3f2a3",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.10.4",
+      "versionDate": "2026-12-30T12:02:29Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+      "size": 21911095
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "buildVersion": "1358",
+          "date": "2026-12-30T11:53:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+          "size": 27950890,
+          "sha256": "dbaebf9ecd7db78060bcd5dcc4bd4cc1be04b1dfb58bd91df0e8ac812346d6c3",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "version": "2.3.2",
+      "versionDate": "2026-12-30T11:53:42Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+      "size": 27950890,
+      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "developerName": "owngoal-dev",
+      "localizedDescription": "在另一台 iGhostVT 设备上打开终端——用六位数字代码配对，通过局域网或自建中继访问。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
+      "versions": [
+        {
+          "version": "1.7.8",
+          "buildVersion": "483",
+          "date": "2026-12-30T10:52:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-483/GhostRemote-1.7.8-483.ipa",
+          "size": 7207021,
+          "sha256": "f43c124021b72e3b2d31a7df3a005c9d444ddacc77efc2c2a8a3a41601f4880d",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.7.8",
+      "versionDate": "2026-12-30T10:52:37Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-483/GhostRemote-1.7.8-483.ipa",
+      "size": 7207021,
+      "subtitle": "在另一台 iGhostVT 设备上打开终端"
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "使用Flutter开发的BiliBili第三方客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/bggrgjqaubcoe-piliplus.png",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "5765",
+          "date": "2026-12-30T06:08:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2+5765.ipa",
+          "size": 25433314,
+          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.2.2",
+      "versionDate": "2026-12-30T06:08:53Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2+5765.ipa",
+      "size": 25433314,
+      "subtitle": "使用Flutter开发的BiliBili第三方客户端"
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "localizedDescription": "基于私有 API 的 iPhone 电池与充电监测，显示充电器功率、电芯功率、发热与各温度传感器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/resistanceto-miniwatts.png",
+      "versions": [
+        {
+          "version": "1.9.0",
+          "buildVersion": "32",
+          "date": "2026-12-30T02:11:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "size": 5053770,
+          "sha256": "4edf564415e54e2aae61c900ea1920fc473101b5a563182c0b66147512d184f6",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.9.0",
+      "versionDate": "2026-12-30T02:11:25Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+      "size": 5053770,
+      "subtitle": "基于私有 API 的 iPhone 电池与充电监测"
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "localizedDescription": "一站式弹幕追番平台，支持 Bangumi 云同步、多视频数据源聚合、离线缓存与弹幕云过滤。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/open-ani-animeko.png",
+      "versions": [
+        {
+          "version": "6.5.1",
+          "buildVersion": "6.5.199",
+          "date": "2026-12-30T00:22:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gh-proxy.com/https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460,
+          "sha256": "1535ad4fb2310c67d259ce3502862b7c1277a000097c69dfb8dc727a676f82fd",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "6.5.1",
+      "versionDate": "2026-12-30T00:22:07Z",
+      "versionDescription": "",
+      "downloadURL": "https://gh-proxy.com/https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "size": 49913460,
+      "subtitle": "一站式弹幕追番平台"
     },
     {
       "name": "SideInstaller",
@@ -60,56 +387,6 @@
       "subtitle": "在 iPhone 上直接安装 SideStore 与"
     },
     {
-      "name": "XeniOS",
-      "bundleIdentifier": "com.xenios.jp",
-      "developerName": "xenios-jp",
-      "localizedDescription": "Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xenios-jp-xenios.png",
-      "versions": [
-        {
-          "version": "2.4.11",
-          "buildVersion": "12759",
-          "date": "2026-12-29T17:04:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.11-build-12759/xenios_ios_iphone_ipad.ipa",
-          "size": 54201854,
-          "sha256": "74685aaa488da74c288fa505ad2c2875c0960e738c4cb7cb0488122cfdc57234",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.11",
-      "versionDate": "2026-12-29T17:04:53Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.11-build-12759/xenios_ios_iphone_ipad.ipa",
-      "size": 54201854,
-      "subtitle": "Xenia 的 Apple 向分支"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
-      "versions": [
-        {
-          "version": "3.3",
-          "buildVersion": "17",
-          "date": "2026-12-29T16:38:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-          "size": 19581879,
-          "sha256": "32f70723645fd216ca24eca99dfde9dc0928685927b7c62ae74ab12f4e6b698c",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.3",
-      "versionDate": "2026-12-29T16:38:53Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-      "size": 19581879,
-      "subtitle": "iOS 26.0+ 美化工具箱"
-    },
-    {
       "name": "GlassForSlabs",
       "bundleIdentifier": "com.vct.glassforslabs",
       "developerName": "VincentGan260",
@@ -133,31 +410,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
       "size": 8333160,
       "subtitle": "直板也要玻璃"
-    },
-    {
-      "name": "Animeko",
-      "bundleIdentifier": "org.animeko.animeko",
-      "developerName": "open-ani",
-      "localizedDescription": "一站式弹幕追番平台，支持 Bangumi 云同步、多视频数据源聚合、离线缓存与弹幕云过滤。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/open-ani-animeko.png",
-      "versions": [
-        {
-          "version": "6.5.0",
-          "buildVersion": "6.5.99",
-          "date": "2026-12-29T13:30:57Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
-          "size": 49912940,
-          "sha256": "dbe25f7b37f16b726ccb114646fb2ffd77d13de95d3dc7fb3bf7199d4ad700ce",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "6.5.0",
-      "versionDate": "2026-12-29T13:30:57Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
-      "size": 49912940,
-      "subtitle": "一站式弹幕追番平台"
     },
     {
       "name": "TwinDesk",
@@ -258,56 +510,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
       "size": 58272974,
       "subtitle": "开源 YouTube Music 客户端"
-    },
-    {
-      "name": "Ghost Remote",
-      "bundleIdentifier": "wiki.qaq.GhostRemote",
-      "developerName": "owngoal-dev",
-      "localizedDescription": "在另一台 iGhostVT 设备上打开终端——用六位数字代码配对，通过局域网或自建中继访问。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/owngoal-dev-ighostvt.png",
-      "versions": [
-        {
-          "version": "1.7.7",
-          "buildVersion": "480",
-          "date": "2026-12-29T07:20:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-480/GhostRemote-1.7.7-480.ipa",
-          "size": 7195059,
-          "sha256": "427c77310cf57ea264a833ecfa09daf1a50ed5ee7415cb9beca663a8d324c583",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.7.7",
-      "versionDate": "2026-12-29T07:20:09Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-480/GhostRemote-1.7.7-480.ipa",
-      "size": 7195059,
-      "subtitle": "在另一台 iGhostVT 设备上打开终端"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.3.7",
-          "buildVersion": "1",
-          "date": "2026-12-29T06:59:28Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "size": 69202904,
-          "sha256": "51a9bcb826637942eaafc49967910b5bd571ec9dec8629a85edb37241b2bae2f",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.3.7",
-      "versionDate": "2026-12-29T06:59:28Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-      "size": 69202904,
-      "subtitle": "开源侧载工具"
     },
     {
       "name": "i短剧",
@@ -435,31 +637,6 @@
       "subtitle": "MoviePilot 的 iOS 原生客户端"
     },
     {
-      "name": "TiebaPure",
-      "bundleIdentifier": "dev.infinityf4p.tiebapure",
-      "developerName": "infinityf4p",
-      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/infinityf4p-tiebapure-ios.png",
-      "versions": [
-        {
-          "version": "1.5.0",
-          "buildVersion": "60",
-          "date": "2026-12-28T22:01:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-          "size": 9640960,
-          "sha256": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "version": "1.5.0",
-      "versionDate": "2026-12-28T22:01:14Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-      "size": 9640960,
-      "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端"
-    },
-    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -585,31 +762,6 @@
       "subtitle": "在 iOS 上运行 Android 应用"
     },
     {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "localizedDescription": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/rone89-cilicili.png",
-      "versions": [
-        {
-          "version": "2.3.1",
-          "buildVersion": "1324",
-          "date": "2026-12-27T19:19:03Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
-          "size": 27333358,
-          "sha256": "eb728af48dd163c93280f192c9cba7cca1a49d3766bd757c653a6f39e81a78b5",
-          "minOSVersion": "26.1"
-        }
-      ],
-      "version": "2.3.1",
-      "versionDate": "2026-12-27T19:19:03Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
-      "size": 27333358,
-      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专"
-    },
-    {
       "name": "IPA Decrypt",
       "bundleIdentifier": "local.ipalab.app",
       "developerName": "Re13orn",
@@ -685,57 +837,6 @@
       "subtitle": "跨平台动漫视频播放器"
     },
     {
-      "name": "PiliPlus",
-      "bundleIdentifier": "com.example.piliplus",
-      "developerName": "bggRGjQaUbCoE",
-      "localizedDescription": "使用Flutter开发的BiliBili第三方客户端。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/bggrgjqaubcoe-piliplus.png",
-      "versions": [
-        {
-          "version": "2.2.2",
-          "buildVersion": "5726",
-          "date": "2026-12-27T13:25:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2+5726.ipa",
-          "size": 25155285,
-          "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.2.2",
-      "versionDate": "2026-12-27T13:25:45Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2+5726.ipa",
-      "size": 25155285,
-      "subtitle": "使用Flutter开发的BiliBili第三方客户端"
-    },
-    {
-      "name": "有个果（测试版 v0.2.3-beta.3）",
-      "bundleIdentifier": "com.ooiua.hongguo.ios",
-      "developerName": "",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/OOIUa/hongguo-ios/v0.2.3-beta.3/distribution/icon.png",
-      "tintColor": "#E8463F",
-      "versions": [
-        {
-          "version": "0.2.3-beta.3",
-          "buildVersion": "46",
-          "date": "2026-12-27T10:48:24Z",
-          "localizedDescription": "测试版 v0.2.3-beta.3，供手动安装验证。\n支持 iPad 原生布局，宽屏播放时可在侧栏查看选集和剧集详情。\n支持按官方收藏夹筛选短剧，修复部分作品已发布集数显示不准确的问题。\n首页试看和正片支持默认静音，也可开启与其他应用同时播放。\n横屏倍速菜单改为透明浮层，横竖屏分别记住画面比例。\n未签名 IPA，需使用本人的证书签名后安装。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.3-beta.3/Hongguo-iOS-0.2.3-beta.3-unsigned.ipa",
-          "size": 5210475,
-          "sha256": "21e84f724f5036f40fe66a993792fd92a5daad92662bf6284b1c543bd681d0a7",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.2.3-beta.3",
-      "versionDate": "2026-12-27T10:48:24Z",
-      "versionDescription": "测试版 v0.2.3-beta.3，供手动安装验证。\n支持 iPad 原生布局，宽屏播放时可在侧栏查看选集和剧集详情。\n支持按官方收藏夹筛选短剧，修复部分作品已发布集数显示不准确的问题。\n首页试看和正片支持默认静音，也可开启与其他应用同时播放。\n横屏倍速菜单改为透明浮层，横竖屏分别记住画面比例。\n未签名 IPA，需使用本人的证书签名后安装。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.3-beta.3/Hongguo-iOS-0.2.3-beta.3-unsigned.ipa",
-      "size": 5210475,
-      "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
-      "subtitle": "红果短剧原生 SwiftUI 客户端"
-    },
-    {
       "name": "果多",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "",
@@ -807,32 +908,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
       "size": 2015703,
       "subtitle": "开源 Parsec 客户端"
-    },
-    {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "跨平台短剧客户端",
-      "localizedDescription": "HGhubX：跨平台短剧客户端（Tauri 2 + React + Rust），覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。iOS 安装包为未签名 IPA，需要用自己的证书签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/hghubx.png",
-      "tintColor": "#0E7490",
-      "versions": [
-        {
-          "version": "3.10.0",
-          "buildVersion": "3.10.0",
-          "date": "2026-12-26T16:25:26Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
-          "size": 8290643,
-          "sha256": "7d60e0966a84c06e5314efac433c526d6e8ba0f605c08fcbd990a0a99a73c393",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "3.10.0",
-      "versionDate": "2026-12-26T16:25:26Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
-      "size": 8290643
     },
     {
       "name": "Orca",
@@ -983,31 +1058,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1%2B56/MD3Music-3D-unsigned.ipa",
       "size": 59313371,
       "subtitle": "基于酷狗音乐 API 的 Material 3 音乐播放"
-    },
-    {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "localizedDescription": "基于私有 API 的 iPhone 电池与充电监测，显示充电器功率、电芯功率、发热与各温度传感器。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/resistanceto-miniwatts.png",
-      "versions": [
-        {
-          "version": "1.8.0",
-          "buildVersion": "30",
-          "date": "2026-12-25T03:29:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-          "size": 3533319,
-          "sha256": "c76bd0c4edb6bda2fc60618c57a413b0ae74f37826804bed22b2e7d7b0c42fcb",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "1.8.0",
-      "versionDate": "2026-12-25T03:29:55Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-      "size": 3533319,
-      "subtitle": "基于私有 API 的 iPhone 电池与充电监测"
     },
     {
       "name": "RyukSign",
@@ -1193,31 +1243,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
       "size": 111471940,
       "subtitle": "实验性 Gecko 内核 iOS 浏览器"
-    },
-    {
-      "name": "iBuilder",
-      "bundleIdentifier": "dev.ibuilder.app",
-      "developerName": "Absenti",
-      "localizedDescription": "在 iPhone 上把 Switch 游戏构建成原生 iOS 应用——用你自己的游戏转储在手机上完成打包。需要 A14 或更新芯片、iOS 26。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/absenti-ibuilder.png",
-      "versions": [
-        {
-          "version": "0.2.7",
-          "buildVersion": "202612231818",
-          "date": "2026-12-23T18:20:36Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
-          "size": 113509728,
-          "sha256": "4dd725b27e9344a95a64fc6ca1393da8e86c95606bd31105849dce08769d7f90",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.2.7",
-      "versionDate": "2026-12-23T18:20:36Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
-      "size": 113509728,
-      "subtitle": "在 iPhone 上把 Switch 游戏构建成原生"
     },
     {
       "name": "WQGuard",
@@ -2850,31 +2875,6 @@
       "size": 36768050,
       "subtitle": "基于 Flutter 的跨平台 Jellyfin 客户端",
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/donutware-fladder.png"
-    },
-    {
-      "name": "GlobalRefresh",
-      "bundleIdentifier": "com.yoroin.globalrefresh",
-      "developerName": "Yoroin",
-      "localizedDescription": "基于 iOS 画中画的悬浮窗高刷辅助工具——后台保活与完全隐藏，适配 iOS 15–27。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/yoroin-globalrefresh-pip.png",
-      "versions": [
-        {
-          "version": "1.1.2",
-          "buildVersion": "2026112101",
-          "date": "2026-11-20T10:21:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
-          "size": 7878284,
-          "sha256": "776b590301dc70314323d8f5b0d3055d6d04e7b093b184d8c8d05eb363537e74",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.1.2",
-      "versionDate": "2026-11-20T10:21:33Z",
-      "versionDescription": "",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
-      "size": 7878284,
-      "subtitle": "基于 iOS 画中画的悬浮窗高刷辅助工具"
     },
     {
       "name": "UTM",
