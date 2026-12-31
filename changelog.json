@@ -1,2319 +1,2398 @@
 [
-  {
-    "date": "2026-12-31",
-    "syncedAt": "2026-12-31T07:06:18+08:00",
-    "appsTotal": 152,
-    "updated": [
-      {
-        "name": "HGhubX",
-        "from": "3.10.0",
-        "to": "3.10.4"
-      },
-      {
-        "name": "Samae",
-        "from": "3.3",
-        "to": "3.7.1"
-      },
-      {
-        "name": "Facet",
-        "from": "0.4.5",
-        "to": "0.4.8"
-      },
-      {
-        "name": "有个果（测试版 v0.2.3-beta.4）",
-        "from": "0.2.3-beta.3",
-        "to": "0.2.3-beta.4"
-      },
-      {
-        "name": "APP",
-        "from": "3.3.7",
-        "to": "3.3.8"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.3.1",
-        "to": "2.3.2"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.11",
-        "to": "2.4.12"
-      },
-      {
-        "name": "GlobalRefresh",
-        "from": "1.1.2",
-        "to": "1.1.3"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.2.7",
-        "to": "0.2.8"
-      },
-      {
-        "name": "TiebaPure",
-        "from": "1.5.0",
-        "to": "1.5.1"
-      },
-      {
-        "name": "Animeko",
-        "from": "6.5.0",
-        "to": "6.5.1"
-      },
-      {
-        "name": "MiniWatts",
-        "from": "1.8.0",
-        "to": "1.9.0"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.7.7",
-        "to": "1.7.8"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock",
-      "LSX4"
-    ],
-    "pushed": true,
-    "note": "无 open issue。PiliPlus 版本仍为 2.2.2，但测试构建由 5726（2.2.2-pre2）换为 5765（2.2.2-pre3），大小与哈希已同步更新。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，LSX4 最新正式版 android-v0.1.18 仍只有 APK、无 IPA，三者均不在源内，应用总数保持 152；更新应用包名与最低 iOS 均未变，无新增、无移除，图标无变更。"
-  },
-  {
-    "date": "2026-12-30",
-    "syncedAt": "2026-12-30T07:07:35+08:00",
-    "appsTotal": 152,
-    "updated": [
-      {
-        "name": "CoolapkDesktop",
-        "from": "1.51.3",
-        "to": "1.52.0"
-      },
-      {
-        "name": "SideInstaller",
-        "from": "2.7.3",
-        "to": "2.7.4"
-      },
-      {
-        "name": "Samae",
-        "from": "3.0.2",
-        "to": "3.3"
-      },
-      {
-        "name": "Facet",
-        "from": "0.2.6",
-        "to": "0.4.5"
-      },
-      {
-        "name": "Kazumi-Swift",
-        "from": "3.2.2",
-        "to": "3.2.3"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.38",
-        "to": "1.0.39"
-      },
-      {
-        "name": "MoviePilot",
-        "from": "2.2.1",
-        "to": "2.2.2"
-      },
-      {
-        "name": "BitChord",
-        "from": "1.3",
-        "to": "1.3.1"
-      },
-      {
-        "name": "APP",
-        "from": "3.3.6",
-        "to": "3.3.7"
-      },
-      {
-        "name": "Tsumiru",
-        "from": "1.8.0",
-        "to": "1.8.1"
-      },
-      {
-        "name": "TwinDesk",
-        "from": "3.6.3",
-        "to": "3.6.5"
-      },
-      {
-        "name": "GlassForSlabs",
-        "from": "2.2",
-        "to": "2.3"
-      },
-      {
-        "name": "Madeira",
-        "from": "0.3.30",
-        "to": "0.3.31"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.10",
-        "to": "2.4.11"
-      },
-      {
-        "name": "iap2loc",
-        "from": "0.2.4",
-        "to": "0.2.5"
-      },
-      {
-        "name": "Animeko",
-        "from": "6.4.1",
-        "to": "6.5.0"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock",
-      "LSX4"
-    ],
-    "pushed": true,
-    "note": "无 open issue。Ghost Remote 版本仍为 1.7.7，但构建由 479 升至 480（同版本换包，大小已同步更新）。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，LSX4 最新正式版 android-v0.1.18 仍只有 APK、无 IPA，三者均不在源内，应用总数保持 152；更新应用包名与最低 iOS 均未变，无新增、无移除。"
-  },
-  {
-    "date": "2026-12-29",
-    "syncedAt": "2026-12-29T07:09:33+08:00",
-    "appsTotal": 152,
-    "updated": [
-      {
-        "name": "Kazumi",
-        "from": "2.5.1",
-        "to": "2.5.2"
-      },
-      {
-        "name": "SideInstaller",
-        "from": "2.7.2",
-        "to": "2.7.3"
-      },
-      {
-        "name": "APP",
-        "from": "3.3.4",
-        "to": "3.3.6"
-      },
-      {
-        "name": "WrapPin",
-        "from": "1.0.29",
-        "to": "1.0.30"
-      },
-      {
-        "name": "TwinDesk",
-        "from": "3.5.1",
-        "to": "3.6.3"
-      },
-      {
-        "name": "Madeira",
-        "from": "0.3.23",
-        "to": "0.3.30"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.9",
-        "to": "2.4.10"
-      },
-      {
-        "name": "Mornye",
-        "from": "5.6.0",
-        "to": "5.6.1"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.94",
-        "to": "0.9.95"
-      },
-      {
-        "name": "TiebaPure",
-        "from": "1.4.15",
-        "to": "1.5.0"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.7.5",
-        "to": "1.7.7"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock",
-      "LSX4"
-    ],
-    "pushed": true,
-    "note": "无 open issue。LSX4 上游最新正式版变为 android-v0.1.18（只有 APK、无 IPA），iOS 版 ios-jit-128.9956/128.9957 均为 prerelease，上一正式 iOS 版 128.9955 因此掉出源，应用总数 153 → 152，无新增；BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；更新应用包名与最低 iOS 均未变，TiebaPure、Mornye 图标有变更。"
-  },
-  {
-    "date": "2026-12-28",
-    "syncedAt": "2026-12-28T07:07:00+08:00",
-    "appsTotal": 153,
-    "updated": [
-      {
-        "name": "OpenParsec",
-        "from": "2.0.0",
-        "to": "2.1.0"
-      },
-      {
-        "name": "SideInstaller",
-        "from": "2.7.1",
-        "to": "2.7.2"
-      },
-      {
-        "name": "Samae",
-        "from": "2.7.1",
-        "to": "3.0.2"
-      },
-      {
-        "name": "Husk",
-        "from": "3.4",
-        "to": "3.5.1"
-      },
-      {
-        "name": "AnimeFlow",
-        "from": "2.8.1",
-        "to": "2.8.2"
-      },
-      {
-        "name": "MoviePilot",
-        "from": "2.2.0",
-        "to": "2.2.1"
-      },
-      {
-        "name": "有个果（测试版 v0.2.3-beta.3）",
-        "from": "0.2.3-beta.2",
-        "to": "0.2.3-beta.3"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.2.4",
-        "to": "2.3.1"
-      },
-      {
-        "name": "AnymeX",
-        "from": "3.2.3",
-        "to": "3.2.4"
-      },
-      {
-        "name": "Madeira",
-        "from": "0.3.19",
-        "to": "0.3.23"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.8",
-        "to": "2.4.9"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.93",
-        "to": "0.9.94"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.8.2",
-        "to": "0.9.0"
-      },
-      {
-        "name": "IPA Decrypt",
-        "from": "1.1.6",
-        "to": "1.1.7"
-      },
-      {
-        "name": "果多",
-        "from": "2.2",
-        "to": "2.3"
-      },
-      {
-        "name": "PiliPlus",
-        "from": "2.2.2 (5717)",
-        "to": "2.2.2 (5726)"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "无 open issue。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153，无新增/移除，更新应用包名均未变，OpenParsec 最低 iOS 由 14.0 升至 15.0，其余最低 iOS 未变；PiliPlus 同为 2.2.2 但测试构建由 5717 换为 5726（2.2.2-pre2），大小与哈希已更新；Madeira 图标有变更。"
-  },
-  {
-    "date": "2026-12-27",
-    "syncedAt": "2026-12-27T07:11:50+08:00",
-    "appsTotal": 153,
-    "updated": [
-      {
-        "name": "AniBaka",
-        "from": "5.3.0",
-        "to": "5.3.1"
-      },
-      {
-        "name": "PiliPlus",
-        "from": "2.2.1",
-        "to": "2.2.2"
-      },
-      {
-        "name": "HGhubX",
-        "from": "3.9.3",
-        "to": "3.10.0"
-      },
-      {
-        "name": "Kazumi-Swift",
-        "from": "3.2.1",
-        "to": "3.2.2"
-      },
-      {
-        "name": "MoviePilot",
-        "from": "2.1.6",
-        "to": "2.2.0"
-      },
-      {
-        "name": "APP",
-        "from": "3.3.2",
-        "to": "3.3.4"
-      },
-      {
-        "name": "Orca",
-        "from": "0.2.0",
-        "to": "0.2.1"
-      },
-      {
-        "name": "TwinDesk",
-        "from": "3.5.0",
-        "to": "3.5.1"
-      },
-      {
-        "name": "Madeira",
-        "from": "0.3.6",
-        "to": "0.3.19"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.7",
-        "to": "2.4.8"
-      },
-      {
-        "name": "Open Screen Sharing",
-        "from": "1.1.0",
-        "to": "1.1.1"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "无 open issue。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153，无新增/移除，更新应用包名与最低 iOS 均未变。"
-  },
-  {
-    "date": "2026-12-26",
-    "syncedAt": "2026-12-26T07:06:37+08:00",
-    "appsTotal": 153,
-    "updated": [
-      {
-        "name": "TwinDesk",
-        "from": "3.4.1",
-        "to": "3.5.0"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.92",
-        "to": "0.9.93"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.7.4",
-        "to": "1.7.5"
-      },
-      {
-        "name": "SideInstaller",
-        "from": "2.6.0",
-        "to": "2.7.1"
-      },
-      {
-        "name": "APP",
-        "from": "3.3.1",
-        "to": "3.3.2"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.2.0",
-        "to": "3.3.0"
-      },
-      {
-        "name": "果多",
-        "from": "2.1",
-        "to": "2.2"
-      },
-      {
-        "name": "MoviePilot",
-        "from": "2.1.5",
-        "to": "2.1.6"
-      },
-      {
-        "name": "MD3Music",
-        "from": "6.2.0",
-        "to": "6.4.1"
-      },
-      {
-        "name": "Orca",
-        "from": "0.1.10",
-        "to": "0.2.0"
-      },
-      {
-        "name": "MiniWatts",
-        "from": "1.7.1",
-        "to": "1.8.0"
-      },
-      {
-        "name": "Madeira",
-        "from": "0.3.4",
-        "to": "0.3.6"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "无 open issue。Spotube 上游标签由 v6.2.0 更新为 v6.3.0，下载包已更新，但包内版本仍显示 1.0。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153。"
-  },
-  {
-    "date": "2026-12-25",
-    "syncedAt": "2026-12-25T06:59:33+08:00",
-    "appsTotal": 153,
-    "updated": [
-      {
-        "name": "Apollo Reborn",
-        "from": "4.2.1",
-        "to": "4.3.0"
-      },
-      {
-        "name": "CoolapkDesktop",
-        "from": null,
-        "to": "1.51.3"
-      },
-      {
-        "name": "Erosion-CN",
-        "from": "1.0.13",
-        "to": "1.0.19"
-      },
-      {
-        "name": "Mori",
-        "from": "4.9.0",
-        "to": "4.10.0"
-      },
-      {
-        "name": "NusaNX",
-        "from": "0.5",
-        "to": "0.5.1"
-      },
-      {
-        "name": "有个果（测试版 v0.2.3-beta.2）",
-        "from": "0.2.3-beta.1",
-        "to": "0.2.3-beta.2"
-      },
-      {
-        "name": "APP",
-        "from": "3.3.0",
-        "to": "3.3.1"
-      },
-      {
-        "name": "Tsumiru",
-        "from": "1.7.0",
-        "to": "1.8.0"
-      },
-      {
-        "name": "TwinDesk",
-        "from": "3.4.0",
-        "to": "3.4.1"
-      },
-      {
-        "name": "Madeira",
-        "from": "0.2.0",
-        "to": "0.3.4"
-      },
-      {
-        "name": "Mornye",
-        "from": "5.5.5",
-        "to": "5.6.0"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.91",
-        "to": "0.9.92"
-      },
-      {
-        "name": "VCMI",
-        "from": "1.7.5",
-        "to": "1.8"
-      },
-      {
-        "name": "IPA Decrypt",
-        "from": "1.1.5",
-        "to": "1.1.6"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.1.2",
-        "to": "3.2.0"
-      },
-      {
-        "name": "果多",
-        "from": "2.0",
-        "to": "2.1"
-      },
-      {
-        "name": "RyukSign",
-        "from": "4.5.0",
-        "to": "4.8.0"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.7.4 (build 465)",
-        "to": "1.7.4 (build 467)"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "无 open issue。CoolapkDesktop v1.51.3 已提供 IPA，重新加入源内，应用总数 152 → 153。Ghost Remote 版本仍为 1.7.4，build 由 465 更新为 467。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内。"
-  },
-  {
-    "date": "2026-12-24",
-    "syncedAt": "2026-12-24T07:09:03+08:00",
-    "appsTotal": 152,
-    "updated": [
-      {
-        "name": "Reynard Browser",
-        "from": "0.25.1",
-        "to": "0.26.1"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.2.6",
-        "to": "0.2.7"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.90",
-        "to": "0.9.91"
-      },
-      {
-        "name": "Erosion-CN",
-        "from": "1.0.11",
-        "to": "1.0.13"
-      },
-      {
-        "name": "WQGuard",
-        "from": "1.4.0",
-        "to": "1.4.2"
-      },
-      {
-        "name": "TwinDesk",
-        "from": "3.3.5",
-        "to": "3.4.0"
-      },
-      {
-        "name": "NusaNX",
-        "from": "0.4",
-        "to": "0.5"
-      },
-      {
-        "name": "Breeze",
-        "from": "3.1.4",
-        "to": "3.1.5"
-      },
-      {
-        "name": "WQManager",
-        "from": "0.7.2",
-        "to": "0.7.3"
-      },
-      {
-        "name": "GlassForSlabs",
-        "from": "2.1.1",
-        "to": "2.2"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.37",
-        "to": "1.0.38"
-      },
-      {
-        "name": "HGhubX",
-        "from": "3.9.2",
-        "to": "3.9.3"
-      },
-      {
-        "name": "RewindBox",
-        "from": "0.0.8",
-        "to": "0.0.12"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock",
-      "CoolapkDesktop"
-    ],
-    "pushed": true,
-    "note": "无 open issue。BCD 上游仓库仍返回 404，CoolapkDesktop 最新 v1.51.3 仍无 IPA，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，三者均未在源内；应用总数保持 152。"
-  },
-  {
-    "date": "2026-12-23",
-    "syncedAt": "2026-12-23T06:59:24+08:00",
-    "appsTotal": 152,
-    "updated": [
-      {
-        "name": "VRCM",
-        "from": "1.1.6",
-        "to": "1.1.7"
-      },
-      {
-        "name": "WQGuard",
-        "from": "1.3.7",
-        "to": "1.4.0"
-      },
-      {
-        "name": "PPSSPP",
-        "from": "20000.1.0",
-        "to": "20000.2.0"
-      },
-      {
-        "name": "GestaltX",
-        "from": "1.1.1",
-        "to": "1.2.4"
-      },
-      {
-        "name": "Samae",
-        "from": "2.6.2",
-        "to": "2.7.1"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.80",
-        "to": "0.9.90"
-      },
-      {
-        "name": "VeneraNext",
-        "from": "1.20.2",
-        "to": "1.21.0"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.2.3",
-        "to": "2.2.4"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.1.1",
-        "to": "3.1.2"
-      },
-      {
-        "name": "APP",
-        "from": "3.2.8",
-        "to": "3.3.0"
-      },
-      {
-        "name": "WQManager",
-        "from": "0.7.1",
-        "to": "0.7.2"
-      },
-      {
-        "name": "Pixiv-SwiftUI",
-        "from": "0.17.1",
-        "to": "0.17.2"
-      },
-      {
-        "name": "MoviePilot",
-        "from": "2.1.4",
-        "to": "2.1.5"
-      },
-      {
-        "name": "Swift C001APK",
-        "from": "2.5.2",
-        "to": "3.0.0"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.7.3",
-        "to": "1.7.4"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.6",
-        "to": "2.4.7"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.8.1",
-        "to": "0.8.2"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock",
-      "CoolapkDesktop"
-    ],
-    "pushed": true,
-    "note": "无 open issue。WQManager 0.7.2 包名由 mumu.pduola.WQManager 变为 mumu.pduola.HDManager、最低 iOS 由 26.0 降至 16.0。BCD 上游仓库仍返回 404，CoolapkDesktop 最新 v1.51.3 仍无 IPA，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，三者均未在源内；应用总数保持 152。"
-  },
-  {
-    "date": "2026-12-22",
-    "syncedAt": "2026-12-22T06:59:04+08:00",
-    "appsTotal": 152,
-    "updated": [
-      {
-        "name": "Kazumi",
-        "from": "2.5.0",
-        "to": "2.5.1"
-      },
-      {
-        "name": "YouProEXTRA",
-        "from": "21.50.4",
-        "to": "21.51.1"
-      },
-      {
-        "name": "HGhubX",
-        "from": "3.8.2",
-        "to": "3.9.2"
-      },
-      {
-        "name": "Kazumi-Swift",
-        "from": "3.2.0",
-        "to": "3.2.1"
-      },
-      {
-        "name": "APP",
-        "from": "3.2.6",
-        "to": "3.2.8"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.5",
-        "to": "2.4.6"
-      },
-      {
-        "name": "Simple Live",
-        "from": "1.13.4",
-        "to": "1.13.5"
-      },
-      {
-        "name": "Melee-PC",
-        "from": "0.4.2",
-        "to": "0.5.0"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.8.0",
-        "to": "0.8.1"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.1.0",
-        "to": "3.1.1"
-      },
-      {
-        "name": "果多",
-        "from": "1.3.2",
-        "to": "2.0"
-      },
-      {
-        "name": "Pixiv-SwiftUI",
-        "from": "0.17.0",
-        "to": "0.17.1"
-      }
-    ],
-    "failed": [
-      "BCD",
-      "BiliSponsorBlock",
-      "CoolapkDesktop"
-    ],
-    "pushed": true,
-    "note": "BCD 上游仓库 thebcd69/bcd-games 返回 404（仓库或 Release 已不可见，旧下载链接失效），CoolapkDesktop 最新 v1.51.3 仅有桌面端附件、无 IPA，两者本轮掉出源，应用总数由 154 降至 152；上游恢复 IPA 后下轮同步会自动加回。BiliSponsorBlock 最新 v2.1.0 仍无 IPA，未收录。无 open issue。"
-  },
-  {
-    "date": "2026-12-21",
-    "syncedAt": "2026-12-21T06:59:09+08:00",
-    "appsTotal": 154,
-    "updated": [
-      {
-        "name": "CarCanvas",
-        "from": "3.0.3",
-        "to": "3.0.4"
-      },
-      {
-        "name": "SideInstaller",
-        "from": "2.5.0",
-        "to": "2.6.0"
-      },
-      {
-        "name": "Samae",
-        "from": "2.5",
-        "to": "2.6.2"
-      },
-      {
-        "name": "Facet",
-        "from": "0.2.5",
-        "to": "0.2.6"
-      },
-      {
-        "name": "BiliFast",
-        "from": "1.6.1",
-        "to": "1.6.2"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.36",
-        "to": "1.0.37"
-      },
-      {
-        "name": "APP",
-        "from": "3.2.4",
-        "to": "3.2.6"
-      },
-      {
-        "name": "AnymeX",
-        "from": "3.2.2",
-        "to": "3.2.3"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.2",
-        "to": "2.4.5"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.75",
-        "to": "0.9.80"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.7.1",
-        "to": "0.8.0"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.0.6",
-        "to": "3.1.0"
-      },
-      {
-        "name": "Pixiv-SwiftUI",
-        "from": "0.16.3",
-        "to": "0.17.0"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-20",
-    "syncedAt": "2026-12-20T06:59:15+08:00",
-    "appsTotal": 154,
-    "updated": [
-      {
-        "name": "AniCh",
-        "from": "1.5.31",
-        "to": "1.5.32"
-      },
-      {
-        "name": "APP",
-        "from": "3.2.3",
-        "to": "3.2.4"
-      },
-      {
-        "name": "BCD",
-        "from": "0.1.1014",
-        "to": "0.1.1023"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.1",
-        "to": "2.4.2"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.0.5",
-        "to": "3.0.6"
-      },
-      {
-        "name": "Flake",
-        "from": "1.2.3",
-        "to": "1.2.5"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-19",
-    "syncedAt": "2026-12-19T11:00:35+08:00",
-    "appsTotal": 154,
-    "updated": [
-      {
-        "name": "ResSet27",
-        "from": null,
-        "to": "1.0"
-      },
-      {
-        "name": "Samae",
-        "from": null,
-        "to": "2.5"
-      },
-      {
-        "name": "Flake",
-        "from": null,
-        "to": "1.2.3"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "新增 ResSet27、Samae、Flake 三个 hotd0g 应用"
-  },
-  {
-    "date": "2026-12-19",
-    "syncedAt": "2026-12-19T07:11:49+08:00",
-    "appsTotal": 151,
-    "updated": [
-      {
-        "name": "VeneraNext",
-        "from": "1.20.1",
-        "to": "1.20.2"
-      },
-      {
-        "name": "AnimeFlow",
-        "from": "2.8.0",
-        "to": "2.8.1"
-      },
-      {
-        "name": "红果独立版（测试版 v0.2.3-beta.1）",
-        "from": "0.2.2",
-        "to": "0.2.3-beta.1"
-      },
-      {
-        "name": "APP",
-        "from": "3.2.2",
-        "to": "3.2.3"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.2.2",
-        "to": "2.2.3"
-      },
-      {
-        "name": "GlassForSlabs",
-        "from": "2.1",
-        "to": "2.1.1"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.4.0",
-        "to": "2.4.1"
-      },
-      {
-        "name": "Mornye",
-        "from": "5.5.1",
-        "to": "5.5.5"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.74",
-        "to": "0.9.75"
-      },
-      {
-        "name": "Account Atlas",
-        "from": "2.9",
-        "to": "3.0.1"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.2.5",
-        "to": "0.2.6"
-      },
-      {
-        "name": "Reloc",
-        "from": null,
-        "to": "1.0.7"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.0.4",
-        "to": "3.0.5"
-      },
-      {
-        "name": "果多",
-        "from": "1.3.1",
-        "to": "1.3.2"
-      },
-      {
-        "name": "音多",
-        "from": "2.2",
-        "to": "2.3"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "新增 Reloc 1.0.7（issue #4，官方无 IPA，包来自社区 fork taijiu/Reloc）；LiLite 上游最新为 mac 版 Release，已跳过保留 iOS 1.0.80"
-  },
-  {
-    "date": "2026-12-18",
-    "syncedAt": "2026-12-18T11:06:54+08:00",
-    "appsTotal": 150,
-    "updated": [
-      {
-        "name": "GlassForSlabs",
-        "from": null,
-        "to": "2.1"
-      },
-      {
-        "name": "Placard",
-        "from": null,
-        "to": "2.1.0"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "新增 GlassForSlabs（直板也要玻璃）与 Placard"
-  },
-  {
-    "date": "2026-12-18",
-    "syncedAt": "2026-12-18T09:42:00+08:00",
-    "appsTotal": 148,
-    "updated": [
-      {
-        "name": "Facet",
-        "from": null,
-        "to": "0.2.5"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "新增 Facet（huami1314/Facet，hotd0g 系统外观定制）"
-  },
-  {
-    "date": "2026-12-18",
-    "syncedAt": "2026-12-18T09:12:44+08:00",
-    "appsTotal": 147,
-    "updated": [
-      {
-        "name": "VeneraNext",
-        "from": "1.20.0",
-        "to": "1.20.1"
-      },
-      {
-        "name": "MoviePilot",
-        "from": "2.1.3",
-        "to": "2.1.4"
-      },
-      {
-        "name": "BitChord",
-        "from": "1.0.2",
-        "to": "1.3"
-      },
-      {
-        "name": "APP",
-        "from": "3.2.0",
-        "to": "3.2.2"
-      },
-      {
-        "name": "Opaline",
-        "from": "1.12.0",
-        "to": "1.13.0"
-      },
-      {
-        "name": "XeniOS",
-        "from": "2.3.5",
-        "to": "2.4.0"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.73",
-        "to": "0.9.74"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.2.4",
-        "to": "0.2.5"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.6.11",
-        "to": "0.7.1"
-      },
-      {
-        "name": "Dusklight",
-        "from": "2.0.3",
-        "to": "2.0.4"
-      },
-      {
-        "name": "果多",
-        "from": "1.3.0",
-        "to": "1.3.1"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-17",
-    "syncedAt": "2026-12-17T09:31:24+08:00",
-    "appsTotal": 147,
-    "updated": [
-      {
-        "name": "AniCh",
-        "from": "1.5.30",
-        "to": "1.5.31"
-      },
-      {
-        "name": "CarCanvas",
-        "from": "3.0.2",
-        "to": "3.0.3"
-      },
-      {
-        "name": "WCLab",
-        "from": "2.0.3",
-        "to": "2.0.5"
-      },
-      {
-        "name": "ZhihuMinusMinus",
-        "from": "0.10.2",
-        "to": "0.10.3"
-      },
-      {
-        "name": "Erosion-CN",
-        "from": "1.0.10",
-        "to": "1.0.11"
-      },
-      {
-        "name": "Kazumi-Swift",
-        "from": "3.1.10",
-        "to": "3.2.0"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.79",
-        "to": "1.0.80"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.34",
-        "to": "1.0.36"
-      },
-      {
-        "name": "Mori",
-        "from": "4.8.0",
-        "to": "4.9.0"
-      },
-      {
-        "name": "红果独立版",
-        "from": "0.2.2-beta.2",
-        "to": "0.2.2"
-      },
-      {
-        "name": "APP",
-        "from": "3.1.9",
-        "to": "3.2.0"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.2.1",
-        "to": "2.2.2"
-      },
-      {
-        "name": "StikDebug",
-        "from": "3.3.0",
-        "to": "3.4.0"
-      },
-      {
-        "name": "BCD",
-        "from": "0.1.1012",
-        "to": "0.1.1014"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.72",
-        "to": "0.9.73"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.2.2",
-        "to": "0.2.4"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.0.3",
-        "to": "3.0.4"
-      },
-      {
-        "name": "iRAM+",
-        "from": "1.3.1",
-        "to": "1.3.2"
-      },
-      {
-        "name": "PPSSPP",
-        "from": "20000.0.0",
-        "to": "20000.1.0"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.7.0",
-        "to": "1.7.3"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "红果独立版由 0.2.2-beta.2 更新为正式版 0.2.2；BiliSponsorBlock 最新 v2.1.0 无 IPA，未收录。无 open issue。"
-  },
-  {
-    "date": "2026-12-16",
-    "syncedAt": "2026-12-16T09:37:37+08:00",
-    "appsTotal": 147,
-    "updated": [
-      {
-        "name": "AniCh",
-        "from": "1.5.29",
-        "to": "1.5.30"
-      },
-      {
-        "name": "ManicEMU",
-        "from": "2.0.2",
-        "to": "2.1.0"
-      },
-      {
-        "name": "JoyComic",
-        "from": "2.0.0",
-        "to": "2.0.1"
-      },
-      {
-        "name": "SideInstaller",
-        "from": null,
-        "to": "2.5.0"
-      },
-      {
-        "name": "ZhihuMinusMinus",
-        "from": "0.10.1",
-        "to": "0.10.2"
-      },
-      {
-        "name": "Erosion-CN",
-        "from": "1.0.9",
-        "to": "1.0.10"
-      },
-      {
-        "name": "AirBeep",
-        "from": "3.0.7",
-        "to": "3.0.8"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.78",
-        "to": "1.0.79"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.32",
-        "to": "1.0.34"
-      },
-      {
-        "name": "Reynard Browser",
-        "from": "0.25.0",
-        "to": "0.25.1"
-      },
-      {
-        "name": "APP",
-        "from": "3.1.7",
-        "to": "3.1.9"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.2",
-        "to": "2.2.1"
-      },
-      {
-        "name": "TwinDesk",
-        "from": "3.3.4",
-        "to": "3.3.5"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.6.8",
-        "to": "0.6.11"
-      },
-      {
-        "name": "DouDuo",
-        "from": "3.0.2",
-        "to": "3.0.3"
-      },
-      {
-        "name": "RyukSign",
-        "from": "4.4.0",
-        "to": "4.5.0"
-      },
-      {
-        "name": "VortX",
-        "from": "0.5.8-beta.1",
-        "to": "0.5.8-beta.2"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "新增 SideInstaller 2.5.0（issue #3）；BiliSponsorBlock 最新 v2.1.0 无 IPA，未收录。"
-  },
-  {
-    "date": "2026-12-15",
-    "syncedAt": "2026-12-15T09:32:35+08:00",
-    "appsTotal": 146,
-    "updated": [
-      {
-        "name": "LiLite",
-        "from": "1.0.77",
-        "to": "1.0.78"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.29",
-        "to": "1.0.32"
-      },
-      {
-        "name": "APP",
-        "from": "3.1.6",
-        "to": "3.1.7"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.1.1",
-        "to": "2.2"
-      },
-      {
-        "name": "BCD",
-        "from": "0.1.1009",
-        "to": "0.1.1012"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.71",
-        "to": "0.9.72"
-      },
-      {
-        "name": "DouDuo",
-        "from": "2.3.0",
-        "to": "3.0.2"
-      },
-      {
-        "name": "音多",
-        "from": "2.1",
-        "to": "2.2"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-14",
-    "syncedAt": "2026-12-14T15:58:35+08:00",
-    "appsTotal": 146,
-    "updated": [
-      {
-        "name": "CatLoc",
-        "from": null,
-        "to": "1.0"
-      },
-      {
-        "name": "AirBeep",
-        "from": "3.0.5",
-        "to": "3.0.7"
-      },
-      {
-        "name": "WQGuard",
-        "from": "1.3.6",
-        "to": "1.3.7"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.76",
-        "to": "1.0.77"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.28",
-        "to": "1.0.29"
-      },
-      {
-        "name": "Coda",
-        "from": "0.1.6",
-        "to": "0.1.7"
-      },
-      {
-        "name": "Breeze",
-        "from": "3.1.3",
-        "to": "3.1.4"
-      },
-      {
-        "name": "CarCanvas",
-        "from": "3.0.1",
-        "to": "3.0.2"
-      },
-      {
-        "name": "iap2loc",
-        "from": "0.2.3",
-        "to": "0.2.4"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "按 issue #2 提交新增 CatLoc 1.0（iiranlin/CatLoc，虚拟定位、内置隧道）。"
-  },
-  {
-    "date": "2026-12-14",
-    "syncedAt": "2026-12-14T09:35:42+08:00",
-    "appsTotal": 145,
-    "updated": [
-      {
-        "name": "Force Duo",
-        "from": null,
-        "to": "2.1"
-      },
-      {
-        "name": "iReloc",
-        "from": null,
-        "to": "1.1.0"
-      },
-      {
-        "name": "Apollo Reborn",
-        "from": "4.2.0",
-        "to": "4.2.1"
-      },
-      {
-        "name": "APP",
-        "from": "3.1.4",
-        "to": "3.1.6"
-      },
-      {
-        "name": "YouProEXTRA",
-        "from": "21.49.5",
-        "to": "21.50.4"
-      },
-      {
-        "name": "红果独立版（测试版 v0.2.2-beta.2）",
-        "from": "0.2.1",
-        "to": "0.2.2-beta.2"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.74",
-        "to": "1.0.76"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.6.5",
-        "to": "0.6.8"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.63",
-        "to": "0.9.71"
-      },
-      {
-        "name": "Open Screen Sharing",
-        "from": "1.0.12",
-        "to": "1.1.0"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.26",
-        "to": "1.0.28"
-      },
-      {
-        "name": "Kazumi",
-        "from": "2.4.9",
-        "to": "2.5.0"
-      },
-      {
-        "name": "IPA Decrypt",
-        "from": "1.1.3",
-        "to": "1.1.5"
-      },
-      {
-        "name": "Reynard Browser",
-        "from": "0.24.3",
-        "to": "0.25.0"
-      },
-      {
-        "name": "CarCanvas",
-        "from": "3.0.0",
-        "to": "3.0.1"
-      },
-      {
-        "name": "NusaNX",
-        "from": "0.3.1",
-        "to": "0.4"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "源内应用改为按更新日期倒序（最近更新在最上面）；新增 iReloc 1.1.0、Force Duo 2.1；红果独立版上游源文件改名（source-cn.json → source.json）已修复。"
-  },
-  {
-    "date": "2026-12-13",
-    "syncedAt": "2026-12-13T09:33:39+08:00",
-    "appsTotal": 143,
-    "updated": [
-      {
-        "name": "AniBaka",
-        "from": "5.2.5",
-        "to": "5.3.0"
-      },
-      {
-        "name": "Swift C001APK",
-        "from": "2.3.1",
-        "to": "2.5.2"
-      },
-      {
-        "name": "CarCanvas",
-        "from": "2.1.2",
-        "to": "3.0.0"
-      },
-      {
-        "name": "CoolapkDesktop",
-        "from": "1.51.1",
-        "to": "1.51.2"
-      },
-      {
-        "name": "WCLab",
-        "from": "1.0.4",
-        "to": "2.0.3"
-      },
-      {
-        "name": "Erosion-CN",
-        "from": "1.0.8",
-        "to": "1.0.9"
-      },
-      {
-        "name": "Camlo",
-        "from": "1.3.4",
-        "to": "1.3.5"
-      },
-      {
-        "name": "Kazumi-Swift",
-        "from": "3.1.9",
-        "to": "3.1.10"
-      },
-      {
-        "name": "AirBeep",
-        "from": "2.5.2",
-        "to": "3.0.5"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.73",
-        "to": "1.0.74"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.22",
-        "to": "1.0.26"
-      },
-      {
-        "name": "APP",
-        "from": "3.1.3",
-        "to": "3.1.4"
-      },
-      {
-        "name": "VortX",
-        "from": "0.5.7",
-        "to": "0.5.8"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.51",
-        "to": "0.9.63"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.2.1",
-        "to": "0.2.2"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.6.0",
-        "to": "0.6.5"
-      },
-      {
-        "name": "音多",
-        "from": "2.0",
-        "to": "2.1"
-      },
-      {
-        "name": "Kumone",
-        "from": "0.4.1",
-        "to": "0.4.2"
-      },
-      {
-        "name": "Coda",
-        "from": null,
-        "to": "0.1.6"
-      }
-    ],
-    "failed": [
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-12",
-    "syncedAt": "2026-12-12T09:29:02+08:00",
-    "appsTotal": 142,
-    "updated": [
-      {
-        "name": "VeneraNext",
-        "from": "1.19.0",
-        "to": "1.20.0"
-      },
-      {
-        "name": "HGhubX",
-        "from": "3.8.0",
-        "to": "3.8.2"
-      },
-      {
-        "name": "AnimeFlow",
-        "from": "2.7.1",
-        "to": "2.8.0"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.71",
-        "to": "1.0.73"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.21",
-        "to": "1.0.22"
-      },
-      {
-        "name": "APP",
-        "from": "3.1.2",
-        "to": "3.1.3"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.1",
-        "to": "2.1.1"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.5.35",
-        "to": "0.6.0"
-      },
-      {
-        "name": "音多",
-        "from": "0.10.0",
-        "to": "2.0"
-      },
-      {
-        "name": "Kumone",
-        "from": "0.4.0",
-        "to": "0.4.1"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.6.44",
-        "to": "1.7.0"
-      }
-    ],
-    "failed": [
-      "Coda",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-11",
-    "syncedAt": "2026-12-11T16:16:33+08:00",
-    "appsTotal": 142,
-    "updated": [
-      {
-        "name": "APP",
-        "from": "3.1.1",
-        "to": "3.1.2"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.5.34",
-        "to": "0.5.35"
-      }
-    ],
-    "failed": [
-      "Coda",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "修复 KMusic 2.3.0 空日期导致 SideStore 无法导入（date 为 null）；源格式按 AltGallery 对齐，新增顶层 message 与 sourceicon，同步脚本加空日期兜底，今后不再出现"
-  },
-  {
-    "date": "2026-12-11",
-    "syncedAt": "2026-12-11T09:29:43+08:00",
-    "appsTotal": 142,
-    "updated": [
-      {
-        "name": "Regram (Duplicate)",
-        "from": "457.0.0",
-        "to": "458.0.0"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.70",
-        "to": "1.0.71"
-      },
-      {
-        "name": "BCD",
-        "from": "0.1.1005",
-        "to": "0.1.1009"
-      },
-      {
-        "name": "WQ Files",
-        "from": "0.9.50",
-        "to": "0.9.51"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.5.28",
-        "to": "0.5.34"
-      },
-      {
-        "name": "DouDuo",
-        "from": "2.2.0",
-        "to": "2.3.0"
-      },
-      {
-        "name": "果多",
-        "from": "1.2.0",
-        "to": "1.3.0"
-      },
-      {
-        "name": "Kumone",
-        "from": "0.3.38",
-        "to": "0.4.0"
-      }
-    ],
-    "failed": [
-      "Coda",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-10",
-    "syncedAt": "2026-12-10T23:36:57+08:00",
-    "appsTotal": 142,
-    "updated": [
-      {
-        "name": "WCLab",
-        "from": null,
-        "to": "1.0.4"
-      },
-      {
-        "name": "HGhubX",
-        "from": "3.7.2",
-        "to": "3.8.0"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.19",
-        "to": "1.0.21"
-      },
-      {
-        "name": "红果独立版",
-        "from": "0.2.0",
-        "to": "0.2.1"
-      },
-      {
-        "name": "cilicili",
-        "from": "2.0.3",
-        "to": "2.1"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.5.21",
-        "to": "0.5.28"
-      },
-      {
-        "name": "WQManager",
-        "from": "0.7.0",
-        "to": "0.7.1"
-      },
-      {
-        "name": "RyukSign",
-        "from": "4.3.0",
-        "to": "4.4.0"
-      }
-    ],
-    "failed": [],
-    "pushed": true,
-    "note": "新增 WCLab 1.0.4（huami1314/WCLab）"
-  },
-  {
-    "date": "2026-12-10",
-    "syncedAt": "2026-12-10T09:32:28+08:00",
-    "appsTotal": 141,
-    "updated": [
-      {
-        "name": "JoyComic",
-        "from": "1.0.01",
-        "to": "2.0.0"
-      },
-      {
-        "name": "HGhubX",
-        "from": "3.7.0",
-        "to": "3.7.2"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.68",
-        "to": "1.0.70"
-      },
-      {
-        "name": "LSX4",
-        "from": "128.9954",
-        "to": "128.9955"
-      },
-      {
-        "name": "i短剧",
-        "from": "1.0.18",
-        "to": "1.0.19"
-      },
-      {
-        "name": "APP",
-        "from": "3.1.0",
-        "to": "3.1.1"
-      },
-      {
-        "name": "StikDebug",
-        "from": "3.2.2",
-        "to": "3.3.0"
-      },
-      {
-        "name": "Tsumiru",
-        "from": "1.6.6",
-        "to": "1.7.0"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.2.0",
-        "to": "0.2.1"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.5.14",
-        "to": "0.5.21"
-      },
-      {
-        "name": "IPA Decrypt",
-        "from": "1.1.2",
-        "to": "1.1.3"
-      },
-      {
-        "name": "PPSSPP",
-        "from": "1.20.4",
-        "to": "20000.0.0"
-      },
-      {
-        "name": "Feather",
-        "from": "2.9.0",
-        "to": "2.10.0"
-      },
-      {
-        "name": "Ghost Remote",
-        "from": "1.6.43",
-        "to": "1.6.44"
-      }
-    ],
-    "failed": [
-      "Coda",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true
-  },
-  {
-    "date": "2026-12-09",
-    "syncedAt": "2026-12-09T09:52:21+08:00",
-    "appsTotal": 141,
-    "updated": [
-      {
-        "name": "CoolapkDesktop",
-        "from": "1.51.0",
-        "to": "1.51.1"
-      },
-      {
-        "name": "Musly",
-        "from": "2.0.3",
-        "to": "2.1.0"
-      },
-      {
-        "name": "HGhubX",
-        "from": "3.6.3",
-        "to": "3.7.0"
-      },
-      {
-        "name": "Kazumi-Swift",
-        "from": "3.1.8",
-        "to": "3.1.9"
-      },
-      {
-        "name": "LiLite",
-        "from": "1.0.67",
-        "to": "1.0.68"
-      },
-      {
-        "name": "APP",
-        "from": "3.0.9",
-        "to": "3.1.0"
-      },
-      {
-        "name": "BCD",
-        "from": "0.1.1000",
-        "to": "0.1.1005"
-      },
-      {
-        "name": "Orca",
-        "from": "0.1.8",
-        "to": "0.1.10"
-      },
-      {
-        "name": "TwinDesk",
-        "from": "3.3.3",
-        "to": "3.3.4"
-      },
-      {
-        "name": "iBuilder",
-        "from": "0.1.8",
-        "to": "0.2.0"
-      },
-      {
-        "name": "PortQuarry",
-        "from": "0.5.9",
-        "to": "0.5.14"
-      },
-      {
-        "name": "IPA Decrypt",
-        "from": "1.1.1",
-        "to": "1.1.2"
-      },
-      {
-        "name": "DouDuo",
-        "from": "2.1.1",
-        "to": "2.2.0"
-      },
-      {
-        "name": "GuoDuo",
-        "from": "1.1.8",
-        "to": "1.2.0"
-      },
-      {
-        "name": "音多",
-        "from": null,
-        "to": "0.10.0"
-      },
-      {
-        "name": "WQManager",
-        "from": "0.6.2",
-        "to": "0.7.0"
-      },
-      {
-        "name": "Rich4Renew",
-        "from": "1.3.0",
-        "to": "1.4.2"
-      }
-    ],
-    "failed": [
-      "Coda",
-      "BiliSponsorBlock"
-    ],
-    "pushed": true,
-    "note": "CoolapkDesktop 回归：v1.51.1 已附 IPA（09:23 同步时该版本暂无 IPA，曾短暂掉出源），应用总数由 140 增至 141；Coda、BiliSponsorBlock 仍因上游无可用 IPA 未入源。源文件与三份镜像变体均已推送。"
-  },
-  {
-    "appsTotal": 140,
-    "date": "2026-12-08",
-    "failed": [
-      "Coda",
-      "BiliSponsorBlock"
-    ],
-    "note": "Coda、BiliSponsorBlock 因来源抓取失败已从源中移除（Coda 无法解析最新 Release；BiliSponsorBlock 最新 Release v2.1.0 无 IPA 附件），应用总数由 142 降至 140。",
-    "pushed": true,
-    "removed": [
-      "Coda",
-      "BiliSponsorBlock"
-    ],
-    "syncedAt": "2026-12-08T09:23:16+08:00",
-    "updated": [
-      {
-        "from": "1.50.0",
-        "name": "CoolapkDesktop",
-        "to": "1.51.0"
-      },
-      {
-        "from": "2.4.8",
-        "name": "Kazumi",
-        "to": "2.4.9"
-      },
-      {
-        "from": "21.47.6",
-        "name": "YouProEXTRA",
-        "to": "21.49.5"
-      },
-      {
-        "from": "3.5.7",
-        "name": "HGhubX",
-        "to": "3.6.3"
-      },
-      {
-        "from": "1.6.0",
-        "name": "BiliFast",
-        "to": "1.6.1"
-      },
-      {
-        "from": "3.1.7",
-        "name": "Kazumi-Swift",
-        "to": "3.1.8"
-      },
-      {
-        "from": "1.0.66",
-        "name": "LiLite",
-        "to": "1.0.67"
-      },
-      {
-        "from": "1.0.15",
-        "name": "i短剧",
-        "to": "1.0.18"
-      },
-      {
-        "from": "2.1.2",
-        "name": "MoviePilot",
-        "to": "2.1.3"
-      },
-      {
-        "from": "2.0.2",
-        "name": "cilicili",
-        "to": "2.0.3"
-      },
-      {
-        "from": "0.9.40",
-        "name": "WQ Files",
-        "to": "0.9.50"
-      },
-      {
-        "from": "2.8",
-        "name": "Account Atlas",
-        "to": "2.9"
-      }
-    ]
-  },
-  {
-    "appsTotal": 142,
-    "date": "2026-12-07",
-    "failed": [],
-    "pushed": true,
-    "syncedAt": "2026-12-07T09:23:14+08:00",
-    "updated": [
-      {
-        "from": null,
-        "name": "Swift C001APK",
-        "to": "2.3.1"
-      },
-      {
-        "from": null,
-        "name": "Kazumi",
-        "to": "2.4.8"
-      },
-      {
-        "from": null,
-        "name": "HGhubX",
-        "to": "3.5.7"
-      },
-      {
-        "from": null,
-        "name": "Kazumi-Swift",
-        "to": "3.1.7"
-      },
-      {
-        "from": null,
-        "name": "LiLite",
-        "to": "1.0.66"
-      },
-      {
-        "from": null,
-        "name": "i短剧",
-        "to": "1.0.15"
-      },
-      {
-        "from": null,
-        "name": "Reynard Browser",
-        "to": "0.24.3"
-      },
-      {
-        "from": null,
-        "name": "MoviePilot",
-        "to": "2.1.2"
-      },
-      {
-        "from": null,
-        "name": "红果独立版",
-        "to": "0.2.0"
-      },
-      {
-        "from": null,
-        "name": "APP",
-        "to": "3.0.9"
-      },
-      {
-        "from": null,
-        "name": "cilicili",
-        "to": "2.0.2"
-      },
-      {
-        "from": null,
-        "name": "Breeze",
-        "to": "3.1.3"
-      },
-      {
-        "from": null,
-        "name": "PortQuarry",
-        "to": "0.5.9"
-      },
-      {
-        "from": null,
-        "name": "DouDuo",
-        "to": "2.1.1"
-      },
-      {
-        "from": null,
-        "name": "MiniWatts",
-        "to": "1.7.1"
-      }
-    ]
-  },
-  {
-    "appsTotal": 142,
-    "date": "2026-12-06",
-    "failed": [],
-    "pushed": true,
-    "syncedAt": "2026-12-06T09:23:14+08:00",
-    "updated": [
-      {
-        "from": null,
-        "name": "Kazumi-Swift",
-        "to": "3.1.6"
-      },
-      {
-        "from": null,
-        "name": "LiLite",
-        "to": "1.0.63"
-      },
-      {
-        "from": null,
-        "name": "MoviePilot",
-        "to": "2.1.1"
-      },
-      {
-        "from": null,
-        "name": "Mornye",
-        "to": "5.5.1"
-      },
-      {
-        "from": null,
-        "name": "DouDuo",
-        "to": "2.1.0"
-      },
-      {
-        "from": null,
-        "name": "GuoDuo",
-        "to": "1.1.8"
-      }
-    ]
-  },
-  {
-    "appsTotal": 142,
-    "date": "2026-12-05",
-    "failed": [],
-    "pushed": true,
-    "syncedAt": "2026-12-05T09:23:14+08:00",
-    "updated": [
-      {
-        "from": "4.1.0",
-        "name": "Apollo Reborn",
-        "to": "4.2.0"
-      },
-      {
-        "from": "3.3.1",
-        "name": "HGhubX",
-        "to": "3.4.1"
-      },
-      {
-        "from": "1.5.0",
-        "name": "BiliFast",
-        "to": "1.6.0"
-      },
-      {
-        "from": "1.0.60",
-        "name": "LiLite",
-        "to": "1.0.61"
-      },
-      {
-        "from": "1.0.12",
-        "name": "i短剧",
-        "to": "1.0.13"
-      },
-      {
-        "from": "4.7.0",
-        "name": "Mori",
-        "to": "4.8.0"
-      },
-      {
-        "from": "3.0.6",
-        "name": "APP",
-        "to": "3.0.7"
-      },
-      {
-        "from": "0.9.32",
-        "name": "WQ Files",
-        "to": "0.9.40"
-      },
-      {
-        "from": "0.3.3",
-        "name": "PortQuarry",
-        "to": "0.5.1"
-      }
-    ]
-  },
-  {
-    "appsTotal": 142,
-    "date": "2026-12-04",
-    "failed": [],
-    "note": "批量添加完成，源内应用从 8 个扩至 142 个；全部应用补齐中文描述与简介。",
-    "pushed": true,
-    "syncedAt": "2026-12-04T18:47:00+08:00",
-    "updated": []
-  }
+ {
+  "date": "2027-01-01",
+  "syncedAt": "2027-01-01T07:11:11+08:00",
+  "appsTotal": 152,
+  "updated": [
+   {
+    "name": "音多",
+    "from": "2.3",
+    "to": "2.4"
+   },
+   {
+    "name": "VCMI",
+    "from": "1.8",
+    "to": "1.8.1"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.3.0",
+    "to": "3.4.0"
+   },
+   {
+    "name": "VeneraNext",
+    "from": "1.21.0",
+    "to": "1.22.0"
+   },
+   {
+    "name": "Samae",
+    "from": "3.7.1",
+    "to": "3.9.3"
+   },
+   {
+    "name": "Nuvio",
+    "from": "1.0.1",
+    "to": "1.1.0"
+   },
+   {
+    "name": "果多",
+    "from": "2.3",
+    "to": "2.4"
+   },
+   {
+    "name": "APP",
+    "from": "3.3.8",
+    "to": "3.3.9"
+   },
+   {
+    "name": "Facet",
+    "from": "0.4.8",
+    "to": "0.4.12"
+   },
+   {
+    "name": "WCLab",
+    "from": "2.0.5",
+    "to": "2.0.6"
+   },
+   {
+    "name": "BiliFast",
+    "from": "1.6.2",
+    "to": "1.7.0"
+   },
+   {
+    "name": "JoyComic",
+    "from": "2.0.1",
+    "to": "2.1.0"
+   },
+   {
+    "name": "GlobalRefresh",
+    "from": "1.1.3",
+    "to": "1.1.3fix"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock",
+   "LSX4"
+  ],
+  "pushed": true,
+  "note": "无 open issue。JoyComic 2.1.0 包名由 com.example.joycomic 改为 top.ojason.joycomic，订阅者更新会装成新应用、旧应用数据不迁移，图标已同步更新；其余更新应用包名与最低 iOS 均未变。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，LSX4 最新正式版 android-v0.1.18 仍只有 APK、无 IPA，三者均不在源内，应用总数保持 152，无新增、无移除。"
+ },
+ {
+  "date": "2026-12-31",
+  "syncedAt": "2026-12-31T07:06:18+08:00",
+  "appsTotal": 152,
+  "updated": [
+   {
+    "name": "HGhubX",
+    "from": "3.10.0",
+    "to": "3.10.4"
+   },
+   {
+    "name": "Samae",
+    "from": "3.3",
+    "to": "3.7.1"
+   },
+   {
+    "name": "Facet",
+    "from": "0.4.5",
+    "to": "0.4.8"
+   },
+   {
+    "name": "有个果（测试版 v0.2.3-beta.4）",
+    "from": "0.2.3-beta.3",
+    "to": "0.2.3-beta.4"
+   },
+   {
+    "name": "APP",
+    "from": "3.3.7",
+    "to": "3.3.8"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.3.1",
+    "to": "2.3.2"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.11",
+    "to": "2.4.12"
+   },
+   {
+    "name": "GlobalRefresh",
+    "from": "1.1.2",
+    "to": "1.1.3"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.2.7",
+    "to": "0.2.8"
+   },
+   {
+    "name": "TiebaPure",
+    "from": "1.5.0",
+    "to": "1.5.1"
+   },
+   {
+    "name": "Animeko",
+    "from": "6.5.0",
+    "to": "6.5.1"
+   },
+   {
+    "name": "MiniWatts",
+    "from": "1.8.0",
+    "to": "1.9.0"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.7.7",
+    "to": "1.7.8"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock",
+   "LSX4"
+  ],
+  "pushed": true,
+  "note": "无 open issue。PiliPlus 版本仍为 2.2.2，但测试构建由 5726（2.2.2-pre2）换为 5765（2.2.2-pre3），大小与哈希已同步更新。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，LSX4 最新正式版 android-v0.1.18 仍只有 APK、无 IPA，三者均不在源内，应用总数保持 152；更新应用包名与最低 iOS 均未变，无新增、无移除，图标无变更。"
+ },
+ {
+  "date": "2026-12-30",
+  "syncedAt": "2026-12-30T07:07:35+08:00",
+  "appsTotal": 152,
+  "updated": [
+   {
+    "name": "CoolapkDesktop",
+    "from": "1.51.3",
+    "to": "1.52.0"
+   },
+   {
+    "name": "SideInstaller",
+    "from": "2.7.3",
+    "to": "2.7.4"
+   },
+   {
+    "name": "Samae",
+    "from": "3.0.2",
+    "to": "3.3"
+   },
+   {
+    "name": "Facet",
+    "from": "0.2.6",
+    "to": "0.4.5"
+   },
+   {
+    "name": "Kazumi-Swift",
+    "from": "3.2.2",
+    "to": "3.2.3"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.38",
+    "to": "1.0.39"
+   },
+   {
+    "name": "MoviePilot",
+    "from": "2.2.1",
+    "to": "2.2.2"
+   },
+   {
+    "name": "BitChord",
+    "from": "1.3",
+    "to": "1.3.1"
+   },
+   {
+    "name": "APP",
+    "from": "3.3.6",
+    "to": "3.3.7"
+   },
+   {
+    "name": "Tsumiru",
+    "from": "1.8.0",
+    "to": "1.8.1"
+   },
+   {
+    "name": "TwinDesk",
+    "from": "3.6.3",
+    "to": "3.6.5"
+   },
+   {
+    "name": "GlassForSlabs",
+    "from": "2.2",
+    "to": "2.3"
+   },
+   {
+    "name": "Madeira",
+    "from": "0.3.30",
+    "to": "0.3.31"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.10",
+    "to": "2.4.11"
+   },
+   {
+    "name": "iap2loc",
+    "from": "0.2.4",
+    "to": "0.2.5"
+   },
+   {
+    "name": "Animeko",
+    "from": "6.4.1",
+    "to": "6.5.0"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock",
+   "LSX4"
+  ],
+  "pushed": true,
+  "note": "无 open issue。Ghost Remote 版本仍为 1.7.7，但构建由 479 升至 480（同版本换包，大小已同步更新）。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，LSX4 最新正式版 android-v0.1.18 仍只有 APK、无 IPA，三者均不在源内，应用总数保持 152；更新应用包名与最低 iOS 均未变，无新增、无移除。"
+ },
+ {
+  "date": "2026-12-29",
+  "syncedAt": "2026-12-29T07:09:33+08:00",
+  "appsTotal": 152,
+  "updated": [
+   {
+    "name": "Kazumi",
+    "from": "2.5.1",
+    "to": "2.5.2"
+   },
+   {
+    "name": "SideInstaller",
+    "from": "2.7.2",
+    "to": "2.7.3"
+   },
+   {
+    "name": "APP",
+    "from": "3.3.4",
+    "to": "3.3.6"
+   },
+   {
+    "name": "WrapPin",
+    "from": "1.0.29",
+    "to": "1.0.30"
+   },
+   {
+    "name": "TwinDesk",
+    "from": "3.5.1",
+    "to": "3.6.3"
+   },
+   {
+    "name": "Madeira",
+    "from": "0.3.23",
+    "to": "0.3.30"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.9",
+    "to": "2.4.10"
+   },
+   {
+    "name": "Mornye",
+    "from": "5.6.0",
+    "to": "5.6.1"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.94",
+    "to": "0.9.95"
+   },
+   {
+    "name": "TiebaPure",
+    "from": "1.4.15",
+    "to": "1.5.0"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.7.5",
+    "to": "1.7.7"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock",
+   "LSX4"
+  ],
+  "pushed": true,
+  "note": "无 open issue。LSX4 上游最新正式版变为 android-v0.1.18（只有 APK、无 IPA），iOS 版 ios-jit-128.9956/128.9957 均为 prerelease，上一正式 iOS 版 128.9955 因此掉出源，应用总数 153 → 152，无新增；BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；更新应用包名与最低 iOS 均未变，TiebaPure、Mornye 图标有变更。"
+ },
+ {
+  "date": "2026-12-28",
+  "syncedAt": "2026-12-28T07:07:00+08:00",
+  "appsTotal": 153,
+  "updated": [
+   {
+    "name": "OpenParsec",
+    "from": "2.0.0",
+    "to": "2.1.0"
+   },
+   {
+    "name": "SideInstaller",
+    "from": "2.7.1",
+    "to": "2.7.2"
+   },
+   {
+    "name": "Samae",
+    "from": "2.7.1",
+    "to": "3.0.2"
+   },
+   {
+    "name": "Husk",
+    "from": "3.4",
+    "to": "3.5.1"
+   },
+   {
+    "name": "AnimeFlow",
+    "from": "2.8.1",
+    "to": "2.8.2"
+   },
+   {
+    "name": "MoviePilot",
+    "from": "2.2.0",
+    "to": "2.2.1"
+   },
+   {
+    "name": "有个果（测试版 v0.2.3-beta.3）",
+    "from": "0.2.3-beta.2",
+    "to": "0.2.3-beta.3"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.2.4",
+    "to": "2.3.1"
+   },
+   {
+    "name": "AnymeX",
+    "from": "3.2.3",
+    "to": "3.2.4"
+   },
+   {
+    "name": "Madeira",
+    "from": "0.3.19",
+    "to": "0.3.23"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.8",
+    "to": "2.4.9"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.93",
+    "to": "0.9.94"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.8.2",
+    "to": "0.9.0"
+   },
+   {
+    "name": "IPA Decrypt",
+    "from": "1.1.6",
+    "to": "1.1.7"
+   },
+   {
+    "name": "果多",
+    "from": "2.2",
+    "to": "2.3"
+   },
+   {
+    "name": "PiliPlus",
+    "from": "2.2.2 (5717)",
+    "to": "2.2.2 (5726)"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "无 open issue。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153，无新增/移除，更新应用包名均未变，OpenParsec 最低 iOS 由 14.0 升至 15.0，其余最低 iOS 未变；PiliPlus 同为 2.2.2 但测试构建由 5717 换为 5726（2.2.2-pre2），大小与哈希已更新；Madeira 图标有变更。"
+ },
+ {
+  "date": "2026-12-27",
+  "syncedAt": "2026-12-27T07:11:50+08:00",
+  "appsTotal": 153,
+  "updated": [
+   {
+    "name": "AniBaka",
+    "from": "5.3.0",
+    "to": "5.3.1"
+   },
+   {
+    "name": "PiliPlus",
+    "from": "2.2.1",
+    "to": "2.2.2"
+   },
+   {
+    "name": "HGhubX",
+    "from": "3.9.3",
+    "to": "3.10.0"
+   },
+   {
+    "name": "Kazumi-Swift",
+    "from": "3.2.1",
+    "to": "3.2.2"
+   },
+   {
+    "name": "MoviePilot",
+    "from": "2.1.6",
+    "to": "2.2.0"
+   },
+   {
+    "name": "APP",
+    "from": "3.3.2",
+    "to": "3.3.4"
+   },
+   {
+    "name": "Orca",
+    "from": "0.2.0",
+    "to": "0.2.1"
+   },
+   {
+    "name": "TwinDesk",
+    "from": "3.5.0",
+    "to": "3.5.1"
+   },
+   {
+    "name": "Madeira",
+    "from": "0.3.6",
+    "to": "0.3.19"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.7",
+    "to": "2.4.8"
+   },
+   {
+    "name": "Open Screen Sharing",
+    "from": "1.1.0",
+    "to": "1.1.1"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "无 open issue。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153，无新增/移除，更新应用包名与最低 iOS 均未变。"
+ },
+ {
+  "date": "2026-12-26",
+  "syncedAt": "2026-12-26T07:06:37+08:00",
+  "appsTotal": 153,
+  "updated": [
+   {
+    "name": "TwinDesk",
+    "from": "3.4.1",
+    "to": "3.5.0"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.92",
+    "to": "0.9.93"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.7.4",
+    "to": "1.7.5"
+   },
+   {
+    "name": "SideInstaller",
+    "from": "2.6.0",
+    "to": "2.7.1"
+   },
+   {
+    "name": "APP",
+    "from": "3.3.1",
+    "to": "3.3.2"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.2.0",
+    "to": "3.3.0"
+   },
+   {
+    "name": "果多",
+    "from": "2.1",
+    "to": "2.2"
+   },
+   {
+    "name": "MoviePilot",
+    "from": "2.1.5",
+    "to": "2.1.6"
+   },
+   {
+    "name": "MD3Music",
+    "from": "6.2.0",
+    "to": "6.4.1"
+   },
+   {
+    "name": "Orca",
+    "from": "0.1.10",
+    "to": "0.2.0"
+   },
+   {
+    "name": "MiniWatts",
+    "from": "1.7.1",
+    "to": "1.8.0"
+   },
+   {
+    "name": "Madeira",
+    "from": "0.3.4",
+    "to": "0.3.6"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "无 open issue。Spotube 上游标签由 v6.2.0 更新为 v6.3.0，下载包已更新，但包内版本仍显示 1.0。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内；应用总数保持 153。"
+ },
+ {
+  "date": "2026-12-25",
+  "syncedAt": "2026-12-25T06:59:33+08:00",
+  "appsTotal": 153,
+  "updated": [
+   {
+    "name": "Apollo Reborn",
+    "from": "4.2.1",
+    "to": "4.3.0"
+   },
+   {
+    "name": "CoolapkDesktop",
+    "from": null,
+    "to": "1.51.3"
+   },
+   {
+    "name": "Erosion-CN",
+    "from": "1.0.13",
+    "to": "1.0.19"
+   },
+   {
+    "name": "Mori",
+    "from": "4.9.0",
+    "to": "4.10.0"
+   },
+   {
+    "name": "NusaNX",
+    "from": "0.5",
+    "to": "0.5.1"
+   },
+   {
+    "name": "有个果（测试版 v0.2.3-beta.2）",
+    "from": "0.2.3-beta.1",
+    "to": "0.2.3-beta.2"
+   },
+   {
+    "name": "APP",
+    "from": "3.3.0",
+    "to": "3.3.1"
+   },
+   {
+    "name": "Tsumiru",
+    "from": "1.7.0",
+    "to": "1.8.0"
+   },
+   {
+    "name": "TwinDesk",
+    "from": "3.4.0",
+    "to": "3.4.1"
+   },
+   {
+    "name": "Madeira",
+    "from": "0.2.0",
+    "to": "0.3.4"
+   },
+   {
+    "name": "Mornye",
+    "from": "5.5.5",
+    "to": "5.6.0"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.91",
+    "to": "0.9.92"
+   },
+   {
+    "name": "VCMI",
+    "from": "1.7.5",
+    "to": "1.8"
+   },
+   {
+    "name": "IPA Decrypt",
+    "from": "1.1.5",
+    "to": "1.1.6"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.1.2",
+    "to": "3.2.0"
+   },
+   {
+    "name": "果多",
+    "from": "2.0",
+    "to": "2.1"
+   },
+   {
+    "name": "RyukSign",
+    "from": "4.5.0",
+    "to": "4.8.0"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.7.4 (build 465)",
+    "to": "1.7.4 (build 467)"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "无 open issue。CoolapkDesktop v1.51.3 已提供 IPA，重新加入源内，应用总数 152 → 153。Ghost Remote 版本仍为 1.7.4，build 由 465 更新为 467。BCD 上游仓库仍返回 404，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，两者均未在源内。"
+ },
+ {
+  "date": "2026-12-24",
+  "syncedAt": "2026-12-24T07:09:03+08:00",
+  "appsTotal": 152,
+  "updated": [
+   {
+    "name": "Reynard Browser",
+    "from": "0.25.1",
+    "to": "0.26.1"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.2.6",
+    "to": "0.2.7"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.90",
+    "to": "0.9.91"
+   },
+   {
+    "name": "Erosion-CN",
+    "from": "1.0.11",
+    "to": "1.0.13"
+   },
+   {
+    "name": "WQGuard",
+    "from": "1.4.0",
+    "to": "1.4.2"
+   },
+   {
+    "name": "TwinDesk",
+    "from": "3.3.5",
+    "to": "3.4.0"
+   },
+   {
+    "name": "NusaNX",
+    "from": "0.4",
+    "to": "0.5"
+   },
+   {
+    "name": "Breeze",
+    "from": "3.1.4",
+    "to": "3.1.5"
+   },
+   {
+    "name": "WQManager",
+    "from": "0.7.2",
+    "to": "0.7.3"
+   },
+   {
+    "name": "GlassForSlabs",
+    "from": "2.1.1",
+    "to": "2.2"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.37",
+    "to": "1.0.38"
+   },
+   {
+    "name": "HGhubX",
+    "from": "3.9.2",
+    "to": "3.9.3"
+   },
+   {
+    "name": "RewindBox",
+    "from": "0.0.8",
+    "to": "0.0.12"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock",
+   "CoolapkDesktop"
+  ],
+  "pushed": true,
+  "note": "无 open issue。BCD 上游仓库仍返回 404，CoolapkDesktop 最新 v1.51.3 仍无 IPA，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，三者均未在源内；应用总数保持 152。"
+ },
+ {
+  "date": "2026-12-23",
+  "syncedAt": "2026-12-23T06:59:24+08:00",
+  "appsTotal": 152,
+  "updated": [
+   {
+    "name": "VRCM",
+    "from": "1.1.6",
+    "to": "1.1.7"
+   },
+   {
+    "name": "WQGuard",
+    "from": "1.3.7",
+    "to": "1.4.0"
+   },
+   {
+    "name": "PPSSPP",
+    "from": "20000.1.0",
+    "to": "20000.2.0"
+   },
+   {
+    "name": "GestaltX",
+    "from": "1.1.1",
+    "to": "1.2.4"
+   },
+   {
+    "name": "Samae",
+    "from": "2.6.2",
+    "to": "2.7.1"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.80",
+    "to": "0.9.90"
+   },
+   {
+    "name": "VeneraNext",
+    "from": "1.20.2",
+    "to": "1.21.0"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.2.3",
+    "to": "2.2.4"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.1.1",
+    "to": "3.1.2"
+   },
+   {
+    "name": "APP",
+    "from": "3.2.8",
+    "to": "3.3.0"
+   },
+   {
+    "name": "WQManager",
+    "from": "0.7.1",
+    "to": "0.7.2"
+   },
+   {
+    "name": "Pixiv-SwiftUI",
+    "from": "0.17.1",
+    "to": "0.17.2"
+   },
+   {
+    "name": "MoviePilot",
+    "from": "2.1.4",
+    "to": "2.1.5"
+   },
+   {
+    "name": "Swift C001APK",
+    "from": "2.5.2",
+    "to": "3.0.0"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.7.3",
+    "to": "1.7.4"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.6",
+    "to": "2.4.7"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.8.1",
+    "to": "0.8.2"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock",
+   "CoolapkDesktop"
+  ],
+  "pushed": true,
+  "note": "无 open issue。WQManager 0.7.2 包名由 mumu.pduola.WQManager 变为 mumu.pduola.HDManager、最低 iOS 由 26.0 降至 16.0。BCD 上游仓库仍返回 404，CoolapkDesktop 最新 v1.51.3 仍无 IPA，BiliSponsorBlock 最新 v2.1.0 仍无 IPA，三者均未在源内；应用总数保持 152。"
+ },
+ {
+  "date": "2026-12-22",
+  "syncedAt": "2026-12-22T06:59:04+08:00",
+  "appsTotal": 152,
+  "updated": [
+   {
+    "name": "Kazumi",
+    "from": "2.5.0",
+    "to": "2.5.1"
+   },
+   {
+    "name": "YouProEXTRA",
+    "from": "21.50.4",
+    "to": "21.51.1"
+   },
+   {
+    "name": "HGhubX",
+    "from": "3.8.2",
+    "to": "3.9.2"
+   },
+   {
+    "name": "Kazumi-Swift",
+    "from": "3.2.0",
+    "to": "3.2.1"
+   },
+   {
+    "name": "APP",
+    "from": "3.2.6",
+    "to": "3.2.8"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.5",
+    "to": "2.4.6"
+   },
+   {
+    "name": "Simple Live",
+    "from": "1.13.4",
+    "to": "1.13.5"
+   },
+   {
+    "name": "Melee-PC",
+    "from": "0.4.2",
+    "to": "0.5.0"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.8.0",
+    "to": "0.8.1"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.1.0",
+    "to": "3.1.1"
+   },
+   {
+    "name": "果多",
+    "from": "1.3.2",
+    "to": "2.0"
+   },
+   {
+    "name": "Pixiv-SwiftUI",
+    "from": "0.17.0",
+    "to": "0.17.1"
+   }
+  ],
+  "failed": [
+   "BCD",
+   "BiliSponsorBlock",
+   "CoolapkDesktop"
+  ],
+  "pushed": true,
+  "note": "BCD 上游仓库 thebcd69/bcd-games 返回 404（仓库或 Release 已不可见，旧下载链接失效），CoolapkDesktop 最新 v1.51.3 仅有桌面端附件、无 IPA，两者本轮掉出源，应用总数由 154 降至 152；上游恢复 IPA 后下轮同步会自动加回。BiliSponsorBlock 最新 v2.1.0 仍无 IPA，未收录。无 open issue。"
+ },
+ {
+  "date": "2026-12-21",
+  "syncedAt": "2026-12-21T06:59:09+08:00",
+  "appsTotal": 154,
+  "updated": [
+   {
+    "name": "CarCanvas",
+    "from": "3.0.3",
+    "to": "3.0.4"
+   },
+   {
+    "name": "SideInstaller",
+    "from": "2.5.0",
+    "to": "2.6.0"
+   },
+   {
+    "name": "Samae",
+    "from": "2.5",
+    "to": "2.6.2"
+   },
+   {
+    "name": "Facet",
+    "from": "0.2.5",
+    "to": "0.2.6"
+   },
+   {
+    "name": "BiliFast",
+    "from": "1.6.1",
+    "to": "1.6.2"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.36",
+    "to": "1.0.37"
+   },
+   {
+    "name": "APP",
+    "from": "3.2.4",
+    "to": "3.2.6"
+   },
+   {
+    "name": "AnymeX",
+    "from": "3.2.2",
+    "to": "3.2.3"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.2",
+    "to": "2.4.5"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.75",
+    "to": "0.9.80"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.7.1",
+    "to": "0.8.0"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.0.6",
+    "to": "3.1.0"
+   },
+   {
+    "name": "Pixiv-SwiftUI",
+    "from": "0.16.3",
+    "to": "0.17.0"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-20",
+  "syncedAt": "2026-12-20T06:59:15+08:00",
+  "appsTotal": 154,
+  "updated": [
+   {
+    "name": "AniCh",
+    "from": "1.5.31",
+    "to": "1.5.32"
+   },
+   {
+    "name": "APP",
+    "from": "3.2.3",
+    "to": "3.2.4"
+   },
+   {
+    "name": "BCD",
+    "from": "0.1.1014",
+    "to": "0.1.1023"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.1",
+    "to": "2.4.2"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.0.5",
+    "to": "3.0.6"
+   },
+   {
+    "name": "Flake",
+    "from": "1.2.3",
+    "to": "1.2.5"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-19",
+  "syncedAt": "2026-12-19T11:00:35+08:00",
+  "appsTotal": 154,
+  "updated": [
+   {
+    "name": "ResSet27",
+    "from": null,
+    "to": "1.0"
+   },
+   {
+    "name": "Samae",
+    "from": null,
+    "to": "2.5"
+   },
+   {
+    "name": "Flake",
+    "from": null,
+    "to": "1.2.3"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "新增 ResSet27、Samae、Flake 三个 hotd0g 应用"
+ },
+ {
+  "date": "2026-12-19",
+  "syncedAt": "2026-12-19T07:11:49+08:00",
+  "appsTotal": 151,
+  "updated": [
+   {
+    "name": "VeneraNext",
+    "from": "1.20.1",
+    "to": "1.20.2"
+   },
+   {
+    "name": "AnimeFlow",
+    "from": "2.8.0",
+    "to": "2.8.1"
+   },
+   {
+    "name": "红果独立版（测试版 v0.2.3-beta.1）",
+    "from": "0.2.2",
+    "to": "0.2.3-beta.1"
+   },
+   {
+    "name": "APP",
+    "from": "3.2.2",
+    "to": "3.2.3"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.2.2",
+    "to": "2.2.3"
+   },
+   {
+    "name": "GlassForSlabs",
+    "from": "2.1",
+    "to": "2.1.1"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.4.0",
+    "to": "2.4.1"
+   },
+   {
+    "name": "Mornye",
+    "from": "5.5.1",
+    "to": "5.5.5"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.74",
+    "to": "0.9.75"
+   },
+   {
+    "name": "Account Atlas",
+    "from": "2.9",
+    "to": "3.0.1"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.2.5",
+    "to": "0.2.6"
+   },
+   {
+    "name": "Reloc",
+    "from": null,
+    "to": "1.0.7"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.0.4",
+    "to": "3.0.5"
+   },
+   {
+    "name": "果多",
+    "from": "1.3.1",
+    "to": "1.3.2"
+   },
+   {
+    "name": "音多",
+    "from": "2.2",
+    "to": "2.3"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "新增 Reloc 1.0.7（issue #4，官方无 IPA，包来自社区 fork taijiu/Reloc）；LiLite 上游最新为 mac 版 Release，已跳过保留 iOS 1.0.80"
+ },
+ {
+  "date": "2026-12-18",
+  "syncedAt": "2026-12-18T11:06:54+08:00",
+  "appsTotal": 150,
+  "updated": [
+   {
+    "name": "GlassForSlabs",
+    "from": null,
+    "to": "2.1"
+   },
+   {
+    "name": "Placard",
+    "from": null,
+    "to": "2.1.0"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "新增 GlassForSlabs（直板也要玻璃）与 Placard"
+ },
+ {
+  "date": "2026-12-18",
+  "syncedAt": "2026-12-18T09:42:00+08:00",
+  "appsTotal": 148,
+  "updated": [
+   {
+    "name": "Facet",
+    "from": null,
+    "to": "0.2.5"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "新增 Facet（huami1314/Facet，hotd0g 系统外观定制）"
+ },
+ {
+  "date": "2026-12-18",
+  "syncedAt": "2026-12-18T09:12:44+08:00",
+  "appsTotal": 147,
+  "updated": [
+   {
+    "name": "VeneraNext",
+    "from": "1.20.0",
+    "to": "1.20.1"
+   },
+   {
+    "name": "MoviePilot",
+    "from": "2.1.3",
+    "to": "2.1.4"
+   },
+   {
+    "name": "BitChord",
+    "from": "1.0.2",
+    "to": "1.3"
+   },
+   {
+    "name": "APP",
+    "from": "3.2.0",
+    "to": "3.2.2"
+   },
+   {
+    "name": "Opaline",
+    "from": "1.12.0",
+    "to": "1.13.0"
+   },
+   {
+    "name": "XeniOS",
+    "from": "2.3.5",
+    "to": "2.4.0"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.73",
+    "to": "0.9.74"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.2.4",
+    "to": "0.2.5"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.6.11",
+    "to": "0.7.1"
+   },
+   {
+    "name": "Dusklight",
+    "from": "2.0.3",
+    "to": "2.0.4"
+   },
+   {
+    "name": "果多",
+    "from": "1.3.0",
+    "to": "1.3.1"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-17",
+  "syncedAt": "2026-12-17T09:31:24+08:00",
+  "appsTotal": 147,
+  "updated": [
+   {
+    "name": "AniCh",
+    "from": "1.5.30",
+    "to": "1.5.31"
+   },
+   {
+    "name": "CarCanvas",
+    "from": "3.0.2",
+    "to": "3.0.3"
+   },
+   {
+    "name": "WCLab",
+    "from": "2.0.3",
+    "to": "2.0.5"
+   },
+   {
+    "name": "ZhihuMinusMinus",
+    "from": "0.10.2",
+    "to": "0.10.3"
+   },
+   {
+    "name": "Erosion-CN",
+    "from": "1.0.10",
+    "to": "1.0.11"
+   },
+   {
+    "name": "Kazumi-Swift",
+    "from": "3.1.10",
+    "to": "3.2.0"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.79",
+    "to": "1.0.80"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.34",
+    "to": "1.0.36"
+   },
+   {
+    "name": "Mori",
+    "from": "4.8.0",
+    "to": "4.9.0"
+   },
+   {
+    "name": "红果独立版",
+    "from": "0.2.2-beta.2",
+    "to": "0.2.2"
+   },
+   {
+    "name": "APP",
+    "from": "3.1.9",
+    "to": "3.2.0"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.2.1",
+    "to": "2.2.2"
+   },
+   {
+    "name": "StikDebug",
+    "from": "3.3.0",
+    "to": "3.4.0"
+   },
+   {
+    "name": "BCD",
+    "from": "0.1.1012",
+    "to": "0.1.1014"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.72",
+    "to": "0.9.73"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.2.2",
+    "to": "0.2.4"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.0.3",
+    "to": "3.0.4"
+   },
+   {
+    "name": "iRAM+",
+    "from": "1.3.1",
+    "to": "1.3.2"
+   },
+   {
+    "name": "PPSSPP",
+    "from": "20000.0.0",
+    "to": "20000.1.0"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.7.0",
+    "to": "1.7.3"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "红果独立版由 0.2.2-beta.2 更新为正式版 0.2.2；BiliSponsorBlock 最新 v2.1.0 无 IPA，未收录。无 open issue。"
+ },
+ {
+  "date": "2026-12-16",
+  "syncedAt": "2026-12-16T09:37:37+08:00",
+  "appsTotal": 147,
+  "updated": [
+   {
+    "name": "AniCh",
+    "from": "1.5.29",
+    "to": "1.5.30"
+   },
+   {
+    "name": "ManicEMU",
+    "from": "2.0.2",
+    "to": "2.1.0"
+   },
+   {
+    "name": "JoyComic",
+    "from": "2.0.0",
+    "to": "2.0.1"
+   },
+   {
+    "name": "SideInstaller",
+    "from": null,
+    "to": "2.5.0"
+   },
+   {
+    "name": "ZhihuMinusMinus",
+    "from": "0.10.1",
+    "to": "0.10.2"
+   },
+   {
+    "name": "Erosion-CN",
+    "from": "1.0.9",
+    "to": "1.0.10"
+   },
+   {
+    "name": "AirBeep",
+    "from": "3.0.7",
+    "to": "3.0.8"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.78",
+    "to": "1.0.79"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.32",
+    "to": "1.0.34"
+   },
+   {
+    "name": "Reynard Browser",
+    "from": "0.25.0",
+    "to": "0.25.1"
+   },
+   {
+    "name": "APP",
+    "from": "3.1.7",
+    "to": "3.1.9"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.2",
+    "to": "2.2.1"
+   },
+   {
+    "name": "TwinDesk",
+    "from": "3.3.4",
+    "to": "3.3.5"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.6.8",
+    "to": "0.6.11"
+   },
+   {
+    "name": "DouDuo",
+    "from": "3.0.2",
+    "to": "3.0.3"
+   },
+   {
+    "name": "RyukSign",
+    "from": "4.4.0",
+    "to": "4.5.0"
+   },
+   {
+    "name": "VortX",
+    "from": "0.5.8-beta.1",
+    "to": "0.5.8-beta.2"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "新增 SideInstaller 2.5.0（issue #3）；BiliSponsorBlock 最新 v2.1.0 无 IPA，未收录。"
+ },
+ {
+  "date": "2026-12-15",
+  "syncedAt": "2026-12-15T09:32:35+08:00",
+  "appsTotal": 146,
+  "updated": [
+   {
+    "name": "LiLite",
+    "from": "1.0.77",
+    "to": "1.0.78"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.29",
+    "to": "1.0.32"
+   },
+   {
+    "name": "APP",
+    "from": "3.1.6",
+    "to": "3.1.7"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.1.1",
+    "to": "2.2"
+   },
+   {
+    "name": "BCD",
+    "from": "0.1.1009",
+    "to": "0.1.1012"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.71",
+    "to": "0.9.72"
+   },
+   {
+    "name": "DouDuo",
+    "from": "2.3.0",
+    "to": "3.0.2"
+   },
+   {
+    "name": "音多",
+    "from": "2.1",
+    "to": "2.2"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-14",
+  "syncedAt": "2026-12-14T15:58:35+08:00",
+  "appsTotal": 146,
+  "updated": [
+   {
+    "name": "CatLoc",
+    "from": null,
+    "to": "1.0"
+   },
+   {
+    "name": "AirBeep",
+    "from": "3.0.5",
+    "to": "3.0.7"
+   },
+   {
+    "name": "WQGuard",
+    "from": "1.3.6",
+    "to": "1.3.7"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.76",
+    "to": "1.0.77"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.28",
+    "to": "1.0.29"
+   },
+   {
+    "name": "Coda",
+    "from": "0.1.6",
+    "to": "0.1.7"
+   },
+   {
+    "name": "Breeze",
+    "from": "3.1.3",
+    "to": "3.1.4"
+   },
+   {
+    "name": "CarCanvas",
+    "from": "3.0.1",
+    "to": "3.0.2"
+   },
+   {
+    "name": "iap2loc",
+    "from": "0.2.3",
+    "to": "0.2.4"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "按 issue #2 提交新增 CatLoc 1.0（iiranlin/CatLoc，虚拟定位、内置隧道）。"
+ },
+ {
+  "date": "2026-12-14",
+  "syncedAt": "2026-12-14T09:35:42+08:00",
+  "appsTotal": 145,
+  "updated": [
+   {
+    "name": "Force Duo",
+    "from": null,
+    "to": "2.1"
+   },
+   {
+    "name": "iReloc",
+    "from": null,
+    "to": "1.1.0"
+   },
+   {
+    "name": "Apollo Reborn",
+    "from": "4.2.0",
+    "to": "4.2.1"
+   },
+   {
+    "name": "APP",
+    "from": "3.1.4",
+    "to": "3.1.6"
+   },
+   {
+    "name": "YouProEXTRA",
+    "from": "21.49.5",
+    "to": "21.50.4"
+   },
+   {
+    "name": "红果独立版（测试版 v0.2.2-beta.2）",
+    "from": "0.2.1",
+    "to": "0.2.2-beta.2"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.74",
+    "to": "1.0.76"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.6.5",
+    "to": "0.6.8"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.63",
+    "to": "0.9.71"
+   },
+   {
+    "name": "Open Screen Sharing",
+    "from": "1.0.12",
+    "to": "1.1.0"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.26",
+    "to": "1.0.28"
+   },
+   {
+    "name": "Kazumi",
+    "from": "2.4.9",
+    "to": "2.5.0"
+   },
+   {
+    "name": "IPA Decrypt",
+    "from": "1.1.3",
+    "to": "1.1.5"
+   },
+   {
+    "name": "Reynard Browser",
+    "from": "0.24.3",
+    "to": "0.25.0"
+   },
+   {
+    "name": "CarCanvas",
+    "from": "3.0.0",
+    "to": "3.0.1"
+   },
+   {
+    "name": "NusaNX",
+    "from": "0.3.1",
+    "to": "0.4"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "源内应用改为按更新日期倒序（最近更新在最上面）；新增 iReloc 1.1.0、Force Duo 2.1；红果独立版上游源文件改名（source-cn.json → source.json）已修复。"
+ },
+ {
+  "date": "2026-12-13",
+  "syncedAt": "2026-12-13T09:33:39+08:00",
+  "appsTotal": 143,
+  "updated": [
+   {
+    "name": "AniBaka",
+    "from": "5.2.5",
+    "to": "5.3.0"
+   },
+   {
+    "name": "Swift C001APK",
+    "from": "2.3.1",
+    "to": "2.5.2"
+   },
+   {
+    "name": "CarCanvas",
+    "from": "2.1.2",
+    "to": "3.0.0"
+   },
+   {
+    "name": "CoolapkDesktop",
+    "from": "1.51.1",
+    "to": "1.51.2"
+   },
+   {
+    "name": "WCLab",
+    "from": "1.0.4",
+    "to": "2.0.3"
+   },
+   {
+    "name": "Erosion-CN",
+    "from": "1.0.8",
+    "to": "1.0.9"
+   },
+   {
+    "name": "Camlo",
+    "from": "1.3.4",
+    "to": "1.3.5"
+   },
+   {
+    "name": "Kazumi-Swift",
+    "from": "3.1.9",
+    "to": "3.1.10"
+   },
+   {
+    "name": "AirBeep",
+    "from": "2.5.2",
+    "to": "3.0.5"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.73",
+    "to": "1.0.74"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.22",
+    "to": "1.0.26"
+   },
+   {
+    "name": "APP",
+    "from": "3.1.3",
+    "to": "3.1.4"
+   },
+   {
+    "name": "VortX",
+    "from": "0.5.7",
+    "to": "0.5.8"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.51",
+    "to": "0.9.63"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.2.1",
+    "to": "0.2.2"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.6.0",
+    "to": "0.6.5"
+   },
+   {
+    "name": "音多",
+    "from": "2.0",
+    "to": "2.1"
+   },
+   {
+    "name": "Kumone",
+    "from": "0.4.1",
+    "to": "0.4.2"
+   },
+   {
+    "name": "Coda",
+    "from": null,
+    "to": "0.1.6"
+   }
+  ],
+  "failed": [
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-12",
+  "syncedAt": "2026-12-12T09:29:02+08:00",
+  "appsTotal": 142,
+  "updated": [
+   {
+    "name": "VeneraNext",
+    "from": "1.19.0",
+    "to": "1.20.0"
+   },
+   {
+    "name": "HGhubX",
+    "from": "3.8.0",
+    "to": "3.8.2"
+   },
+   {
+    "name": "AnimeFlow",
+    "from": "2.7.1",
+    "to": "2.8.0"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.71",
+    "to": "1.0.73"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.21",
+    "to": "1.0.22"
+   },
+   {
+    "name": "APP",
+    "from": "3.1.2",
+    "to": "3.1.3"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.1",
+    "to": "2.1.1"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.5.35",
+    "to": "0.6.0"
+   },
+   {
+    "name": "音多",
+    "from": "0.10.0",
+    "to": "2.0"
+   },
+   {
+    "name": "Kumone",
+    "from": "0.4.0",
+    "to": "0.4.1"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.6.44",
+    "to": "1.7.0"
+   }
+  ],
+  "failed": [
+   "Coda",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-11",
+  "syncedAt": "2026-12-11T16:16:33+08:00",
+  "appsTotal": 142,
+  "updated": [
+   {
+    "name": "APP",
+    "from": "3.1.1",
+    "to": "3.1.2"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.5.34",
+    "to": "0.5.35"
+   }
+  ],
+  "failed": [
+   "Coda",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "修复 KMusic 2.3.0 空日期导致 SideStore 无法导入（date 为 null）；源格式按 AltGallery 对齐，新增顶层 message 与 sourceicon，同步脚本加空日期兜底，今后不再出现"
+ },
+ {
+  "date": "2026-12-11",
+  "syncedAt": "2026-12-11T09:29:43+08:00",
+  "appsTotal": 142,
+  "updated": [
+   {
+    "name": "Regram (Duplicate)",
+    "from": "457.0.0",
+    "to": "458.0.0"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.70",
+    "to": "1.0.71"
+   },
+   {
+    "name": "BCD",
+    "from": "0.1.1005",
+    "to": "0.1.1009"
+   },
+   {
+    "name": "WQ Files",
+    "from": "0.9.50",
+    "to": "0.9.51"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.5.28",
+    "to": "0.5.34"
+   },
+   {
+    "name": "DouDuo",
+    "from": "2.2.0",
+    "to": "2.3.0"
+   },
+   {
+    "name": "果多",
+    "from": "1.2.0",
+    "to": "1.3.0"
+   },
+   {
+    "name": "Kumone",
+    "from": "0.3.38",
+    "to": "0.4.0"
+   }
+  ],
+  "failed": [
+   "Coda",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-10",
+  "syncedAt": "2026-12-10T23:36:57+08:00",
+  "appsTotal": 142,
+  "updated": [
+   {
+    "name": "WCLab",
+    "from": null,
+    "to": "1.0.4"
+   },
+   {
+    "name": "HGhubX",
+    "from": "3.7.2",
+    "to": "3.8.0"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.19",
+    "to": "1.0.21"
+   },
+   {
+    "name": "红果独立版",
+    "from": "0.2.0",
+    "to": "0.2.1"
+   },
+   {
+    "name": "cilicili",
+    "from": "2.0.3",
+    "to": "2.1"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.5.21",
+    "to": "0.5.28"
+   },
+   {
+    "name": "WQManager",
+    "from": "0.7.0",
+    "to": "0.7.1"
+   },
+   {
+    "name": "RyukSign",
+    "from": "4.3.0",
+    "to": "4.4.0"
+   }
+  ],
+  "failed": [],
+  "pushed": true,
+  "note": "新增 WCLab 1.0.4（huami1314/WCLab）"
+ },
+ {
+  "date": "2026-12-10",
+  "syncedAt": "2026-12-10T09:32:28+08:00",
+  "appsTotal": 141,
+  "updated": [
+   {
+    "name": "JoyComic",
+    "from": "1.0.01",
+    "to": "2.0.0"
+   },
+   {
+    "name": "HGhubX",
+    "from": "3.7.0",
+    "to": "3.7.2"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.68",
+    "to": "1.0.70"
+   },
+   {
+    "name": "LSX4",
+    "from": "128.9954",
+    "to": "128.9955"
+   },
+   {
+    "name": "i短剧",
+    "from": "1.0.18",
+    "to": "1.0.19"
+   },
+   {
+    "name": "APP",
+    "from": "3.1.0",
+    "to": "3.1.1"
+   },
+   {
+    "name": "StikDebug",
+    "from": "3.2.2",
+    "to": "3.3.0"
+   },
+   {
+    "name": "Tsumiru",
+    "from": "1.6.6",
+    "to": "1.7.0"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.2.0",
+    "to": "0.2.1"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.5.14",
+    "to": "0.5.21"
+   },
+   {
+    "name": "IPA Decrypt",
+    "from": "1.1.2",
+    "to": "1.1.3"
+   },
+   {
+    "name": "PPSSPP",
+    "from": "1.20.4",
+    "to": "20000.0.0"
+   },
+   {
+    "name": "Feather",
+    "from": "2.9.0",
+    "to": "2.10.0"
+   },
+   {
+    "name": "Ghost Remote",
+    "from": "1.6.43",
+    "to": "1.6.44"
+   }
+  ],
+  "failed": [
+   "Coda",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true
+ },
+ {
+  "date": "2026-12-09",
+  "syncedAt": "2026-12-09T09:52:21+08:00",
+  "appsTotal": 141,
+  "updated": [
+   {
+    "name": "CoolapkDesktop",
+    "from": "1.51.0",
+    "to": "1.51.1"
+   },
+   {
+    "name": "Musly",
+    "from": "2.0.3",
+    "to": "2.1.0"
+   },
+   {
+    "name": "HGhubX",
+    "from": "3.6.3",
+    "to": "3.7.0"
+   },
+   {
+    "name": "Kazumi-Swift",
+    "from": "3.1.8",
+    "to": "3.1.9"
+   },
+   {
+    "name": "LiLite",
+    "from": "1.0.67",
+    "to": "1.0.68"
+   },
+   {
+    "name": "APP",
+    "from": "3.0.9",
+    "to": "3.1.0"
+   },
+   {
+    "name": "BCD",
+    "from": "0.1.1000",
+    "to": "0.1.1005"
+   },
+   {
+    "name": "Orca",
+    "from": "0.1.8",
+    "to": "0.1.10"
+   },
+   {
+    "name": "TwinDesk",
+    "from": "3.3.3",
+    "to": "3.3.4"
+   },
+   {
+    "name": "iBuilder",
+    "from": "0.1.8",
+    "to": "0.2.0"
+   },
+   {
+    "name": "PortQuarry",
+    "from": "0.5.9",
+    "to": "0.5.14"
+   },
+   {
+    "name": "IPA Decrypt",
+    "from": "1.1.1",
+    "to": "1.1.2"
+   },
+   {
+    "name": "DouDuo",
+    "from": "2.1.1",
+    "to": "2.2.0"
+   },
+   {
+    "name": "GuoDuo",
+    "from": "1.1.8",
+    "to": "1.2.0"
+   },
+   {
+    "name": "音多",
+    "from": null,
+    "to": "0.10.0"
+   },
+   {
+    "name": "WQManager",
+    "from": "0.6.2",
+    "to": "0.7.0"
+   },
+   {
+    "name": "Rich4Renew",
+    "from": "1.3.0",
+    "to": "1.4.2"
+   }
+  ],
+  "failed": [
+   "Coda",
+   "BiliSponsorBlock"
+  ],
+  "pushed": true,
+  "note": "CoolapkDesktop 回归：v1.51.1 已附 IPA（09:23 同步时该版本暂无 IPA，曾短暂掉出源），应用总数由 140 增至 141；Coda、BiliSponsorBlock 仍因上游无可用 IPA 未入源。源文件与三份镜像变体均已推送。"
+ },
+ {
+  "appsTotal": 140,
+  "date": "2026-12-08",
+  "failed": [
+   "Coda",
+   "BiliSponsorBlock"
+  ],
+  "note": "Coda、BiliSponsorBlock 因来源抓取失败已从源中移除（Coda 无法解析最新 Release；BiliSponsorBlock 最新 Release v2.1.0 无 IPA 附件），应用总数由 142 降至 140。",
+  "pushed": true,
+  "removed": [
+   "Coda",
+   "BiliSponsorBlock"
+  ],
+  "syncedAt": "2026-12-08T09:23:16+08:00",
+  "updated": [
+   {
+    "from": "1.50.0",
+    "name": "CoolapkDesktop",
+    "to": "1.51.0"
+   },
+   {
+    "from": "2.4.8",
+    "name": "Kazumi",
+    "to": "2.4.9"
+   },
+   {
+    "from": "21.47.6",
+    "name": "YouProEXTRA",
+    "to": "21.49.5"
+   },
+   {
+    "from": "3.5.7",
+    "name": "HGhubX",
+    "to": "3.6.3"
+   },
+   {
+    "from": "1.6.0",
+    "name": "BiliFast",
+    "to": "1.6.1"
+   },
+   {
+    "from": "3.1.7",
+    "name": "Kazumi-Swift",
+    "to": "3.1.8"
+   },
+   {
+    "from": "1.0.66",
+    "name": "LiLite",
+    "to": "1.0.67"
+   },
+   {
+    "from": "1.0.15",
+    "name": "i短剧",
+    "to": "1.0.18"
+   },
+   {
+    "from": "2.1.2",
+    "name": "MoviePilot",
+    "to": "2.1.3"
+   },
+   {
+    "from": "2.0.2",
+    "name": "cilicili",
+    "to": "2.0.3"
+   },
+   {
+    "from": "0.9.40",
+    "name": "WQ Files",
+    "to": "0.9.50"
+   },
+   {
+    "from": "2.8",
+    "name": "Account Atlas",
+    "to": "2.9"
+   }
+  ]
+ },
+ {
+  "appsTotal": 142,
+  "date": "2026-12-07",
+  "failed": [],
+  "pushed": true,
+  "syncedAt": "2026-12-07T09:23:14+08:00",
+  "updated": [
+   {
+    "from": null,
+    "name": "Swift C001APK",
+    "to": "2.3.1"
+   },
+   {
+    "from": null,
+    "name": "Kazumi",
+    "to": "2.4.8"
+   },
+   {
+    "from": null,
+    "name": "HGhubX",
+    "to": "3.5.7"
+   },
+   {
+    "from": null,
+    "name": "Kazumi-Swift",
+    "to": "3.1.7"
+   },
+   {
+    "from": null,
+    "name": "LiLite",
+    "to": "1.0.66"
+   },
+   {
+    "from": null,
+    "name": "i短剧",
+    "to": "1.0.15"
+   },
+   {
+    "from": null,
+    "name": "Reynard Browser",
+    "to": "0.24.3"
+   },
+   {
+    "from": null,
+    "name": "MoviePilot",
+    "to": "2.1.2"
+   },
+   {
+    "from": null,
+    "name": "红果独立版",
+    "to": "0.2.0"
+   },
+   {
+    "from": null,
+    "name": "APP",
+    "to": "3.0.9"
+   },
+   {
+    "from": null,
+    "name": "cilicili",
+    "to": "2.0.2"
+   },
+   {
+    "from": null,
+    "name": "Breeze",
+    "to": "3.1.3"
+   },
+   {
+    "from": null,
+    "name": "PortQuarry",
+    "to": "0.5.9"
+   },
+   {
+    "from": null,
+    "name": "DouDuo",
+    "to": "2.1.1"
+   },
+   {
+    "from": null,
+    "name": "MiniWatts",
+    "to": "1.7.1"
+   }
+  ]
+ },
+ {
+  "appsTotal": 142,
+  "date": "2026-12-06",
+  "failed": [],
+  "pushed": true,
+  "syncedAt": "2026-12-06T09:23:14+08:00",
+  "updated": [
+   {
+    "from": null,
+    "name": "Kazumi-Swift",
+    "to": "3.1.6"
+   },
+   {
+    "from": null,
+    "name": "LiLite",
+    "to": "1.0.63"
+   },
+   {
+    "from": null,
+    "name": "MoviePilot",
+    "to": "2.1.1"
+   },
+   {
+    "from": null,
+    "name": "Mornye",
+    "to": "5.5.1"
+   },
+   {
+    "from": null,
+    "name": "DouDuo",
+    "to": "2.1.0"
+   },
+   {
+    "from": null,
+    "name": "GuoDuo",
+    "to": "1.1.8"
+   }
+  ]
+ },
+ {
+  "appsTotal": 142,
+  "date": "2026-12-05",
+  "failed": [],
+  "pushed": true,
+  "syncedAt": "2026-12-05T09:23:14+08:00",
+  "updated": [
+   {
+    "from": "4.1.0",
+    "name": "Apollo Reborn",
+    "to": "4.2.0"
+   },
+   {
+    "from": "3.3.1",
+    "name": "HGhubX",
+    "to": "3.4.1"
+   },
+   {
+    "from": "1.5.0",
+    "name": "BiliFast",
+    "to": "1.6.0"
+   },
+   {
+    "from": "1.0.60",
+    "name": "LiLite",
+    "to": "1.0.61"
+   },
+   {
+    "from": "1.0.12",
+    "name": "i短剧",
+    "to": "1.0.13"
+   },
+   {
+    "from": "4.7.0",
+    "name": "Mori",
+    "to": "4.8.0"
+   },
+   {
+    "from": "3.0.6",
+    "name": "APP",
+    "to": "3.0.7"
+   },
+   {
+    "from": "0.9.32",
+    "name": "WQ Files",
+    "to": "0.9.40"
+   },
+   {
+    "from": "0.3.3",
+    "name": "PortQuarry",
+    "to": "0.5.1"
+   }
+  ]
+ },
+ {
+  "appsTotal": 142,
+  "date": "2026-12-04",
+  "failed": [],
+  "note": "批量添加完成，源内应用从 8 个扩至 142 个；全部应用补齐中文描述与简介。",
+  "pushed": true,
+  "syncedAt": "2026-12-04T18:47:00+08:00",
+  "updated": []
+ }
 ]

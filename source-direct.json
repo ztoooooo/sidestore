@@ -10,6 +10,303 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "音多",
+      "bundleIdentifier": "me.rrmm.yinduo",
+      "developerName": "OneDuo",
+      "subtitle": "音多 · 音乐本无门户",
+      "localizedDescription": "音多 — 音乐本无门户。多平台音乐聚合播放器，歌词落进鱼池，适配 iPhone Duo 折叠屏与普通 iPhone。安装包为未签名 IPA，需要自行签名安装。",
+      "iconURL": "https://dl.oneduo.app/yinduo/app-icon.png",
+      "tintColor": "#E8553D",
+      "versions": [
+        {
+          "version": "2.4",
+          "buildVersion": "360",
+          "date": "2027-01-01",
+          "localizedDescription": "音多 2.4\n- 换新图标：玻璃锦鲤音符\n- 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n- 队列空着时点播放，直接放融合推荐\n- 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n- 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n- 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n- 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n- 修复收藏、评论数字太长时叠在一起\n- 修复评论还在加载时先闪出「加载失败」\n- 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.4/YinDuo-2.4-unsigned.ipa",
+          "size": 68924928
+        }
+      ],
+      "version": "2.4",
+      "versionDate": "2027-01-01",
+      "versionDescription": "音多 2.4\n- 换新图标：玻璃锦鲤音符\n- 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n- 队列空着时点播放，直接放融合推荐\n- 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n- 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n- 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n- 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n- 修复收藏、评论数字太长时叠在一起\n- 修复评论还在加载时先闪出「加载失败」\n- 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.4/YinDuo-2.4-unsigned.ipa",
+      "size": 68924928
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "vcmi",
+      "localizedDescription": "开源《英雄无敌 III》引擎，需要自行拷贝原版游戏数据。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vcmi-vcmi.png",
+      "versions": [
+        {
+          "version": "1.8.1",
+          "buildVersion": "2026-12-30-38f786e",
+          "date": "2026-12-31T18:07:15Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-iOS.ipa",
+          "size": 33639114,
+          "sha256": "e46465e43e203e168e0471c469f68e773942fc5e0609a6bb6c13c1f35af96180",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "1.8.1",
+      "versionDate": "2026-12-31T18:07:15Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-iOS.ipa",
+      "size": 33639114,
+      "subtitle": "开源《英雄无敌 III》引擎"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "164",
+          "date": "2026-12-31T16:13:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+          "size": 25406829,
+          "sha256": "22cdf92e43ef2f8166af0cfc532c468c39ded3a1b4ef4843a654f5b221f11d55",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.4.0",
+      "versionDate": "2026-12-31T16:13:28Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+      "size": 25406829,
+      "subtitle": "开源第三方抖音客户端"
+    },
+    {
+      "name": "VeneraNext",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/cyrilpeng-venera-next.png",
+      "versions": [
+        {
+          "version": "1.22.0",
+          "buildVersion": "261",
+          "date": "2026-12-31T16:01:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0+261.ipa",
+          "size": 22421966,
+          "sha256": "e6bf1f3274734999f8261b117c8817cd899eb3e362b88c291235c75275829cfe",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.22.0",
+      "versionDate": "2026-12-31T16:01:29Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0+261.ipa",
+      "size": 22421966,
+      "subtitle": "基于 Flutter 的跨平台漫画阅读器"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
+      "versions": [
+        {
+          "version": "3.9.3",
+          "buildVersion": "38",
+          "date": "2026-12-31T15:19:43Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "size": 21661201,
+          "sha256": "c3a85b1f6e0c9d0d9b2480b4b2181b148a2b309d428dc0e15263613e4a108660",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.9.3",
+      "versionDate": "2026-12-31T15:19:43Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "size": 21661201,
+      "subtitle": "iOS 26.0+ 美化工具箱"
+    },
+    {
+      "name": "Nuvio",
+      "bundleIdentifier": "com.nuvio.media",
+      "developerName": "NuvioMedia",
+      "localizedDescription": "接入自有片源的开源媒体客户端——自动匹配海报、评分与字幕，进度在手机、桌面与电视之间同步。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/nuviomedia-nuviomobile.png",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "172",
+          "date": "2026-12-31T11:31:20Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+          "size": 93876117,
+          "sha256": "b35154a1a771198f44cd2078173dabfb9595f086626e07dc25ea738958344e5f",
+          "minOSVersion": "16.1"
+        }
+      ],
+      "version": "1.1.0",
+      "versionDate": "2026-12-31T11:31:20Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+      "size": 93876117,
+      "subtitle": "接入自有片源的开源媒体客户端"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
+      "tintColor": "#EE3B45",
+      "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-31T11:20:09+00:00",
+          "localizedDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v2.4/GuoDuo-2.4-unsigned.ipa",
+          "size": 17924762
+        }
+      ],
+      "version": "2.4",
+      "versionDate": "2026-12-31T11:20:09+00:00",
+      "versionDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://dl.oneduo.app/guoduo/v2.4/GuoDuo-2.4-unsigned.ipa",
+      "size": 17924762
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.3.9",
+          "buildVersion": "1",
+          "date": "2026-12-31T08:32:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69424428,
+          "sha256": "62156bf7d1ad5a7a9750c7836738757fb3d9fe74339416ad58e2ba6cbd63ad60",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.3.9",
+      "versionDate": "2026-12-31T08:32:46Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "size": 69424428,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "基于 hotd0g 沙盒逃逸的系统外观定制工具：改 Wallet 卡面、主屏图标、角标、状态栏文字、相机开关与通话录音提示音，带自动备份一键还原；支持 iOS 16.0–27.3，无需 App Group 与配对文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-facet.png",
+      "versions": [
+        {
+          "version": "0.4.12",
+          "buildVersion": "13",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
+          "sha256": "01daf3bec071e8684c18cc034660e96981f3e47d2a205b8522a9e3040d96c39a",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T08:22:32Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661,
+      "subtitle": "基于 hotd0g 沙盒逃逸的系统外观定制工具"
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-wclab.png",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "buildVersion": "12311621",
+          "date": "2026-12-31T08:22:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982,
+          "sha256": "3b75ba9a8648f979f6c32844c1c357cc1a65bd28c6f99c975c1eb6b6003932e7",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.0.6",
+      "versionDate": "2026-12-31T08:22:18Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+      "size": 1164982,
+      "subtitle": "微信实验室"
+    },
+    {
+      "name": "BiliFast",
+      "bundleIdentifier": "com.kaichuan.bilifast",
+      "developerName": "KaiC5504",
+      "localizedDescription": "还是熟悉的味道，就是快了亿点点 — 从零写的第三方 B 站客户端，内置 BTR 引擎同时从多个 CDN 节点拉取视频。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kaic5504-bilifast.png",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T04:44:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.7.0-1/BiliFast-1.7.0.ipa",
+          "size": 19801356,
+          "sha256": "620eeafc5372775328ca8742bf20af76e58d170f916ffdc827c38db886e92703",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.7.0",
+      "versionDate": "2026-12-31T04:44:46Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.7.0-1/BiliFast-1.7.0.ipa",
+      "size": 19801356,
+      "subtitle": "还是熟悉的味道"
+    },
+    {
+      "name": "JoyComic",
+      "bundleIdentifier": "top.ojason.joycomic",
+      "developerName": "xiaoqi419",
+      "localizedDescription": "哔咔 & 禁漫双源 iOS 漫画阅读器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xiaoqi419-joycomic.png",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "244",
+          "date": "2026-12-31T03:29:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.1.0/joycomic-unsigned.ipa",
+          "size": 26377584,
+          "sha256": "7c6ffb7b6ef018a2ea051c88e4540e52dc4942ca0d8393253c9bcbd29b1605c0",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.1.0",
+      "versionDate": "2026-12-31T03:29:18Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.1.0/joycomic-unsigned.ipa",
+      "size": 26377584,
+      "subtitle": "哔咔 & 禁漫双源 iOS 漫画阅读器"
+    },
+    {
       "name": "TiebaPure",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "developerName": "infinityf4p",
@@ -35,31 +332,6 @@
       "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端"
     },
     {
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "developerName": "huami1314",
-      "localizedDescription": "基于 hotd0g 沙盒逃逸的系统外观定制工具：改 Wallet 卡面、主屏图标、角标、状态栏文字、相机开关与通话录音提示音，带自动备份一键还原；支持 iOS 16.0–27.3，无需 App Group 与配对文件。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-facet.png",
-      "versions": [
-        {
-          "version": "0.4.8",
-          "buildVersion": "9",
-          "date": "2026-12-30T20:09:16Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-          "size": 4244344,
-          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.4.8",
-      "versionDate": "2026-12-30T20:09:16Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-      "size": 4244344,
-      "subtitle": "基于 hotd0g 沙盒逃逸的系统外观定制工具"
-    },
-    {
       "name": "GlobalRefresh",
       "bundleIdentifier": "com.yoroin.globalrefresh",
       "developerName": "Yoroin",
@@ -67,21 +339,21 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/yoroin-globalrefresh-pip.png",
       "versions": [
         {
-          "version": "1.1.3",
-          "buildVersion": "2026123106",
+          "version": "1.1.3fix",
+          "buildVersion": "2027010109",
           "date": "2026-12-30T18:14:01Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
-          "size": 8216036,
-          "sha256": "e966c7e6ff3c9fa226816d9e36d46ae350cfcb649d10e2831ee08b6fe3bddf66",
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3fix_2027010109_widgets.ipa",
+          "size": 8879775,
+          "sha256": "700e7188c093b4a46d8c1b6cd39a5918bebc250b8694d9fb1e8f5f99d802f273",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.1.3",
+      "version": "1.1.3fix",
       "versionDate": "2026-12-30T18:14:01Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
-      "size": 8216036,
+      "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3fix_2027010109_widgets.ipa",
+      "size": 8879775,
       "subtitle": "基于 iOS 画中画的悬浮窗高刷辅助工具"
     },
     {
@@ -135,31 +407,6 @@
       "subtitle": "Xenia 的 Apple 向分支"
     },
     {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
-      "versions": [
-        {
-          "version": "3.7.1",
-          "buildVersion": "22",
-          "date": "2026-12-30T13:25:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-          "size": 20912520,
-          "sha256": "2ed5a57ec3d251de9742b33d107405dd8137c36b5e1df4b834a97a2d33cae2c0",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.7.1",
-      "versionDate": "2026-12-30T13:25:12Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-      "size": 20912520,
-      "subtitle": "iOS 26.0+ 美化工具箱"
-    },
-    {
       "name": "有个果（测试版 v0.2.3-beta.4）",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "",
@@ -184,31 +431,6 @@
       "size": 5296634,
       "localizedDescription": "红果短剧原生 SwiftUI 客户端，支持账号登录、播放历史、收藏、倍速、自动连播与弹幕，绿色纯净、安装包极简。",
       "subtitle": "红果短剧原生 SwiftUI 客户端"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.3.8",
-          "buildVersion": "1",
-          "date": "2026-12-30T12:09:07Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "size": 69218408,
-          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.3.8",
-      "versionDate": "2026-12-30T12:09:07Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-      "size": 69218408,
-      "subtitle": "开源侧载工具"
     },
     {
       "name": "HGhubX",
@@ -837,29 +1059,6 @@
       "subtitle": "跨平台动漫视频播放器"
     },
     {
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/guoduo.png",
-      "tintColor": "#EE3B45",
-      "versions": [
-        {
-          "version": "2.3",
-          "date": "2026-12-27T08:36:23+00:00",
-          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://dl.oneduo.app/guoduo/v2.3/GuoDuo-2.3-unsigned.ipa",
-          "size": 16661124
-        }
-      ],
-      "version": "2.3",
-      "versionDate": "2026-12-27T08:36:23+00:00",
-      "versionDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://dl.oneduo.app/guoduo/v2.3/GuoDuo-2.3-unsigned.ipa",
-      "size": 16661124
-    },
-    {
       "name": "PortQuarry",
       "bundleIdentifier": "dev.portquarry.ios",
       "developerName": "atomsprout",
@@ -1010,31 +1209,6 @@
       "subtitle": "跨平台开源音乐流媒体应用"
     },
     {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "localizedDescription": "开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/81199000-douduo.png",
-      "versions": [
-        {
-          "version": "3.3.0",
-          "buildVersion": "163",
-          "date": "2026-12-25T12:07:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-          "size": 25364557,
-          "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.3.0",
-      "versionDate": "2026-12-25T12:07:02Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-      "size": 25364557,
-      "subtitle": "开源第三方抖音客户端"
-    },
-    {
       "name": "MD3Music",
       "bundleIdentifier": "com.md3music.md3music",
       "developerName": "EPXiaohua",
@@ -1108,31 +1282,6 @@
       "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
       "size": 128107798,
       "subtitle": "社区维护的 Apollo for Reddit 增强版"
-    },
-    {
-      "name": "VCMI",
-      "bundleIdentifier": "eu.vcmi.vcmiclient",
-      "developerName": "vcmi",
-      "localizedDescription": "开源《英雄无敌 III》引擎，需要自行拷贝原版游戏数据。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vcmi-vcmi.png",
-      "versions": [
-        {
-          "version": "1.8",
-          "buildVersion": "2026-12-23-319be55",
-          "date": "2026-12-24T19:37:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-iOS.ipa",
-          "size": 33501373,
-          "sha256": "b8e1df366091a25085c6497d103abaa534d6c300ed7689d3eb18f96a5d6c570a",
-          "minOSVersion": "12.0"
-        }
-      ],
-      "version": "1.8",
-      "versionDate": "2026-12-24T19:37:40Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-iOS.ipa",
-      "size": 33501373,
-      "subtitle": "开源《英雄无敌 III》引擎"
     },
     {
       "name": "Erosion-CN",
@@ -1420,31 +1569,6 @@
       "subtitle": "iOS 27 MobileGestalt 编辑器"
     },
     {
-      "name": "VeneraNext",
-      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
-      "developerName": "CyrilPeng",
-      "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/cyrilpeng-venera-next.png",
-      "versions": [
-        {
-          "version": "1.21.0",
-          "buildVersion": "260",
-          "date": "2026-12-22T12:14:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0+260.ipa",
-          "size": 22276471,
-          "sha256": "d4a51c0d8f45a74828362796a48b0c1a144bcadf04a744d15c8232c2c1805125",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "version": "1.21.0",
-      "versionDate": "2026-12-22T12:14:47Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0+260.ipa",
-      "size": 22276471,
-      "subtitle": "基于 Flutter 的跨平台漫画阅读器"
-    },
-    {
       "name": "Pixiv-SwiftUI",
       "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
       "developerName": "Eslzzyl",
@@ -1568,31 +1692,6 @@
       "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
       "size": 35420463,
       "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器"
-    },
-    {
-      "name": "BiliFast",
-      "bundleIdentifier": "com.kaichuan.bilifast",
-      "developerName": "KaiC5504",
-      "localizedDescription": "还是熟悉的味道，就是快了亿点点 — 从零写的第三方 B 站客户端，内置 BTR 引擎同时从多个 CDN 节点拉取视频。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/kaic5504-bilifast.png",
-      "versions": [
-        {
-          "version": "1.6.2",
-          "buildVersion": "1",
-          "date": "2026-12-20T10:01:04Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
-          "size": 19785700,
-          "sha256": "b5950a206ae5750bb27d8045e8619cf6c762de5f6315de67a711ee621a474c6e",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "1.6.2",
-      "versionDate": "2026-12-20T10:01:04Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
-      "size": 19785700,
-      "subtitle": "还是熟悉的味道"
     },
     {
       "name": "CarCanvas",
@@ -1745,30 +1844,6 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/twilitrealm-dusklight.png"
     },
     {
-      "name": "音多",
-      "bundleIdentifier": "me.rrmm.yinduo",
-      "developerName": "OneDuo",
-      "subtitle": "音多 · 音乐本无门户",
-      "localizedDescription": "音多 — 音乐本无门户。多平台音乐聚合播放器，歌词落进鱼池，适配 iPhone Duo 折叠屏与普通 iPhone。安装包为未签名 IPA，需要自行签名安装。",
-      "iconURL": "https://dl.oneduo.app/yinduo/app-icon.png",
-      "tintColor": "#E8553D",
-      "versions": [
-        {
-          "version": "2.3",
-          "buildVersion": "346",
-          "date": "2026-12-18",
-          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v2.3/YinDuo-2.3-unsigned.ipa",
-          "size": 67719796
-        }
-      ],
-      "version": "2.3",
-      "versionDate": "2026-12-18",
-      "versionDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://dl.oneduo.app/yinduo/v2.3/YinDuo-2.3-unsigned.ipa",
-      "size": 67719796
-    },
-    {
       "name": "Opaline",
       "bundleIdentifier": "com.verback.YTLite",
       "developerName": "verback2308",
@@ -1869,31 +1944,6 @@
       "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI /"
     },
     {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/huami1314-wclab.png",
-      "versions": [
-        {
-          "version": "2.0.5",
-          "buildVersion": "12161641",
-          "date": "2026-12-16T08:43:18Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-          "size": 1152643,
-          "sha256": "ae1d382f9bdc17d9e963eceb92f25a81b8b1e06cac899828ff07e2ae27fe8c4d",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "2.0.5",
-      "versionDate": "2026-12-16T08:43:18Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-      "size": 1152643,
-      "subtitle": "微信实验室"
-    },
-    {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
@@ -1967,31 +2017,6 @@
       "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
       "size": 326348407,
       "subtitle": "一体化复古游戏模拟器"
-    },
-    {
-      "name": "JoyComic",
-      "bundleIdentifier": "com.example.joycomic",
-      "developerName": "xiaoqi419",
-      "localizedDescription": "哔咔 & 禁漫双源 iOS 漫画阅读器。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/xiaoqi419-joycomic.png",
-      "versions": [
-        {
-          "version": "2.0.1",
-          "buildVersion": "50",
-          "date": "2026-12-15T03:20:25Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.1/joycomic-unsigned.ipa",
-          "size": 30564312,
-          "sha256": "d825b1183aef1a6d7b179c1226d4cc0041e3f76525d85389965a37b8cfa88593",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.0.1",
-      "versionDate": "2026-12-15T03:20:25Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.1/joycomic-unsigned.ipa",
-      "size": 30564312,
-      "subtitle": "哔咔 & 禁漫双源 iOS 漫画阅读器"
     },
     {
       "name": "AirBeep",
@@ -2825,31 +2850,6 @@
       "downloadURL": "https://github.com/boierito/Crumb/releases/download/v2.0.3/Crumb-Debug.ipa",
       "size": 43085772,
       "subtitle": "开源 App Store 下载器"
-    },
-    {
-      "name": "Nuvio",
-      "bundleIdentifier": "com.nuvio.media",
-      "developerName": "NuvioMedia",
-      "localizedDescription": "接入自有片源的开源媒体客户端——自动匹配海报、评分与字幕，进度在手机、桌面与电视之间同步。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/nuviomedia-nuviomobile.png",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "buildVersion": "160",
-          "date": "2026-11-21T14:50:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
-          "size": 69936384,
-          "sha256": "3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90",
-          "minOSVersion": "16.1"
-        }
-      ],
-      "version": "1.0.1",
-      "versionDate": "2026-11-21T14:50:47Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
-      "size": 69936384,
-      "subtitle": "接入自有片源的开源媒体客户端"
     },
     {
       "name": "Fladder",
