@@ -10,6 +10,304 @@
   "sourceicon": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icon.png",
   "apps": [
     {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
+      "versions": [
+        {
+          "version": "3.9.9",
+          "buildVersion": "44",
+          "date": "2027-01-01T16:08:35Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
+          "size": 22845097,
+          "sha256": "5d126db552dffd20205147643e65db067cbe5b98ee1ed5dcf86b538aeca3c420",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.9.9",
+      "versionDate": "2027-01-01T16:08:35Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
+      "size": 22845097,
+      "subtitle": "iOS 26.0+ 美化工具箱"
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/infinityf4p-tiebapure-ios.png",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "buildVersion": "66",
+          "date": "2027-01-01T15:01:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+          "size": 9727719,
+          "sha256": "3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.5.2",
+      "versionDate": "2027-01-01T15:01:21Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+      "size": 9727719,
+      "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端"
+    },
+    {
+      "name": "特多",
+      "bundleIdentifier": "me.rrmm.teslaconsole",
+      "developerName": "",
+      "subtitle": "特斯拉车机远程控制（需 root）",
+      "localizedDescription": "特多：特斯拉 Intel Atom (MCU2) / AMD Ryzen 车机的远程控制 App。车机 root 并装好 car-agent 后，可以在手机上开关车机功能（FSD 控制、一键召唤、摄像头、剧院视频、禁止 OTA 更新等）、安装车机 App，支持扫码加车。",
+      "iconURL": "https://dl.oneduo.app/teduo/app-icon.png",
+      "tintColor": "#E8553D",
+      "versions": [
+        {
+          "version": "1.4.3",
+          "date": "2027-01-01T22:45:02+08:00",
+          "localizedDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
+          "downloadURL": "https://dl.oneduo.app/teduo/v1.4.3/Teduo-1.4.3-unsigned.ipa",
+          "size": 440943
+        }
+      ],
+      "version": "1.4.3",
+      "versionDate": "2027-01-01T22:45:02+08:00",
+      "versionDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
+      "downloadURL": "https://dl.oneduo.app/teduo/v1.4.3/Teduo-1.4.3-unsigned.ipa",
+      "size": 440943
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
+      "versions": [
+        {
+          "version": "3.2.4",
+          "buildVersion": "30204",
+          "date": "2027-01-01T12:35:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+          "size": 21189714,
+          "sha256": "6a26de0013db0c5b86e8886f50439309758ba4a11857df765ec8611f945d3f53",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.2.4",
+      "versionDate": "2027-01-01T12:35:37Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+      "size": 21189714,
+      "subtitle": "基于自定义规则的番剧采集APP"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑；需 iOS 27+（低版本需配对文件），配合 WireGuard Loopback 使用。作者提醒仅从官方渠道安装、勿用来源不明的副本。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/frizzlem-sideinstaller.png",
+      "versions": [
+        {
+          "version": "2.7.5",
+          "buildVersion": "1",
+          "date": "2027-01-01T11:43:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+          "size": 14078940,
+          "sha256": "b3e4b9a24efa431b00b3444f933cf92e305aa914f27949f3f7d74a859a0e4fbb",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "version": "2.7.5",
+      "versionDate": "2027-01-01T11:43:39Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+      "size": 14078940,
+      "subtitle": "在 iPhone 上直接安装 SideStore 与"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T07:40:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "size": 69461021,
+          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "3.4.0",
+      "versionDate": "2027-01-01T07:40:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+      "size": 69461021,
+      "subtitle": "开源侧载工具"
+    },
+    {
+      "name": "Apollo Reborn",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "Apollo-Reborn",
+      "localizedDescription": "社区维护的 Apollo for Reddit 增强版，让这款经典第三方 Reddit 客户端在官方客户端关停后继续可用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/apollo-reborn-apollo-reborn.png",
+      "versions": [
+        {
+          "version": "4.3.1",
+          "buildVersion": "308",
+          "date": "2027-01-01T05:39:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1-NOEXTENSIONS.ipa",
+          "size": 132359967,
+          "sha256": "8ff6d052fc0a7f03d4683ff907833519926d45d1856b20511a62cf7e0fa3155f",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "4.3.1",
+      "versionDate": "2027-01-01T05:39:28Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1-NOEXTENSIONS.ipa",
+      "size": 132359967,
+      "subtitle": "社区维护的 Apollo for Reddit 增强版"
+    },
+    {
+      "name": "ManicEMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "Manic-EMU",
+      "localizedDescription": "一体化复古游戏模拟器，界面清爽，支持多个经典主机平台、手柄与存档管理。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/manic-emu-manicemu.png",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "5",
+          "date": "2027-01-01T04:44:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "sha256": "e39a938f44f27a2e10934624ad36ad4432ec78c527bc2315046660aed29570b2",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.1.1",
+      "versionDate": "2027-01-01T04:44:58Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+      "size": 354438899,
+      "subtitle": "一体化复古游戏模拟器"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "com.moviepilot.app",
+      "developerName": "jxxghp",
+      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
+      "versions": [
+        {
+          "version": "2.2.3",
+          "buildVersion": "62",
+          "date": "2027-01-01T02:25:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.3/MoviePilot-2.2.3-ios-legacy-unsigned.ipa",
+          "size": 31799106,
+          "sha256": "e1f47021feda95714dc6e3665425c13c53caefcfccb5710e502a65417f4a5f87",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.2.3",
+      "versionDate": "2027-01-01T02:25:01Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.3/MoviePilot-2.2.3-ios-legacy-unsigned.ipa",
+      "size": 31799106,
+      "subtitle": "MoviePilot 的 iOS 原生客户端"
+    },
+    {
+      "name": "Mori",
+      "bundleIdentifier": "com.mori.downloader",
+      "developerName": "coflyn",
+      "localizedDescription": "支持 16 个平台的本地媒体下载器——无水印保存视频、图片与音频，自带流嗅探、音频提取与 PDF 处理工具。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coflyn-mori.png",
+      "versions": [
+        {
+          "version": "4.10.1",
+          "buildVersion": "30",
+          "date": "2027-01-01T02:22:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "size": 2342454,
+          "sha256": "b44b9a0faf85136a8c10b2c0e506a0f56253f8e3242ce6e4d8727f7a46ed7a15",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "4.10.1",
+      "versionDate": "2027-01-01T02:22:00Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+      "size": 2342454,
+      "subtitle": "支持 16 个平台的本地媒体下载器"
+    },
+    {
+      "name": "iRAM+",
+      "bundleIdentifier": "novadev.iram-plus",
+      "developerName": "NexSideloading",
+      "localizedDescription": "在设备上为侧载应用开启 Increased Memory Limit——登录签名该应用的 Apple 账户、添加权限后重新安装即可。仅适用于 Apple 账户签名的应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/nexsideloading-iram-plus.png",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "5",
+          "date": "2027-01-01T01:02:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+          "size": 9114737,
+          "sha256": "dfed2713e0a01c24bc9c54530f308fcd4feb5221a75974f0d0fb1b0721d7b61f",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2027-01-01T01:02:58Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+      "size": 9114737,
+      "subtitle": "在设备上为侧载应用开启 Increased"
+    },
+    {
+      "name": "Mornye",
+      "bundleIdentifier": "com.zarz.mornye",
+      "developerName": "mornyeapp",
+      "localizedDescription": "Flutter + Rust 音乐应用，支持高解析播放、逐字歌词、下载扩展，以及 SMB / WebDAV / Subsonic 串流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mornyeapp-mornye.png",
+      "versions": [
+        {
+          "version": "5.6.7",
+          "buildVersion": "187",
+          "date": "2027-01-01T00:42:06Z",
+          "localizedDescription": "",
+          "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.6.7/Mornye-v5.6.7-ios-no-extensions.ipa",
+          "size": 46390978,
+          "sha256": "ecc9f892aed25da48905702149dd76911f394f4c8ea3d796c96263059462cc17",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "5.6.7",
+      "versionDate": "2027-01-01T00:42:06Z",
+      "versionDescription": "",
+      "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.6.7/Mornye-v5.6.7-ios-no-extensions.ipa",
+      "size": 46390978,
+      "subtitle": "Flutter + Rust 音乐应用"
+    },
+    {
       "name": "音多",
       "bundleIdentifier": "me.rrmm.yinduo",
       "developerName": "OneDuo",
@@ -19,19 +317,19 @@
       "tintColor": "#E8553D",
       "versions": [
         {
-          "version": "2.4",
-          "buildVersion": "360",
+          "version": "2.5",
+          "buildVersion": "367",
           "date": "2027-01-01",
-          "localizedDescription": "音多 2.4\n- 换新图标：玻璃锦鲤音符\n- 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n- 队列空着时点播放，直接放融合推荐\n- 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n- 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n- 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n- 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n- 修复收藏、评论数字太长时叠在一起\n- 修复评论还在加载时先闪出「加载失败」\n- 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v2.4/YinDuo-2.4-unsigned.ipa",
-          "size": 68924928
+          "localizedDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.5/YinDuo-2.5-unsigned.ipa",
+          "size": 69647924
         }
       ],
-      "version": "2.4",
+      "version": "2.5",
       "versionDate": "2027-01-01",
-      "versionDescription": "音多 2.4\n- 换新图标：玻璃锦鲤音符\n- 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n- 队列空着时点播放，直接放融合推荐\n- 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n- 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n- 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n- 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n- 修复收藏、评论数字太长时叠在一起\n- 修复评论还在加载时先闪出「加载失败」\n- 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://dl.oneduo.app/yinduo/v2.4/YinDuo-2.4-unsigned.ipa",
-      "size": 68924928
+      "versionDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://dl.oneduo.app/yinduo/v2.5/YinDuo-2.5-unsigned.ipa",
+      "size": 69647924
     },
     {
       "name": "VCMI",
@@ -109,31 +407,6 @@
       "subtitle": "基于 Flutter 的跨平台漫画阅读器"
     },
     {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "localizedDescription": "iOS 26.0+ 美化工具箱：图标主题、动态壁纸、锁屏密码主题、角标、状态栏与隐藏系统开关，带自动备份。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mikasa-san-samae.png",
-      "versions": [
-        {
-          "version": "3.9.3",
-          "buildVersion": "38",
-          "date": "2026-12-31T15:19:43Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
-          "size": 21661201,
-          "sha256": "c3a85b1f6e0c9d0d9b2480b4b2181b148a2b309d428dc0e15263613e4a108660",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.9.3",
-      "versionDate": "2026-12-31T15:19:43Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
-      "size": 21661201,
-      "subtitle": "iOS 26.0+ 美化工具箱"
-    },
-    {
       "name": "Nuvio",
       "bundleIdentifier": "com.nuvio.media",
       "developerName": "NuvioMedia",
@@ -180,31 +453,6 @@
       "versionDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
       "downloadURL": "https://dl.oneduo.app/guoduo/v2.4/GuoDuo-2.4-unsigned.ipa",
       "size": 17924762
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "localizedDescription": "开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/pxx917144686-app.png",
-      "versions": [
-        {
-          "version": "3.3.9",
-          "buildVersion": "1",
-          "date": "2026-12-31T08:32:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-          "size": 69424428,
-          "sha256": "62156bf7d1ad5a7a9750c7836738757fb3d9fe74339416ad58e2ba6cbd63ad60",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "3.3.9",
-      "versionDate": "2026-12-31T08:32:46Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-      "size": 69424428,
-      "subtitle": "开源侧载工具"
     },
     {
       "name": "Facet",
@@ -305,31 +553,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/xiaoqi419/JoyComic/releases/download/v2.1.0/joycomic-unsigned.ipa",
       "size": 26377584,
       "subtitle": "哔咔 & 禁漫双源 iOS 漫画阅读器"
-    },
-    {
-      "name": "TiebaPure",
-      "bundleIdentifier": "dev.infinityf4p.tiebapure",
-      "developerName": "infinityf4p",
-      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/infinityf4p-tiebapure-ios.png",
-      "versions": [
-        {
-          "version": "1.5.1",
-          "buildVersion": "65",
-          "date": "2026-12-30T22:47:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-          "size": 9595357,
-          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "version": "1.5.1",
-      "versionDate": "2026-12-30T22:47:47Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-      "size": 9595357,
-      "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端"
     },
     {
       "name": "GlobalRefresh",
@@ -584,31 +807,6 @@
       "subtitle": "一站式弹幕追番平台"
     },
     {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑；需 iOS 27+（低版本需配对文件），配合 WireGuard Loopback 使用。作者提醒仅从官方渠道安装、勿用来源不明的副本。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/frizzlem-sideinstaller.png",
-      "versions": [
-        {
-          "version": "2.7.4",
-          "buildVersion": "1",
-          "date": "2026-12-29T17:56:23Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-          "size": 14075619,
-          "sha256": "27d1360461cbf82eaf48c993b5a9d64e0399c73b4730e856cd207c9f26acc5ed",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "version": "2.7.4",
-      "versionDate": "2026-12-29T17:56:23Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-      "size": 14075619,
-      "subtitle": "在 iPhone 上直接安装 SideStore 与"
-    },
-    {
       "name": "GlassForSlabs",
       "bundleIdentifier": "com.vct.glassforslabs",
       "developerName": "VincentGan260",
@@ -784,31 +982,6 @@
       "subtitle": "在 iPhone 上通过 Wine"
     },
     {
-      "name": "Kazumi-Swift",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/linkpass888-kazumi-swift.png",
-      "versions": [
-        {
-          "version": "3.2.3",
-          "buildVersion": "30203",
-          "date": "2026-12-29T05:49:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-          "size": 21143556,
-          "sha256": "373260218deeb92f620575d8c2bd9cf1154a5e5c585f5e946ccc0173ce4a4b83",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "3.2.3",
-      "versionDate": "2026-12-29T05:49:02Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-      "size": 21143556,
-      "subtitle": "基于自定义规则的番剧采集APP"
-    },
-    {
       "name": "CoolapkDesktop",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
@@ -832,31 +1005,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
       "size": 9403058,
       "subtitle": "非官方酷安第三方客户端 — 基于 Tauri 2"
-    },
-    {
-      "name": "MoviePilot",
-      "bundleIdentifier": "com.moviepilot.app",
-      "developerName": "jxxghp",
-      "localizedDescription": "MoviePilot 的 iOS 原生客户端，系统导航与快捷面板，业务页复用 MoviePilot-Frontend。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/jxxghp-moviepilot-app.png",
-      "versions": [
-        {
-          "version": "2.2.2",
-          "buildVersion": "61",
-          "date": "2026-12-28T23:56:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa",
-          "size": 31546834,
-          "sha256": "978f4dcb79de2a207305bc739c69855fabf52eb106b02d2eb1f20755081c0a26",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "2.2.2",
-      "versionDate": "2026-12-28T23:56:38Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa",
-      "size": 31546834,
-      "subtitle": "MoviePilot 的 iOS 原生客户端"
     },
     {
       "name": "WQ Files",
@@ -932,31 +1080,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Standard-1.0.30-build123-unsigned.ipa",
       "size": 7318542,
       "subtitle": "本机虚拟定位与步行路线测试工具 — 通过设备配对在"
-    },
-    {
-      "name": "Mornye",
-      "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "mornyeapp",
-      "localizedDescription": "Flutter + Rust 音乐应用，支持高解析播放、逐字歌词、下载扩展，以及 SMB / WebDAV / Subsonic 串流。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/mornyeapp-mornye.png",
-      "versions": [
-        {
-          "version": "5.6.1",
-          "buildVersion": "185",
-          "date": "2026-12-28T02:13:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.6.1/Mornye-v5.6.1-ios-unsigned.ipa",
-          "size": 44161778,
-          "sha256": "9253aa9dda67db0bf7f3f9390d398bb6378de5be4016e4d84606d9c3902baed5",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "5.6.1",
-      "versionDate": "2026-12-28T02:13:55Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/mornyeapp/Mornye/releases/download/v5.6.1/Mornye-v5.6.1-ios-unsigned.ipa",
-      "size": 44161778,
-      "subtitle": "Flutter + Rust 音乐应用"
     },
     {
       "name": "Husk",
@@ -1259,31 +1382,6 @@
       "subtitle": "iOS 端本地应用签名与安装工具 — Feather 分"
     },
     {
-      "name": "Apollo Reborn",
-      "bundleIdentifier": "com.christianselig.Apollo",
-      "developerName": "Apollo-Reborn",
-      "localizedDescription": "社区维护的 Apollo for Reddit 增强版，让这款经典第三方 Reddit 客户端在官方客户端关停后继续可用。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/apollo-reborn-apollo-reborn.png",
-      "versions": [
-        {
-          "version": "4.3.0",
-          "buildVersion": "307",
-          "date": "2026-12-24T20:23:04Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
-          "size": 128107798,
-          "sha256": "17f7526050e9489863569d6bca1f7d502009d3ac8aa6340b305b01c98f859fc1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "4.3.0",
-      "versionDate": "2026-12-24T20:23:04Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
-      "size": 128107798,
-      "subtitle": "社区维护的 Apollo for Reddit 增强版"
-    },
-    {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -1342,31 +1440,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
       "size": 13815977,
       "subtitle": "在设备上把 Switch 游戏容器转换为原生"
-    },
-    {
-      "name": "Mori",
-      "bundleIdentifier": "com.mori.downloader",
-      "developerName": "coflyn",
-      "localizedDescription": "支持 16 个平台的本地媒体下载器——无水印保存视频、图片与音频，自带流嗅探、音频提取与 PDF 处理工具。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/coflyn-mori.png",
-      "versions": [
-        {
-          "version": "4.10.0",
-          "buildVersion": "29",
-          "date": "2026-12-24T01:37:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-          "size": 2337623,
-          "sha256": "429df7efce541e4de1096c179a03957fad09e4baecae31d64014e0e46c079848",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "version": "4.10.0",
-      "versionDate": "2026-12-24T01:37:13Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-      "size": 2337623,
-      "subtitle": "支持 16 个平台的本地媒体下载器"
     },
     {
       "name": "Reynard Browser",
@@ -1967,56 +2040,6 @@
       "downloadURL": "https://ghfast.top/https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
       "size": 17399661,
       "subtitle": "基于 idevice 的本机 JIT 开启器与开发者工具"
-    },
-    {
-      "name": "iRAM+",
-      "bundleIdentifier": "novadev.iram-plus",
-      "developerName": "NexSideloading",
-      "localizedDescription": "在设备上为侧载应用开启 Increased Memory Limit——登录签名该应用的 Apple 账户、添加权限后重新安装即可。仅适用于 Apple 账户签名的应用。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/nexsideloading-iram-plus.png",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "buildVersion": "8",
-          "date": "2026-12-16T03:06:50Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
-          "size": 4678509,
-          "sha256": "d10535f25e762cf3851818789abe8839d9e6c4c3c57913b8e3cdd907cf2fc6e1",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.3.2",
-      "versionDate": "2026-12-16T03:06:50Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
-      "size": 4678509,
-      "subtitle": "在设备上为侧载应用开启 Increased"
-    },
-    {
-      "name": "ManicEMU",
-      "bundleIdentifier": "com.aoshuang.manicemu",
-      "developerName": "Manic-EMU",
-      "localizedDescription": "一体化复古游戏模拟器，界面清爽，支持多个经典主机平台、手柄与存档管理。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/manic-emu-manicemu.png",
-      "versions": [
-        {
-          "version": "2.1.0",
-          "buildVersion": "9",
-          "date": "2026-12-16T01:25:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://ghfast.top/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-          "size": 326348407,
-          "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.1.0",
-      "versionDate": "2026-12-16T01:25:41Z",
-      "versionDescription": "",
-      "downloadURL": "https://ghfast.top/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-      "size": 326348407,
-      "subtitle": "一体化复古游戏模拟器"
     },
     {
       "name": "AirBeep",
